@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
-import maplibregl from 'maplibre-gl'
+import * as maplibregl from 'maplibre-gl'
+import maplibreWorker from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url'
 import 'maplibre-gl/dist/maplibre-gl.css'
 import { decode } from '@here/flexpolyline'
 import Tooltip from './Tooltip.jsx'
@@ -7,6 +8,10 @@ import { colorForDays, OPEN_COLOR } from '../utils/timeColors.js'
 import { isFirstTime } from '../utils/firstTime.js'
 import { VIEWS } from '../config/views.js'
 import { ISO_BANDS } from '../config/isoBands.js'
+
+// MapLibre 6 laedt seinen Worker als eigenes Modul. Ohne die gebuendelte URL
+// findet der Vite-Build ihn nicht, und die Karte bleibt leer.
+maplibregl.setWorkerUrl(maplibreWorker)
 
 const MAP_STYLE = 'https://basemaps.cartocdn.com/gl/dark-matter-gl-style/style.json'
 const HERE_KEY = import.meta.env.VITE_HERE_API_KEY
