@@ -324,3 +324,24 @@ das ist die Arbeit der Landeswellen.
 Noch offen aus dem ersten Abgleich: die 31 deutschen CSDs, die 2026 liefen und bei uns
 fehlen, die neuen Prides aus /europa und der UK-Liste, und die Frage nach den Trans
 Prides (E9).
+
+---
+
+## 2026-11-29 — Zweiter Abgleich, Termine 2027 uebernommen
+
+`data:abgleich` gegen csd-termine.de (/deutschland, /europa). Die Seiten zeigen inzwischen
+nur noch die Saison 2027: 66 Eintraege fuer DE, 14 fuer Europa. Alle 43 Termine aus dem
+ersten Durchgang stehen unveraendert dort. Die UK-Seite fuer 2027 gibt es weiterhin nicht
+(404).
+
+- **35 neue Ausgaben 2027** als `announced`: 31 in DE (Schoenebeck bis Prenzlau, darunter
+  Muenchen 26.06., Leipzig 17.07., Bremen 28.08., Duesseldorf 29.05.), dazu gb-cardiff
+  12.06., at-linz 19.06., at-graz 26.06. und at-salzburg 04.09.
+- **Neu:** `de-salzwedel`, CSD Salzwedel, 04.09.2027, per Nominatim verortet, `todo: link`.
+- **de-nurnberg confirmed 07.08.2027:** csd-termine.de nannte den Donnerstag 08.07.2027.
+  csd-nuernberg.de: „DEMO + PARTY 7.8.27“, Prideweeks 22.7.–7.8.27. In der Liste sind Tag
+  und Monat vertauscht.
+- **de-hannover 16.05. → 15.05.2027:** Die Liste nennt jetzt den Samstag, und hannovercsd.de
+  schreibt, die Demonstration finde „wie gewohnt samstags“ statt. Ein eigenes Datum fuer
+  2027 steht dort noch nicht, deshalb weiter `announced`.
+- Stand danach: 80 von 651 Prides haben einen Termin fuer 2027, einer davon bestaetigt.

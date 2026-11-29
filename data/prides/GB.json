@@ -390,6 +390,17 @@
         "year": 2026,
         "date": "2026-06-13",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-12",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/europa/csd-pride-cardiff.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],

@@ -132,6 +132,17 @@
         "year": 2026,
         "date": "2026-06-27",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-26",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/europa/csd-pride-graz.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -285,6 +296,17 @@
         "year": 2026,
         "date": "2026-06-27",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-19",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/europa/csd-pride-linz.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -445,6 +467,17 @@
         "year": 2026,
         "date": "2026-09-05",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-09-04",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/europa/csd-pride-salzburg-osterreich.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],

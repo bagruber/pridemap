@@ -419,6 +419,17 @@
         "year": 2026,
         "date": "2026-09-05",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-09-04",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-bad-kreuznach.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -824,6 +835,17 @@
         "year": 2026,
         "date": "2026-06-13",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-12",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-bielefeld.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -880,6 +902,17 @@
         "year": 2026,
         "date": "2026-08-22",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-08-21",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-bocholt.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -1031,6 +1064,17 @@
         "year": 2026,
         "date": "2026-08-08",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-08-14",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-braunschweig.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -1069,6 +1113,17 @@
         "year": 2026,
         "date": "2026-08-22",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-08-28",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-bremen.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -1562,6 +1617,17 @@
         "year": 2026,
         "date": "2026-08-15",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-08-21",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-darmstadt.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -1618,6 +1684,17 @@
         "year": 2026,
         "date": "2026-05-02",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-05-08",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-dessau-rosslau.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -1855,6 +1932,17 @@
         "year": 2026,
         "date": "2026-06-06",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-05-29",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-duesseldorf.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -2262,6 +2350,17 @@
         "year": 2026,
         "date": "2026-08-08",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-08-14",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-essen.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -2499,6 +2598,17 @@
         "year": 2026,
         "date": "2026-07-11",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-07-03",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-freiberg.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -2896,6 +3006,17 @@
         "year": 2026,
         "date": "2026-05-30",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-05-29",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-giessen.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -3214,6 +3335,17 @@
         "year": 2026,
         "date": "2026-09-12",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-09-11",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-halle-saale.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -3398,18 +3530,18 @@
       },
       {
         "year": 2027,
-        "date": "2027-05-16",
+        "date": "2027-05-15",
         "status": "announced",
         "sources": [
           {
             "url": "https://www.csd-termine.de/deutschland/csd-pride-hannover.html",
-            "checked": "2026-10-20"
+            "checked": "2026-11-29"
           }
         ]
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "Termin 2027 am 29.11.2026 von So. 16.05. auf Sa. 15.05. korrigiert: so nennt ihn csd-termine.de jetzt, und hannovercsd.de schreibt, die Demonstration finde „wie gewohnt samstags“ statt. Eigenes Datum 2027 dort noch nicht."
   },
   {
     "id": "de-hattingen",
@@ -3954,6 +4086,17 @@
         "year": 2026,
         "date": "2026-06-20",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-19",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-jena.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -4478,6 +4621,17 @@
         "year": 2026,
         "date": "2026-07-11",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-07-10",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-koethen.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -4684,6 +4838,17 @@
         "year": 2026,
         "date": "2026-07-18",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-07-17",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-leipzig.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -5015,6 +5180,17 @@
         "year": 2026,
         "date": "2026-08-22",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-08-21",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-magdeburg.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -5269,6 +5445,17 @@
         "year": 2026,
         "date": "2026-06-13",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-12",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-miltenberg.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -5572,6 +5759,17 @@
         "year": 2026,
         "date": "2026-06-27",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-26",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-muenchen.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -5600,6 +5798,17 @@
         "year": 2026,
         "date": "2026-08-15",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-08-28",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-muenster.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -6084,10 +6293,21 @@
         "year": 2026,
         "date": "2026-08-08",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-08-07",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://csd-nuernberg.de/",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "csd-nuernberg.de: Demo + Party 7.8.27, Prideweeks 22.7.–7.8.27, CSD-Finale 6.–7.8.27. csd-termine.de nannte am 29.11.2026 den Donnerstag 08.07.2027, offenbar Tag und Monat vertauscht."
   },
   {
     "id": "de-nurtingen",
@@ -6424,6 +6644,17 @@
         "year": 2026,
         "date": "2026-08-15",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-09-04",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-peine.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -6480,6 +6711,17 @@
         "year": 2026,
         "date": "2026-06-13",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-12",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-pforzheim.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -6642,6 +6884,17 @@
         "year": 2026,
         "date": "2026-10-10",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-10-09",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-prenzlau.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -7217,6 +7470,17 @@
         "year": 2026,
         "date": "2026-08-29",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-09-04",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-rotenburg-wuemme.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -7270,6 +7534,45 @@
     ],
     "sources": [],
     "notes": ""
+  },
+  {
+    "id": "de-salzwedel",
+    "legacyIds": [],
+    "name": "CSD Salzwedel",
+    "aka": [],
+    "city": "Salzwedel",
+    "country": "DE",
+    "region": "Sachsen-Anhalt",
+    "lat": 52.853,
+    "lon": 11.154,
+    "website": null,
+    "instagram": null,
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2027,
+        "date": "2027-09-04",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-salzwedel.html",
+            "checked": "2026-11-29"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "todo": [
+      {
+        "task": "link",
+        "since": "2026-11-29",
+        "note": "Neu aus dem Abgleich mit csd-termine.de; Website oder Instagram des Veranstalters noch suchen."
+      }
+    ],
+    "notes": "Neu am 2026-11-29 aus dem Abgleich mit csd-termine.de. Ort per Nominatim: Salzwedel, Altmarkkreis Salzwedel, Sachsen-Anhalt, 29410, Deutschland."
   },
   {
     "id": "de-sangerhausen",
@@ -7350,6 +7653,17 @@
         "year": 2026,
         "date": "2026-04-25",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-04-24",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-schoenebeck.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -7699,6 +8013,17 @@
         "year": 2026,
         "date": "2026-07-25",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-07-31",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-solingen.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -7755,6 +8080,17 @@
         "year": 2026,
         "date": "2026-09-26",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-09-25",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-stendal.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -8003,6 +8339,17 @@
         "year": 2026,
         "date": "2026-07-18",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-07-17",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-trier.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -8528,6 +8875,17 @@
         "year": 2026,
         "date": "2026-05-30",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-05",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-wernigerode.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -8624,6 +8982,17 @@
         "year": 2026,
         "date": "2026-05-30",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-05-22",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-wiesbaden.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -8652,6 +9021,17 @@
         "year": 2026,
         "date": "2026-06-06",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-05",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-wilhelmshaven.html",
+            "checked": "2026-11-29"
+          }
+        ]
       }
     ],
     "sources": [],
