@@ -32,10 +32,13 @@ const TS = 256                       // CSS px per tile (@2x asset = 512 physica
 const CONCURRENCY = 8
 
 // The bundled copy, not a CDN: the build should not depend on one more host.
-// Added with addScriptTag rather than inlined — a 1.3 MB data URI inside
-// setContent pushed single pages past the 30 s timeout.
-const MAPLIBRE_JS = './node_modules/maplibre-gl/dist/maplibre-gl.js'
-const MAPLIBRE_CSS = fs.readFileSync('./node_modules/maplibre-gl/dist/maplibre-gl.css', 'utf8')
+// MapLibre 6 ships as ES modules and starts its worker from a file next to
+// itself, and a worker has to share the page's origin. So a card is no longer
+// set into about:blank: cards and library files are served from one made-up
+// origin, answered from disk by the browser context, never by the network.
+const MAPLIBRE_DIR = './node_modules/maplibre-gl/dist'
+const MAPLIBRE_CSS = fs.readFileSync(`${MAPLIBRE_DIR}/maplibre-gl.css`, 'utf8')
+const CARD_ORIGIN = 'https://og-card.invalid'
 
 const args = process.argv.slice(2)
 const has = f => args.includes(f)
@@ -216,7 +219,24 @@ async function run() {
     deviceScaleFactor: 2,          // → 1200×630 / 1080×1920
   })
 
+  const cards = new Map()   // slug → the card being rendered
+  await ctx.route(`${CARD_ORIGIN}/**`, route => {
+    const { pathname } = new URL(route.request().url())
+    if (pathname.startsWith('/card/')) {
+      const html = cards.get(decodeURIComponent(pathname.slice('/card/'.length)))
+      return html
+        ? route.fulfill({ contentType: 'text/html; charset=utf-8', body: html })
+        : route.fulfill({ status: 404 })
+    }
+    const file = path.join(MAPLIBRE_DIR, path.basename(pathname))
+    if (pathname.startsWith('/maplibre/') && fs.existsSync(file)) {
+      return route.fulfill({ contentType: 'text/javascript', body: fs.readFileSync(file) })
+    }
+    return route.fulfill({ status: 404 })
+  })
+
   let done = 0
+  let failed = 0
   const queue = [...todo]
   const worker = async () => {
     const page = await ctx.newPage()
@@ -224,8 +244,13 @@ async function run() {
       const p = queue.shift()
       const slug = slugs.get(p.id)
       try {
-        await page.setContent(template(p, { ...size, story: !!STORY }), { waitUntil: 'load' })
-        await page.addScriptTag({ path: MAPLIBRE_JS })
+        cards.set(slug, template(p, { ...size, story: !!STORY }))
+        await page.goto(`${CARD_ORIGIN}/card/${encodeURIComponent(slug)}`, { waitUntil: 'load' })
+        await page.addScriptTag({
+          type: 'module',
+          content: "import * as maplibregl from '/maplibre/maplibre-gl.mjs'; window.maplibregl = maplibregl",
+        })
+        await page.waitForFunction(() => window.maplibregl)
         await page.evaluate(() => new Promise(resolve => {
           // Put the Pride where the pin is, not in the middle of the frame
           const cfg = JSON.parse(document.getElementById('mapcfg').textContent)
@@ -249,7 +274,10 @@ async function run() {
           fs.writeFileSync(stamp(p), '')
         }
       } catch (err) {
+        failed++
         console.warn(`  ! ${slug}: ${err.message}`)
+      } finally {
+        cards.delete(slug)
       }
       if (++done % 50 === 0 || done === todo.length) {
         process.stdout.write(`\r  ${done}/${todo.length}`)
@@ -261,7 +289,10 @@ async function run() {
   await Promise.all(Array.from({ length: Math.min(CONCURRENCY, queue.length) }, worker))
   await browser.close()
   process.stdout.write('\n')
-  console.log(`Share images: ${done} written to ${outDir} (${STORY ? '1080×1920 story' : '1200×630'}).`)
+  // Counted separately: a run where every card failed used to report them all
+  // as written, and stale cards from last season went out unnoticed
+  console.log(`Share images: ${done - failed} written to ${outDir} (${STORY ? '1080×1920 story' : '1200×630'})` +
+    (failed ? `, ${failed} failed.` : '.'))
 }
 
 run()
