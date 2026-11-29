@@ -67,12 +67,18 @@ Zwei Folgen davon:
 Sollte jemand doch einen CARTO-Key besorgen: der Raster-Weg war schneller, aber
 das Vektor-Ergebnis ist schaerfer.
 
+**Nach jedem MapLibre-Upgrade ein Bild probeweise rendern**, etwa
+`node scripts/og-images.mjs --only csd-berlin --force`. Das Skript laedt die
+Bibliothek direkt aus `node_modules/maplibre-gl/dist`, der App-Build merkt davon
+nichts. Mit MapLibre 6 (ES-Module, Worker aus einer eigenen Datei) scheiterte so
+ab dem 25.11.2026 jedes neue Bild still, bis es am 29.11.2026 auffiel.
+
 ## Deployt wird von Hand
 
 Dieses Repo hat keinen CI-Workflow. Gebaut und veroeffentlicht wird ueber
 `pnpm run deploy` (GitHub-Pages-Spiegel, nur SPA) und `pnpm run deploy:hostinger`
 (kanonische Seite mit statischen Seiten, Weiterleitungen und Share-Bildern).
-Zuletzt deployt am 20.10.2026 von `c200acdb` (mit den ersten Terminen 2027), auf beide
+Zuletzt deployt am 29.11.2026 von `624735c9` (80 Termine 2027, MapLibre 6), auf beide
 Branches.
 
 Liegen im Arbeitsverzeichnis uncommittete Aenderungen, etwa eine laufende
