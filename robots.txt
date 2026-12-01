@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pridemap.net/sitemap.xml
