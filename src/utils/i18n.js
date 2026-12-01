@@ -160,6 +160,23 @@ export const TRANSLATIONS = {
   statusCancelled:   { en: 'cancelled',                             de: 'abgesagt' },
   statusUnverified:  { en: 'from the 2026 data, unverified',        de: 'aus den Daten von 2026, ungeprüft' },
 
+  // Rail view
+  rail:              { en: 'Train',                                 de: 'Bahn' },
+  railTitle:         { en: 'By regional train',                     de: 'Mit dem Regionalzug' },
+  rail30:            { en: 'up to 30 min',                          de: 'bis 30 min' },
+  rail60:            { en: 'up to 1 h',                             de: 'bis 1 h' },
+  rail120:           { en: 'up to 2 h',                             de: 'bis 2 h' },
+  railArrival:       { en: 'Regional trains, arriving at {station} by {time}.',
+                       de: 'Regionalverkehr, Ankunft {station} bis {time}.' },
+  railStandIn:       { en: 'The timetable doesn’t reach the date yet, so this is {day}.',
+                       de: 'Der Fahrplan reicht noch nicht bis zum Termin, gerechnet ist {day}.' },
+  railCheck:         { en: 'Regular timetable, check before you go', de: 'Regelfahrplan, vor der Reise prüfen' },
+  railSource:        { en: 'Timetables: Transitous',                de: 'Fahrplandaten: Transitous' },
+  railDirect:        { en: 'direct',                                de: 'direkt' },
+  railTransfer:      { en: '1 change',                              de: '1 Umstieg' },
+  railTransfers:     { en: '{n} changes',                           de: '{n} Umstiege' },
+  railFailed:        { en: 'The train times didn’t load.',          de: 'Die Bahnzeiten ließen sich nicht laden.' },
+
   // Source of a date
   sourceLabel:       { en: 'Source',                                de: 'Quelle' },
   checkedOn:         { en: 'checked {date}',                        de: 'geprüft am {date}' },

@@ -20,3 +20,6 @@ public/llms.txt
 # for the next research session, kept local: they list other people's curated
 # databases page by page, and those are not ours to republish.
 data/abgleich/
+
+# Copied by `pnpm run data` from data/rail/, which is what gets committed
+public/rail/

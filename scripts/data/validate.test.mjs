@@ -21,3 +21,21 @@ describe('validate: todo', () => {
     ])
   })
 })
+
+describe('validate: station', () => {
+  it('accepts a station near the Pride', () => {
+    const { errors } = validate([pride({ station: { name: 'Sevilla Santa Justa', lat: 37.392, lon: -5.975 } })])
+    expect(errors).toEqual([])
+  })
+
+  it('rejects one without coordinates or far away', () => {
+    const { errors } = validate([
+      pride({ station: { name: 'Sevilla' } }),
+      pride({ id: 'es-sevilla-2', station: { name: 'Córdoba', lat: 37.888, lon: -4.789 } }),
+    ])
+    expect(errors).toEqual([
+      'es-sevilla: station braucht name, lat und lon',
+      'es-sevilla-2: station Córdoba liegt 119 km vom Pride',
+    ])
+  })
+})

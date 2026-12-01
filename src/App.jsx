@@ -17,6 +17,7 @@ import { filterParades, relaxations } from './utils/filter.js'
 import { useLang } from './contexts/LangContext.jsx'
 import { t } from './utils/i18n.js'
 import { useIsMobile } from './hooks/useIsMobile.js'
+import { useRail } from './hooks/useRail.js'
 import { VIEWS } from './config/views.js'
 import { readHash, writeHash } from './utils/urlState.js'
 import { track } from './utils/track.js'
@@ -87,6 +88,11 @@ export default function App() {
     () => (selectedId ? parades.find(p => p.id === selectedId) ?? null : null),
     [parades, selectedId],
   )
+
+  // The rail view belongs to one Pride: choosing another or closing switches it off
+  const [railOn, setRailOn] = useState(false)
+  useEffect(() => { setRailOn(false) }, [selectedId])
+  const rail = useRail(railOn && selectedParade?.rail ? selectedParade.id : null)
 
   // Roll "today" over at midnight / when the tab wakes up, so countdowns stay live
   useEffect(() => {
@@ -289,6 +295,7 @@ export default function App() {
               initialPosition={mapPositionRef.current}
               onViewChange={pos => { mapPositionRef.current = pos }}
               onReady={() => setBooted(true)}
+              rail={rail.data}
             />
           </Suspense>
           {viewMode === 'map' && filteredParades.length === 0 && (
@@ -370,6 +377,9 @@ export default function App() {
           parade={selectedParade}
           onClose={() => setSelectedId(null)}
           onShowOnMap={selectedParade.lat != null ? handleShowOnMap : null}
+          railOn={railOn}
+          onRailToggle={() => setRailOn(v => !v)}
+          rail={rail}
         />
       )}
 
@@ -380,6 +390,9 @@ export default function App() {
           parade={selectedParade}
           onClose={closeDetail}
           onHeightChange={setSheetHeight}
+          railOn={railOn}
+          onRailToggle={() => setRailOn(v => !v)}
+          rail={rail}
         />
       ) : (
         <ResultSheet

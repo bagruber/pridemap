@@ -17,6 +17,7 @@ Pride parades happen across hundreds of European cities every year, but informat
 - Filters for country, event size and timeframe (upcoming, past, all, this weekend, next weekend).
 - Regional presets for Europe and DACH (Germany, Austria, Switzerland).
 - Travel time isochrones (driving and cycling) from any clicked point, powered by HERE.
+- A rail view for Prides in Germany, Austria and Switzerland: every station within two hours by regional train, with the minutes it takes to arrive before the parade starts. Switched on from the detail.
 - A detail view with the date, a countdown, a route link, an "Add to Calendar" .ics download, attendance figures where available, the ILGA Rainbow Index score for the country, where the date came from, and links to the official site and Instagram.
 - On phones the whole interface is one bottom sheet with three stops: results grouped by date, the filters as a row of chips, and the colour scale as a legend. The detail is a second sheet, and the back button closes it.
 - Geolocation button to fly the map to your current position.
@@ -53,6 +54,14 @@ pnpm run data:links                     # check every website, report dead and m
 ```
 
 `data:abgleich` fetches the page once, honours its robots.txt, and sorts every entry into new, date for a known Pride, disagreeing, loosely matched or side event. Overview pages are leads: each date is confirmed with the organiser or taken over one by one with the page as its source, never mirrored wholesale.
+
+The rail times come from a fourth command, once a month:
+
+```
+pnpm run data:bahn                      # stations within 2 h by regional train, for Prides with a `station`
+```
+
+It asks [Transitous](https://transitous.org/) for every DACH Pride that has a target station and a date within the next 90 days, which is as far ahead as the timetables reach, and writes `data/rail/<id>.json`. A handful of large Prides are computed earlier on a stand-in day with the same weekday. It sends at most `--budget` requests (600 by default), because Transitous counts more than 720 a day as heavy load; what is left over runs the next day. Details in [PLAN-2027.md](PLAN-2027.md), phase J.
 
 ## Caveats
 
@@ -124,5 +133,16 @@ A few things to check if you fork the project or deploy it under a different nam
 - Pride colours and the Gilbert typeface created in memory of Gilbert Baker.
 - Display font: [Gilbert](https://www.typewithpride.com/) by Type With Pride.
 - Travel time isochrones: [HERE Routing API](https://developer.here.com/).
+- Rail times: [Transitous](https://transitous.org/), from the timetables of its [sources](https://transitous.org/sources/).
+
+## License
+
+The code is licensed under the [GNU Affero General Public License v3.0](LICENSE). If you run a modified version as a public website, the AGPL asks you to offer its source code to the people using it.
+
+Not covered by that license:
+
+- **The Pride research**: `data/prides/`, `data/sources.json` and `data/recherche-log.md`. All rights reserved.
+- **Rail times** in `data/rail/`, computed with Transitous from the timetable data of its sources, among them DELFI (CC BY 4.0), with track geometry © OpenStreetMap contributors (ODbL). Their licenses apply.
+- **The Gilbert typeface** in `public/fonts/`, by Type With Pride under its own license.
 
 Built and maintained by Benedict Arya Gruber.

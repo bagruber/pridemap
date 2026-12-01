@@ -1348,6 +1348,33 @@ html, body, #root {
   gap: 5px;
 }
 .detail-btn-row:empty { display: none; }
+.cal-btn.is-on { border-color: var(--text-muted); color: var(--text); }
+
+/* ── Rail view ────────────────────────────────────────── */
+.rail-info { margin: 12px 0 2px; color: var(--text-muted); }
+.detail-panel .rail-info { margin: 2px 0 14px; }
+.rail-info p { margin-top: 4px; }
+.rail-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  list-style: none;
+  color: var(--text);
+}
+.rail-steps li { display: inline-flex; align-items: center; gap: 6px; }
+.rail-steps i { width: 9px; height: 9px; outline: 1px solid var(--bg); }
+.rail-fine { font-size: 11px; }
+.rail-fine a { color: var(--text-muted); text-decoration: underline; }
+.rail-popup .maplibregl-popup-content {
+  padding: 6px 9px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text-muted);
+  font: 12px/1.4 var(--font);
+}
+.rail-popup strong { color: var(--text); font-weight: 600; }
+.rail-popup .maplibregl-popup-tip { display: none; }
 
 /* ── Touch targets ────────────────────────────────────── */
 /* Pointer-coarse rather than a width query: the constraint is the finger,
@@ -1916,12 +1943,18 @@ html, body, #root {
   }
   .detail-date { color: var(--text-muted); }
 
+  /* With the rail toggle there are four; a second row would split them, so
+     the row runs off the edge and scrolls, as action chips do in Google Maps */
   .detail-actions {
     display: flex;
-    flex-wrap: wrap;
     gap: 8px;
-    margin-top: 14px;
+    margin: 14px -16px 0;
+    padding: 0 16px;
+    overflow-x: auto;
+    scrollbar-width: none;
   }
+  .detail-actions::-webkit-scrollbar { display: none; }
+  .detail-actions .act { flex-shrink: 0; }
   .act {
     display: inline-flex;
     align-items: center;
@@ -1943,6 +1976,10 @@ html, body, #root {
     border-color: var(--text);
     color: var(--bg);
     font-weight: 700;
+  }
+  .act.is-on {
+    background: var(--surface2);
+    border-color: var(--text);
   }
 
   .detail-links-row {

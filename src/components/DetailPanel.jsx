@@ -1,5 +1,7 @@
-import { CalendarClock, Globe, MapPin, X } from 'lucide-react'
+import { CalendarClock, Globe, MapPin, TrainFront, X } from 'lucide-react'
 import InstagramIcon from './InstagramIcon.jsx'
+import RailInfo from './RailInfo.jsx'
+import { track } from '../utils/track.js'
 import { colorForDays, indexColor } from '../utils/timeColors.js'
 import { COUNTRY_NAMES, flag } from '../utils/countryInfo.js'
 import { isFirstTime } from '../utils/firstTime.js'
@@ -13,7 +15,7 @@ function formatBucket(n) {
   return `≥${n.toLocaleString('en')}`
 }
 
-export default function DetailPanel({ parade, onClose, onShowOnMap }) {
+export default function DetailPanel({ parade, onClose, onShowOnMap, railOn, onRailToggle, rail }) {
   const { lang } = useLang()
   const { name, country, date, size, daysUntil, queerIndex, website, instagram,
     firstYear, movedFrom, open, lastDate, year, status, source } = parade
@@ -90,7 +92,19 @@ export default function DetailPanel({ parade, onClose, onShowOnMap }) {
             {t('viewOnMap', lang)}
           </button>
         )}
+        {parade.rail && (
+          <button
+            className={`cal-btn ${railOn ? 'is-on' : ''}`}
+            aria-pressed={railOn}
+            onClick={() => { if (!railOn) track('rail'); onRailToggle() }}
+            data-rail-toggle
+          >
+            <TrainFront size={11} aria-hidden="true" />
+            {t('railTitle', lang)}
+          </button>
+        )}
       </div>
+      {railOn && <RailInfo rail={rail?.data} error={rail?.error} />}
 
       <div className="detail-meta">
         <div className="detail-chip">

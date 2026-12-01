@@ -763,6 +763,11 @@
     "region": "Wien",
     "lat": 48.21,
     "lon": 16.37,
+    "station": {
+      "name": "Wien Hbf",
+      "lat": 48.1855,
+      "lon": 16.376
+    },
     "website": "https://www.viennapride.at",
     "instagram": null,
     "firstYear": null,

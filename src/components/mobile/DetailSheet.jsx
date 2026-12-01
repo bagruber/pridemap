@@ -1,7 +1,8 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
-import { X, CalendarPlus, Globe, Navigation, Share2 } from 'lucide-react'
+import { X, CalendarPlus, Globe, Navigation, Share2, TrainFront } from 'lucide-react'
 import InstagramIcon from '../InstagramIcon.jsx'
 import DetailMedia from './DetailMedia.jsx'
+import RailInfo from '../RailInfo.jsx'
 import { colorForDays, indexColor } from '../../utils/timeColors.js'
 import { COUNTRY_NAMES, flag } from '../../utils/countryInfo.js'
 import { isFirstTime } from '../../utils/firstTime.js'
@@ -30,7 +31,7 @@ const fmtCount = n => n >= 1000000 ? `≥${n / 1000000}M` : n >= 1000 ? `≥${n 
  * when — and offers the actions, which sit at the bottom where a thumb is.
  * Pulled up it adds everything else, and only what has a value.
  */
-export default function DetailSheet({ parade: p, onClose, onHeightChange }) {
+export default function DetailSheet({ parade: p, onClose, onHeightChange, railOn, onRailToggle, rail }) {
   const { lang } = useLang()
   const color = colorForDays(p.daysUntil)
   const city = cityName(p, lang)
@@ -80,6 +81,12 @@ export default function DetailSheet({ parade: p, onClose, onHeightChange }) {
         date: formatDate(p.lastDate, lang, { weekday: 'short', day: 'numeric', month: 'long' }),
       }) : '')
     : formatDate(p.date, lang, { weekday: 'short', day: 'numeric', month: 'long', year: 'numeric' })
+
+  // The stations are on the map, so the sheet makes way for it
+  const toggleRail = () => {
+    if (!railOn) { track('rail'); sheet.setIndex(0) }
+    onRailToggle()
+  }
 
   const share = async () => {
     track('share')
@@ -158,6 +165,17 @@ export default function DetailSheet({ parade: p, onClose, onHeightChange }) {
               <Navigation size={14} aria-hidden="true" />{t('route', lang)}
             </a>
           )}
+          {p.rail && (
+            <button
+              type="button"
+              className={`act ${railOn ? 'is-on' : ''}`}
+              aria-pressed={railOn}
+              onClick={toggleRail}
+              data-rail-toggle
+            >
+              <TrainFront size={14} aria-hidden="true" />{t('rail', lang)}
+            </button>
+          )}
           {!p.open && !isPast && (
             <button type="button" className="act" onClick={() => { track('calendar'); downloadICS(p) }}>
               <CalendarPlus size={14} aria-hidden="true" />{t('calendar', lang)}
@@ -167,6 +185,8 @@ export default function DetailSheet({ parade: p, onClose, onHeightChange }) {
             <Share2 size={14} aria-hidden="true" />{t('share', lang)}
           </button>
         </div>
+
+        {railOn && <RailInfo rail={rail?.data} error={rail?.error} />}
 
         {(p.website || p.instagram) && (
           <p className="detail-links-row">

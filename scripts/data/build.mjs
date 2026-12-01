@@ -5,7 +5,7 @@
 // the build strips it down and keeps the bundle to what is actually drawn.
 //
 //   node scripts/data/build.mjs [--strict] [--warnings]
-import { readFileSync, writeFileSync, readdirSync, mkdirSync } from 'node:fs'
+import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync, rmSync, copyFileSync } from 'node:fs'
 import { validate } from './validate.mjs'
 import { rainbowIndex } from './rainbowIndex.mjs'
 
@@ -40,11 +40,24 @@ const trim = e => {
   return newest ? { ...rest, source: { url: newest.url, checked: newest.checked ?? null } } : rest
 }
 
+// Rail times (scripts/rail/compute.mjs) are loaded only when someone opens
+// the view, so they go to public/ as files; the bundle only learns which
+// Prides have one.
+const railIds = new Set(existsSync('data/rail')
+  ? readdirSync('data/rail').filter(f => f.endsWith('.json')).map(f => f.slice(0, -5))
+  : [])
+rmSync('public/rail', { recursive: true, force: true })
+if (railIds.size) {
+  mkdirSync('public/rail', { recursive: true })
+  for (const id of railIds) copyFileSync(`data/rail/${id}.json`, `public/rail/${id}.json`)
+}
+
 const out = prides
-  .map(({ sources, notes, todo, ...p }) => ({
+  .map(({ sources, notes, todo, station, ...p }) => ({
     ...p,
     queerIndex: index[p.country] ?? null,
     editions: p.editions.map(trim),
+    ...(railIds.has(p.id) && { rail: true }),
   }))
   .sort((a, b) => a.id.localeCompare(b.id))
 

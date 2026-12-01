@@ -1,4 +1,5 @@
 import { COUNTRY_NAMES } from '../../src/utils/countryInfo.js'
+import { metres } from '../rail/lib.mjs'
 
 const STATUS = new Set(['confirmed', 'announced', 'rescheduled', 'cancelled', 'unverified'])
 // Open research tasks on a Pride. `link`: website or Instagram still to be found
@@ -30,6 +31,15 @@ export function validate(prides) {
     }
     for (const u of [p.website, p.instagram]) {
       if (u != null && !isUrl(u)) errors.push(`${at}: URL ohne http(s): ${u}`)
+    }
+    // The station the rail view computes arrivals for (scripts/rail/compute.mjs)
+    if (p.station != null) {
+      const s = p.station
+      if (typeof s.name !== 'string' || !Number.isFinite(s.lat) || !Number.isFinite(s.lon)) {
+        errors.push(`${at}: station braucht name, lat und lon`)
+      } else if (metres(s, p) > 25000) {
+        errors.push(`${at}: station ${s.name} liegt ${Math.round(metres(s, p) / 1000)} km vom Pride`)
+      }
     }
     for (const t of p.todo ?? []) {
       if (!TODO_TASKS.has(t.task)) errors.push(`${at}: todo "${t.task}" unbekannt`)

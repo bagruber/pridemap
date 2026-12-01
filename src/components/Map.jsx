@@ -8,6 +8,9 @@ import { colorForDays, OPEN_COLOR } from '../utils/timeColors.js'
 import { isFirstTime } from '../utils/firstTime.js'
 import { VIEWS } from '../config/views.js'
 import { ISO_BANDS } from '../config/isoBands.js'
+import { RAIL_COLOR, RAIL_STEPS } from '../config/rail.js'
+import { useLang } from '../contexts/LangContext.jsx'
+import { t, tf } from '../utils/i18n.js'
 
 // MapLibre 6 laedt seinen Worker als eigenes Modul. Ohne die gebuendelte URL
 // findet der Vite-Build ihn nicht, und die Karte bleibt leer.
@@ -94,12 +97,12 @@ const CIRCLE_PAINT = {
 // A small event renders as a 4px-radius dot: an easy target with a mouse and a
 // near-impossible one with a thumb. So the click is resolved against a padded
 // box rather than the exact pixel, and the feature nearest the tap wins.
-const HIT_PAD = typeof window !== 'undefined'
-  && window.matchMedia?.('(pointer: coarse)').matches ? 18 : 4
+const COARSE = typeof window !== 'undefined' && !!window.matchMedia?.('(pointer: coarse)').matches
+const HIT_PAD = COARSE ? 18 : 4
 
-function pickAt(map, point) {
-  const layers = ['parades-circles', 'parades-circles-cluster', 'clusters-circle']
-    .filter(l => map.getLayer(l))
+function pickAt(map, point, candidates = ['parades-circles', 'parades-circles-cluster', 'clusters-circle']) {
+  const layers = candidates.filter(l => map.getLayer(l))
+  if (!layers.length) return null
   const hits = map.queryRenderedFeatures(
     [[point.x - HIT_PAD, point.y - HIT_PAD], [point.x + HIT_PAD, point.y + HIT_PAD]],
     { layers },
@@ -180,6 +183,47 @@ function paradesToGeoJSON(parades) {
   }
 }
 
+const EMPTY = { type: 'FeatureCollection', features: [] }
+
+// The steps from config/rail.js as a style expression: full strength up to the
+// first limit, then each step paler
+const RAIL_OPACITY = ['step', ['get', 'min'], RAIL_STEPS[0].opacity,
+  ...RAIL_STEPS.slice(1).flatMap((s, i) => [RAIL_STEPS[i].upTo + 1, s.opacity])]
+
+// Squares, so a station never reads as a Pride. Drawn at twice the size and
+// registered at pixelRatio 2, or it blurs on every phone.
+function railStationImage() {
+  const px = 18, border = 2
+  const data = new Uint8Array(px * px * 4)
+  const fill = [parseInt(RAIL_COLOR.slice(1, 3), 16), parseInt(RAIL_COLOR.slice(3, 5), 16), parseInt(RAIL_COLOR.slice(5, 7), 16), 255]
+  for (let i = 0; i < px * px; i++) {
+    const x = i % px, y = Math.floor(i / px)
+    const edge = x < border || y < border || x >= px - border || y >= px - border
+    data.set(edge ? [14, 14, 14, 255] : fill, i * 4)
+  }
+  return { width: px, height: px, data }
+}
+
+const railStationsGeo = rail => ({
+  type: 'FeatureCollection',
+  features: rail.stations.map(s => ({
+    type: 'Feature',
+    geometry: { type: 'Point', coordinates: [s.lon, s.lat] },
+    properties: s,
+  })),
+})
+
+const railLinesGeo = rail => ({
+  type: 'FeatureCollection',
+  features: rail.lines.map(coordinates => ({ type: 'Feature', geometry: { type: 'LineString', coordinates }, properties: {} })),
+})
+
+// Inside the map's own padding, which already leaves out the sheet or column
+const railFitPadding = () =>
+  (typeof window !== 'undefined' && window.innerWidth < 768)
+    ? { top: 72, right: 24, bottom: 24, left: 24 }
+    : { top: 60, right: 40, bottom: 60, left: 400 }
+
 async function fetchIsochrones(lat, lon, isoMode) {
   if (!HERE_KEY) return null
   const mode = isoMode === 'driving-car' ? 'car' : 'bicycle'
@@ -227,7 +271,12 @@ export default function Map({
   clusteringEnabled,
   initialPosition, onViewChange, onReady,
   detailPadding = 0, detailColumn = 0,
+  rail = null,
 }) {
+  const { lang } = useLang()
+  const langRef = useRef(lang)
+  langRef.current = lang
+  const railPopupRef = useRef(null)
   const containerRef = useRef(null)
   const mapRef = useRef(null)
   const [tooltip, setTooltip] = useState(null)
@@ -366,6 +415,82 @@ export default function Map({
         paint: { 'line-color': ['get', 'strokeColor'], 'line-width': 1.5, 'line-opacity': 0.9 },
       }, 'parades-circles')
 
+      // ── Rail view: lines and stations below the Prides ───────────────────
+      map.addImage('rail-station', railStationImage(), { pixelRatio: 2 })
+      map.addSource('rail-lines', { type: 'geojson', data: EMPTY })
+      map.addSource('rail-stations', { type: 'geojson', data: EMPTY })
+      map.addLayer({
+        id: 'rail-lines',
+        type: 'line',
+        source: 'rail-lines',
+        layout: { 'line-join': 'round', 'line-cap': 'round' },
+        paint: {
+          'line-color': RAIL_COLOR,
+          'line-opacity': 0.3,
+          'line-width': ['interpolate', ['linear'], ['zoom'], 6, 1, 10, 2],
+        },
+      }, 'parades-circles')
+      // Overlapping squares give way, nearest first: at a low zoom that is the
+      // grouping, and zooming in brings the rest back.
+      map.addLayer({
+        id: 'rail-stations',
+        type: 'symbol',
+        source: 'rail-stations',
+        layout: {
+          'icon-image': 'rail-station',
+          'symbol-sort-key': ['get', 'min'],
+        },
+        paint: { 'icon-opacity': RAIL_OPACITY },
+      }, 'parades-circles')
+      map.addLayer({
+        id: 'rail-labels',
+        type: 'symbol',
+        source: 'rail-stations',
+        minzoom: 9,
+        layout: {
+          'text-field': ['concat', ['get', 'name'], ' ', ['to-string', ['get', 'min']], '′'],
+          'text-font': ['Montserrat Medium', 'Open Sans Regular'],
+          'text-size': 11,
+          'text-offset': [0, 0.8],
+          'text-anchor': 'top',
+          'symbol-sort-key': ['get', 'min'],
+        },
+        paint: {
+          'text-color': RAIL_COLOR,
+          'text-opacity': RAIL_OPACITY,
+          'text-halo-color': '#0e0e0e',
+          'text-halo-width': 1.2,
+        },
+      }, 'parades-circles')
+
+      const railPopup = new maplibregl.Popup({ closeButton: false, closeOnClick: false, offset: 8, className: 'rail-popup' })
+      railPopupRef.current = railPopup
+      // Built from DOM nodes, not HTML: the names come from other people's feeds
+      const showStation = f => {
+        const s = f.properties
+        const l = langRef.current
+        const changes = s.transfers === 0 ? t('railDirect', l)
+          : s.transfers === 1 ? t('railTransfer', l) : tf('railTransfers', l, { n: s.transfers })
+        const el = document.createElement('div')
+        const name = document.createElement('strong')
+        name.textContent = s.name
+        el.append(name, document.createElement('br'), `${s.min} min · ${changes}`)
+        railPopup.setLngLat(f.geometry.coordinates).setDOMContent(el).addTo(map)
+      }
+      // Hover only with a mouse. After a tap the browser sends emulated mouse
+      // events ending in a mouseleave, which closed the popup the tap had
+      // just opened; on a touch screen the click handler below shows it.
+      if (!COARSE) {
+        map.on('mousemove', 'rail-stations', e => {
+          map.getCanvas().style.cursor = 'pointer'
+          if (e.features[0]) showStation(e.features[0])
+        })
+        map.on('mouseleave', 'rail-stations', () => {
+          map.getCanvas().style.cursor = ''
+          railPopup.remove()
+        })
+      }
+
       // ── Origin pin source + layers ────────────────────────────────────────
       map.addSource('origin', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } })
       map.addLayer({
@@ -419,7 +544,14 @@ export default function Map({
       map.on('click', async (e) => {
         if (isoPinningRef.current) return
         const f = pickAt(map, e.point)
-        if (!f) { onSelect(null); return }
+        if (!f) {
+          // A station is only looked at; tapping one must not close the
+          // detail it belongs to
+          const station = pickAt(map, e.point, ['rail-stations'])
+          if (station) { showStation(station); return }
+          onSelect(null)
+          return
+        }
 
         if (f.properties.cluster_id != null) {
           const zoom = await map.getSource('parades-cluster')
@@ -520,6 +652,26 @@ export default function Map({
     if (!map || !mapLoaded || selectedId) return
     map.setPadding({ top: 0, right: 0, bottom: 0, left: 0 })
   }, [selectedId, mapLoaded])
+
+  // ── Rail view: draw it, and show the whole two-hour reach ──────────────────
+  useEffect(() => {
+    const map = mapRef.current
+    if (!map || !mapLoaded || !map.getSource('rail-stations')) return
+    map.getSource('rail-lines').setData(rail ? railLinesGeo(rail) : EMPTY)
+    map.getSource('rail-stations').setData(rail ? railStationsGeo(rail) : EMPTY)
+    railPopupRef.current?.remove()
+    if (!rail?.stations.length) return
+    // The fit works inside the map's padding, and that follows the sheet a
+    // frame or two after the legend has made it taller
+    const id = setTimeout(() => {
+      const lons = rail.stations.map(s => s.lon), lats = rail.stations.map(s => s.lat)
+      map.fitBounds(
+        [[Math.min(...lons), Math.min(...lats)], [Math.max(...lons), Math.max(...lats)]],
+        { padding: railFitPadding(), maxZoom: 10, duration: 800 },
+      )
+    }, 150)
+    return () => clearTimeout(id)
+  }, [rail, mapLoaded])
 
   // ── Fly to view on switch ───────────────────────────────────────────────────
   useEffect(() => {

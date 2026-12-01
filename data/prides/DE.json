@@ -663,6 +663,11 @@
     "region": "Berlin",
     "lat": 52.52,
     "lon": 13.405,
+    "station": {
+      "name": "Berlin Hbf",
+      "lat": 52.525,
+      "lon": 13.3694
+    },
     "website": "https://csd-berlin.de/",
     "instagram": "https://www.instagram.com/csd.berlin.pride/",
     "firstYear": null,
@@ -2510,6 +2515,11 @@
     "region": "Hessen",
     "lat": 50.11,
     "lon": 8.682,
+    "station": {
+      "name": "Frankfurt (Main) Hbf",
+      "lat": 50.107,
+      "lon": 8.6633
+    },
     "website": "https://www.csd-frankfurt.de",
     "instagram": "https://www.instagram.com/csdfrankfurt/",
     "firstYear": null,
@@ -3391,6 +3401,11 @@
     "region": "Hamburg",
     "lat": 53.55,
     "lon": 10,
+    "station": {
+      "name": "Hamburg Hbf",
+      "lat": 53.5528,
+      "lon": 10.0067
+    },
     "website": "https://www.hamburg-pride.de",
     "instagram": "https://www.instagram.com/hamburgpride/",
     "firstYear": null,
@@ -4533,6 +4548,11 @@
     "region": "Nordrhein-Westfalen",
     "lat": 50.938,
     "lon": 6.96,
+    "station": {
+      "name": "Köln Hbf",
+      "lat": 50.9429,
+      "lon": 6.9589
+    },
     "website": null,
     "instagram": "https://www.instagram.com/cologneprideofficial/",
     "firstYear": null,
@@ -5738,6 +5758,11 @@
     "region": "Bayern",
     "lat": 48.137,
     "lon": 11.576,
+    "station": {
+      "name": "München Hbf",
+      "lat": 48.1402,
+      "lon": 11.56
+    },
     "website": "https://www.csd-muenchen.de",
     "instagram": "https://www.instagram.com/csdmuenchen/",
     "firstYear": null,
@@ -8174,6 +8199,11 @@
     "region": "Baden-Württemberg",
     "lat": 48.775,
     "lon": 9.18,
+    "station": {
+      "name": "Stuttgart Hbf",
+      "lat": 48.7843,
+      "lon": 9.1817
+    },
     "website": "https://www.csd-stuttgart.de",
     "instagram": null,
     "firstYear": null,

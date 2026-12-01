@@ -40,6 +40,12 @@ pnpm exec vite preview --port 4173 &
 # Skript IM REPO ablegen, sonst findet es playwright-core nicht
 ```
 
+**Die Probe muss einen Pride oeffnen, nicht nur die Startseite laden.** Mit
+MapLibre 6 fiel `map.isEasing()` weg. Die Uebersicht lief fehlerfrei, aber jedes
+geoeffnete Detail warf und riss die ganze App mit, vom Deploy am 29.11. bis zum
+Fix am 01.12.2026. Eine Zeile reicht: die Probe mit `#selected=de-berlin` laden
+und auf `pageerror` hoeren.
+
 Zwei Stolpersteine: `playwright-core` erwartet einen exakt passenden
 Chromium-Build (der Cache unter `AppData/Local/ms-playwright` passte nicht) —
 `chromium.launch({ channel: 'chrome' })` nutzt stattdessen das installierte
@@ -87,6 +93,20 @@ Dann aus einem sauberen Worktree deployen: `git worktree add <ordner> <commit>`,
 dort `pnpm install --frozen-lockfile`, `.env` und `og-cache/` hineinkopieren, bauen
 und `node scripts/deploy.mjs <branch>`. Unter Git Bash schreibt MSYS `--base=/`
 in einen Windows-Pfad um; fuer `vite preview --base=/` deshalb PowerShell nehmen.
+
+## Bahnzeiten einmal im Monat
+
+`pnpm run data:bahn` rechnet die Bahn-Ansicht neu (Phase J im Plan) und schreibt
+`data/rail/`. Danach committen und deployen, sonst bleibt die alte Rechnung live.
+Rechnet nur Prides mit Zielbahnhof (`station` in `data/prides/`); am 01.12.2026
+hatten den nur die acht Schaufenster-Prides. Jeder weitere DACH-Pride braucht einen,
+bevor er im 90-Tage-Fenster auftaucht.
+
+Das Skript haelt sich an `--budget` (600). Transitous spricht ab 720 Abfragen am Tag
+von Schwerlast und will vorher Bescheid wissen. Ein Pride kostet 50 bis 100
+Abfragen; sobald im Fruehjahr viele Termine ins Fenster ruecken, reicht ein Tag
+nicht mehr. Dann ueber mehrere Tage laufen lassen und vorher im Matrix-Kanal von
+Transitous Bescheid geben.
 
 ## Beim naechsten Paket-Update
 

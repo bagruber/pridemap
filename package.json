@@ -2,6 +2,7 @@
   "name": "pridemap",
   "private": true,
   "version": "0.1.0",
+  "license": "AGPL-3.0-only",
   "type": "module",
   "scripts": {
     "dev": "pnpm run data && vite",
@@ -17,6 +18,7 @@
     "data:status": "node scripts/data/status.mjs",
     "data:links": "node scripts/data/links.mjs",
     "data:abgleich": "node scripts/research/diff.mjs",
+    "data:bahn": "node scripts/rail/compute.mjs",
     "logo": "node scripts/logo-svg.mjs",
     "test": "vitest run"
   },

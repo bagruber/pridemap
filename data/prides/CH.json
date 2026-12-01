@@ -133,6 +133,11 @@
     "region": "Zürich",
     "lat": 47.376,
     "lon": 8.541,
+    "station": {
+      "name": "Zürich HB",
+      "lat": 47.3779,
+      "lon": 8.5403
+    },
     "website": "https://www.zurichpridefestival.ch",
     "instagram": "https://www.instagram.com/csd_zureich/",
     "firstYear": null,
