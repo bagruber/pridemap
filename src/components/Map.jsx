@@ -509,7 +509,9 @@ export default function Map({
     const map = mapRef.current
     if (!map || !mapLoaded || !selectedId) return
     if (detailPadding <= 0 && detailColumn <= 0) return
-    if (map.isEasing()) return
+    // MapLibre 6 dropped isEasing(); calling it threw and took the app down
+    // with every opened detail
+    if (map.isMoving()) return
     map.setPadding({ top: 0, right: detailColumn, bottom: detailPadding, left: 0 })
   }, [detailPadding, detailColumn, selectedId, mapLoaded])
 
