@@ -84,8 +84,8 @@ ab dem 25.11.2026 jedes neue Bild still, bis es am 29.11.2026 auffiel.
 Dieses Repo hat keinen CI-Workflow. Gebaut und veroeffentlicht wird ueber
 `pnpm run deploy` (GitHub-Pages-Spiegel, nur SPA) und `pnpm run deploy:hostinger`
 (kanonische Seite mit statischen Seiten, Weiterleitungen und Share-Bildern).
-Zuletzt deployt am 29.11.2026 von `624735c9` (80 Termine 2027, MapLibre 6), auf beide
-Branches.
+Zuletzt deployt am 01.12.2026 von `d9db6a57` (Bahn-Ansicht fuer fuenf Prides, davor
+am selben Tag der Absturz-Fix `1c766cf5`), auf beide Branches.
 
 Liegen im Arbeitsverzeichnis uncommittete Aenderungen, etwa eine laufende
 Upgrade-Welle in `package.json`, baut der Deploy sie sonst ungeprueft mit ein.
