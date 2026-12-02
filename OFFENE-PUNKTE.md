@@ -102,8 +102,14 @@ Rechnet nur Prides mit Zielbahnhof (`station` in `data/prides/`); am 01.12.2026
 hatten den nur die acht Schaufenster-Prides. Jeder weitere DACH-Pride braucht einen,
 bevor er im 90-Tage-Fenster auftaucht.
 
-Das Skript haelt sich an `--budget` (600). Transitous spricht ab 720 Abfragen am Tag
-von Schwerlast und will vorher Bescheid wissen. Ein Pride kostet 50 bis 150
+Seit dem 02.12.2026 gehoert die U-Bahn zum Filter. Das Skript rechnet jede Datei neu,
+die mit einem anderen Filter entstand; der naechste Lauf faellt deshalb fuer alle
+sieben uebrigen Schaufenster an, rund 700 Abfragen, also zwei Tage.
+
+Das Skript haelt sich an `--budget` (600) je Lauf, zaehlt aber nicht mit, was am
+selben Tag schon lief. Nach Probeabfragen das Budget von Hand kleiner setzen.
+Transitous spricht ab 720 Abfragen am Tag von Schwerlast und will vorher Bescheid
+wissen. Ein Pride kostet 50 bis 150
 Abfragen; sobald im Fruehjahr viele Termine ins Fenster ruecken, reicht ein Tag
 nicht mehr. Dann ueber mehrere Tage laufen lassen und vorher im Matrix-Kanal von
 Transitous Bescheid geben.

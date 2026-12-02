@@ -25,7 +25,11 @@ import {
 
 const API = 'https://api.transitous.org/api'
 const USER_AGENT = 'pridemap-bahn/1.0 (+https://pridemap.net)'
-const MODES = 'REGIONAL_RAIL,REGIONAL_FAST_RAIL,SUBURBAN'
+// The U-Bahn counts as the last mile in the target city. Vienna's S-Bahn trunk
+// line bypasses the Hauptbahnhof, and without it Tulln came out at 112 minutes
+// with a detour via Deutsch-Wagram instead of 52 (02.12.2026). Only stations
+// served by trains are shown either way (isStation).
+const MODES = 'REGIONAL_RAIL,REGIONAL_FAST_RAIL,SUBURBAN,SUBWAY'
 const LIMIT = 120 // minutes, door of the first train to the end of the last
 const REACH = 150 // bulk radius; its durations include the wait at the target
 const HORIZON = 90 // days the loaded timetables reach
@@ -182,7 +186,7 @@ for (const job of jobs) {
   const file = `${OUT}/${pride.id}.json`
   if (!force && existsSync(file)) {
     const old = JSON.parse(readFileSync(file, 'utf8'))
-    if (old.date === date && old.arrival === arrival && old.computed >= addDays(today, -25)) {
+    if (old.date === date && old.arrival === arrival && old.modes === MODES && old.computed >= addDays(today, -25)) {
       console.log(`${pride.id}: aktuell (${old.computed})`)
       continue
     }
@@ -194,7 +198,7 @@ for (const job of jobs) {
     const json = JSON.stringify({
       pride: pride.id, station: pride.station.name,
       date, arrival, standIn: job.standIn, prideDate: job.prideDate,
-      computed: today, modes: 'regional',
+      computed: today, modes: MODES,
       stations: r.stations, lines: r.lines,
     })
     writeFileSync(file, json + '\n')
