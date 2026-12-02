@@ -38,6 +38,7 @@ const NEAR_M = 3000 // closer than this a station belongs to the Pride's own cit
 const SHOWCASE = [
   'de-berlin', 'de-hamburg', 'de-koln', 'de-munchen',
   'ch-zurich', 'at-wien', 'de-frankfurt-am-main', 'de-stuttgart',
+  'de-bremen', 'de-leipzig', 'de-hannover',
 ]
 const OUT = 'data/rail'
 

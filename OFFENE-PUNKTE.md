@@ -98,8 +98,8 @@ in einen Windows-Pfad um; fuer `vite preview --base=/` deshalb PowerShell nehmen
 
 `pnpm run data:bahn` rechnet die Bahn-Ansicht neu (Phase J im Plan) und schreibt
 `data/rail/`. Danach committen und deployen, sonst bleibt die alte Rechnung live.
-Rechnet nur Prides mit Zielbahnhof (`station` in `data/prides/`); am 01.12.2026
-hatten den nur die acht Schaufenster-Prides. Jeder weitere DACH-Pride braucht einen,
+Rechnet nur Prides mit Zielbahnhof (`station` in `data/prides/`); am 02.12.2026
+hatten den nur die elf Schaufenster-Prides. Jeder weitere DACH-Pride braucht einen,
 bevor er im 90-Tage-Fenster auftaucht.
 
 Seit dem 02.12.2026 gehoert die U-Bahn zum Filter. Das Skript rechnet jede Datei neu,

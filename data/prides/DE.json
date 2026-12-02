@@ -1097,6 +1097,11 @@
     "region": "Bremen",
     "lat": 53.075,
     "lon": 8.808,
+    "station": {
+      "name": "Bremen Hbf",
+      "lat": 53.0835,
+      "lon": 8.8138
+    },
     "website": "https://www.csd-bremen.org/",
     "instagram": "https://www.instagram.com/csdbremen/",
     "firstYear": null,
@@ -3521,6 +3526,11 @@
     "region": "Niedersachsen",
     "lat": 52.374,
     "lon": 9.738,
+    "station": {
+      "name": "Hannover Hbf",
+      "lat": 52.3773,
+      "lon": 9.7414
+    },
     "website": "https://www.hannovercsd.de",
     "instagram": "https://www.instagram.com/csd_hannover/",
     "firstYear": null,
@@ -4847,6 +4857,11 @@
     "region": "Sachsen",
     "lat": 51.34,
     "lon": 12.374,
+    "station": {
+      "name": "Leipzig Hbf",
+      "lat": 51.3458,
+      "lon": 12.3822
+    },
     "website": "https://www.csd-leipzig.de",
     "instagram": null,
     "firstYear": null,
