@@ -84,8 +84,8 @@ ab dem 25.11.2026 jedes neue Bild still, bis es am 29.11.2026 auffiel.
 Dieses Repo hat keinen CI-Workflow. Gebaut und veroeffentlicht wird ueber
 `pnpm run deploy` (GitHub-Pages-Spiegel, nur SPA) und `pnpm run deploy:hostinger`
 (kanonische Seite mit statischen Seiten, Weiterleitungen und Share-Bildern).
-Zuletzt deployt am 02.12.2026 von `cd6a89d8` (Bahn-Ansicht jetzt fuer sieben Prides,
-Wien zurueckgehalten), auf beide Branches.
+Zuletzt deployt am 02.12.2026 von `dc31cebe` (Bahn-Ansicht fuer alle acht
+Schaufenster-Prides, Wien mit U-Bahn), auf beide Branches.
 
 Liegen im Arbeitsverzeichnis uncommittete Aenderungen, etwa eine laufende
 Upgrade-Welle in `package.json`, baut der Deploy sie sonst ungeprueft mit ein.
