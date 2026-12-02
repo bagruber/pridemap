@@ -84,8 +84,8 @@ ab dem 25.11.2026 jedes neue Bild still, bis es am 29.11.2026 auffiel.
 Dieses Repo hat keinen CI-Workflow. Gebaut und veroeffentlicht wird ueber
 `pnpm run deploy` (GitHub-Pages-Spiegel, nur SPA) und `pnpm run deploy:hostinger`
 (kanonische Seite mit statischen Seiten, Weiterleitungen und Share-Bildern).
-Zuletzt deployt am 01.12.2026 von `d9db6a57` (Bahn-Ansicht fuer fuenf Prides, davor
-am selben Tag der Absturz-Fix `1c766cf5`), auf beide Branches.
+Zuletzt deployt am 02.12.2026 von `cd6a89d8` (Bahn-Ansicht jetzt fuer sieben Prides,
+Wien zurueckgehalten), auf beide Branches.
 
 Liegen im Arbeitsverzeichnis uncommittete Aenderungen, etwa eine laufende
 Upgrade-Welle in `package.json`, baut der Deploy sie sonst ungeprueft mit ein.
@@ -103,7 +103,7 @@ hatten den nur die acht Schaufenster-Prides. Jeder weitere DACH-Pride braucht ei
 bevor er im 90-Tage-Fenster auftaucht.
 
 Das Skript haelt sich an `--budget` (600). Transitous spricht ab 720 Abfragen am Tag
-von Schwerlast und will vorher Bescheid wissen. Ein Pride kostet 50 bis 100
+von Schwerlast und will vorher Bescheid wissen. Ein Pride kostet 50 bis 150
 Abfragen; sobald im Fruehjahr viele Termine ins Fenster ruecken, reicht ein Tag
 nicht mehr. Dann ueber mehrere Tage laufen lassen und vorher im Matrix-Kanal von
 Transitous Bescheid geben.
