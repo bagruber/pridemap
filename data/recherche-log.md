@@ -444,3 +444,17 @@ nannte die Daten 2026; jedes Datum hier mit eigener Quelle nachgelesen):
   - `announced`: Barcelona 18.07. (Nacio Digital), Valencia 20.06. (Stadt Valencia und
     VilaWeb; Lambda zog den Zug vor, um sich von den Gay Games abzugrenzen), Lissabon
     06.06. (esqrever.com).
+
+## 2026-12-07 — Prishtina Pride nachgetragen, erster Pride im Kosovo
+
+Benedict nannte Prishtina Pride, den einzigen Pride im Kosovo, mit Termin und Quellen.
+Bis dahin hatte die Karte kein Land XK, obwohl Laendername, Flagge und Rainbow-Map-Wert
+schon angelegt waren.
+
+- **Neu:** `xk-prishtina`, Prishtina Pride, Veranstalter CEL Kosova. Ort per Nominatim
+  (Prishtinë, Rajoni i Prishtinës), Name der Stadt wie bei Tirana in der bestimmten Form
+  „Prishtina“, deutsch und englisch „Pristina“. Website prishtinapride.org, Instagram
+  @prishtina_pride. Groesse geschaetzt: klein.
+- **2026 confirmed:** 05.06.2026, Beginn 11:30 (Aufstellung), Treffpunkt Skanderbeg
+  Square, laut prishtinapride.org und cel-ks.org. Die Parade selbst startet um 12:00.
+- **2027:** noch kein Termin. prishtinapride.org zeigt noch die Pride Week 2026.

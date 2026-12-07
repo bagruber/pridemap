@@ -1,0 +1,50 @@
+[
+  {
+    "id": "xk-prishtina",
+    "legacyIds": [],
+    "name": "Prishtina Pride",
+    "aka": [],
+    "city": "Prishtina",
+    "cityNames": {
+      "de": "Pristina",
+      "en": "Pristina"
+    },
+    "country": "XK",
+    "region": "Rajoni i Prishtinës",
+    "lat": 42.664,
+    "lon": 21.164,
+    "website": "https://prishtinapride.org",
+    "instagram": "https://www.instagram.com/prishtina_pride/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-06-05",
+        "status": "confirmed",
+        "startTime": "11:30",
+        "meetingPoint": "Skanderbeg Square",
+        "sources": [
+          {
+            "url": "https://prishtinapride.org/en/ngjarjet",
+            "checked": "2026-12-07"
+          },
+          {
+            "url": "https://cel-ks.org/en/prideweek/prishtina-pride-week-2026/",
+            "checked": "2026-12-07"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://prishtinapride.org/en/ngjarjet",
+        "kind": "official",
+        "checked": "2026-12-07"
+      }
+    ],
+    "notes": "Neu am 2026-12-07, nachgetragen fuer 2026. Veranstalter CEL Kosova (cel-ks.org), dazu facebook.com/PrishtinaPrideWeek. Aufstellung 11:30, die Parade startet um 12:00. Ort per Nominatim: Prishtinë, Rajoni i Prishtinës."
+  }
+]
