@@ -11744,6 +11744,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pridemap.net/en/kyiv-pride/"/>
   </url>
   <url>
+    <loc>https://pridemap.net/de/prishtina-pride/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pridemap.net/de/prishtina-pride/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pridemap.net/en/prishtina-pride/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pridemap.net/en/prishtina-pride/"/>
+  </url>
+  <url>
+    <loc>https://pridemap.net/en/prishtina-pride/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pridemap.net/de/prishtina-pride/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pridemap.net/en/prishtina-pride/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pridemap.net/en/prishtina-pride/"/>
+  </url>
+  <url>
     <loc>https://pridemap.net/de/csd-pride-albanien/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
@@ -12426,6 +12444,24 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://pridemap.net/de/csd-pride-ukraine/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://pridemap.net/en/pride-ukraine/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pridemap.net/en/pride-ukraine/"/>
+  </url>
+  <url>
+    <loc>https://pridemap.net/de/csd-pride-kosovo/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pridemap.net/de/csd-pride-kosovo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pridemap.net/en/pride-kosovo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pridemap.net/en/pride-kosovo/"/>
+  </url>
+  <url>
+    <loc>https://pridemap.net/en/pride-kosovo/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pridemap.net/de/csd-pride-kosovo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pridemap.net/en/pride-kosovo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pridemap.net/en/pride-kosovo/"/>
   </url>
   <url>
     <loc>https://pridemap.net/de/csd-termine-januar/</loc>
