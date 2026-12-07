@@ -19,8 +19,9 @@ export const TIME_BUCKETS = [
 export const PAST_COLOR = import.meta.env.VITE_COLORFUL_PAST === 'true' ? '#8253a2' : '#4e3d61'
 
 // A date nobody has announced yet. Drawn as an unfilled ring, so this is the
-// stroke colour, never a fill.
-export const OPEN_COLOR = '#9a9a9a'
+// stroke colour, never a fill. Dark enough that the dated Prides stand out in
+// the off-season, when most rings are open, and still 3:1 on the land colour.
+export const OPEN_COLOR = '#6b6b6b'
 
 export function colorForDays(days) {
   if (days == null) return OPEN_COLOR
