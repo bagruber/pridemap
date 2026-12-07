@@ -84,8 +84,9 @@ ab dem 25.11.2026 jedes neue Bild still, bis es am 29.11.2026 auffiel.
 Dieses Repo hat keinen CI-Workflow. Gebaut und veroeffentlicht wird ueber
 `pnpm run deploy` (GitHub-Pages-Spiegel, nur SPA) und `pnpm run deploy:hostinger`
 (kanonische Seite mit statischen Seiten, Weiterleitungen und Share-Bildern).
-Zuletzt deployt am 02.12.2026 von `a590aa18` (Bahn-Ansicht fuer elf
-Schaufenster-Prides, neu Bremen, Leipzig und Hannover), auf beide Branches.
+Zuletzt deployt am 07.12.2026 von `79a1f61a` (Termine 2027 fuer 110 Prides), auf
+beide Branches. Die Bahn-Arbeit vom 05. und 07.12. (U-Bahn, Busnamen, Graz, Nuernberg)
+lag dabei als Stash beiseite, live ist die Bahn-Ansicht noch auf dem Stand `a590aa18`.
 
 Liegen im Arbeitsverzeichnis uncommittete Aenderungen, etwa eine laufende
 Upgrade-Welle in `package.json`, baut der Deploy sie sonst ungeprueft mit ein.
