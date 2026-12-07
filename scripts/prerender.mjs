@@ -182,9 +182,10 @@ function eventPage(p, lang) {
     { lang: 'x-default', href: eventUrl('en', slug) },
   ]
 
+  // The year goes in the title because that is how people search: "CSD Köln 2027"
   const title = lang === 'de'
-    ? `${p.name} – Termin, Ort & Infos | Pride Map`
-    : `${p.name} – Date, Location & Info | Pride Map`
+    ? `${p.name} ${p.year} – Termin, Ort & Infos | Pride Map`
+    : `${p.name} ${p.year} – Date, Location & Info | Pride Map`
   const where = `${city}${p.region ? ` (${p.region})` : ''}, ${country}`
   const description = p.open
     ? (lang === 'de'
@@ -442,7 +443,9 @@ for (const lang of LANGS) {
 ${footer(lang)}`
   write(`/${lang}/`, shell({
     lang,
-    title: `${heading} – ${parades.length} Prides | Pride Map`,
+    title: lang === 'de'
+      ? `CSD & Pride Karte ${YEAR} – alle Termine in Europa | Pride Map`
+      : `Pride Map ${YEAR} – every Pride parade in Europe on one map`,
     description: T[lang].aboutMap,
     canonical: `${ORIGIN}/${lang}/`,
     alternates, image: absolute('/og-image.png'),
@@ -603,8 +606,24 @@ const homeJsonld = JSON.stringify({
     })),
   ],
 })
+// The map app replaces whatever sits in #root when it mounts. Until then, and
+// for crawlers that never run it, the root carries a heading, a line of text
+// and the links into the hubs instead of an empty div.
+const rootIntro = `<div id="root"><main class="pre">
+  <h1>Pride Map ${YEAR} – every Pride parade in Europe on one map</h1>
+  <p>${escapeHtml(T.en.aboutMap)} <a href="/de/" hreflang="de" lang="de">Auf Deutsch: CSD &amp; Pride Termine ${YEAR}</a></p>
+  <h2>By month</h2><div class="chips">${monthChips('en')}</div>
+  <h2>By country</h2><div class="chips">${countryChips('en')}</div>
+</main></div>`
+const rootStyle = '<style>.pre{max-width:760px;margin:0 auto;padding:48px 20px;font:15px/1.5 system-ui,sans-serif;color:#9a9a9a}' +
+  '.pre h1{color:#e8e8e8;font-size:28px;line-height:1.2;margin:0 0 12px}.pre h2{color:#e8e8e8;font-size:16px;margin:28px 0 10px}' +
+  '.pre a{color:#c8c8c8}.pre .chips{display:flex;flex-wrap:wrap;gap:6px 14px}</style>'
 const indexPath = `${DIST}/index.html`
-fs.writeFileSync(indexPath, fs.readFileSync(indexPath, 'utf8')
+const indexHtml = fs.readFileSync(indexPath, 'utf8')
+if (!indexHtml.includes('<div id="root"></div>')) throw new Error('dist/index.html: <div id="root"></div> nicht gefunden')
+fs.writeFileSync(indexPath, indexHtml
+  .replace('</head>', `${rootStyle}\n</head>`)
+  .replace('<div id="root"></div>', rootIntro)
   .replace('</body>', `<script type="application/ld+json">${homeJsonld}</script>\n</body>`))
 
 const imageCount = copyShareImages()
