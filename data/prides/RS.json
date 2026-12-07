@@ -27,8 +27,14 @@
     "editions": [
       {
         "year": 2026,
-        "date": "2026-09-19",
-        "status": "unverified"
+        "date": "2026-09-05",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://prajd.rs/beograd-prajd-protestna-etnja-zakazana-za-5-septembar/",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],

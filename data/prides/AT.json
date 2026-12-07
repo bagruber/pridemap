@@ -44,16 +44,16 @@
     "legacyIds": [
       "csd-bregenz-csd-vorarlberg-2026-2026-06-27"
     ],
-    "name": "CSD Bregenz",
+    "name": "CSD Vorarlberg",
     "aka": [
-      "CSD Vorarlberg"
+      "CSD Bregenz"
     ],
     "city": "Bregenz",
     "country": "AT",
     "region": "Vorarlberg",
     "lat": 47.503,
     "lon": 9.748,
-    "website": null,
+    "website": "https://csd-vlbg.at",
     "instagram": "https://www.instagram.com/csdvorarlberg/",
     "firstYear": null,
     "size": "small",
@@ -64,10 +64,21 @@
         "year": 2026,
         "date": "2026-06-27",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-26",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://csd-vlbg.at",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "Am 2026-12-07 nach dem Veranstalter umbenannt (vorher CSD Bregenz). csd-vlbg.at nennt fuer 2027 nur den Termin, keinen Ort; 2023 und 2026 war er in Bregenz."
   },
   {
     "id": "at-deutschlandsberg",
@@ -111,6 +122,11 @@
     "region": "Steiermark",
     "lat": 47.07,
     "lon": 15.439,
+    "station": {
+      "name": "Graz Hbf",
+      "lat": 47.0719,
+      "lon": 15.4169
+    },
     "website": null,
     "instagram": null,
     "firstYear": null,

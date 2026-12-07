@@ -58,8 +58,14 @@
     "editions": [
       {
         "year": 2026,
-        "date": "2026-06-28",
-        "status": "unverified"
+        "date": "2026-07-18",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://naciodigital.cat/societat/el-pride-barcelona-mostra-totes-les-realitats-en-una-manifestacio-multitudinaria.html",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -322,6 +328,17 @@
         "year": 2026,
         "date": "2026-07-04",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-07-03",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.madridcitytourism.com/agenda/manifestacion-estatal-orgullo-lgtbiqa",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -653,8 +670,18 @@
     "editions": [
       {
         "year": 2026,
-        "date": "2026-06-27",
-        "status": "unverified"
+        "date": "2026-06-20",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.valencia.es/cas/actualidad/-/content/tr%C3%A1fico-manifestaci%C3%B3n-d%C3%ADa-del-orgullo-val%C3%A8ncia",
+            "checked": "2026-12-07"
+          },
+          {
+            "url": "https://www.vilaweb.cat/noticies/lambda-orgull-valencia-2026/",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],

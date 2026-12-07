@@ -115,6 +115,17 @@
         "year": 2026,
         "date": "2026-06-27",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-26",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://dublinpride.ie/parade/",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],

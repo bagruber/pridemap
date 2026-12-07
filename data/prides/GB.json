@@ -46,7 +46,7 @@
     "region": "Northern Ireland",
     "lat": 54.597,
     "lon": -5.93,
-    "website": null,
+    "website": "https://belfastpride.com",
     "instagram": null,
     "firstYear": null,
     "size": "large",
@@ -70,13 +70,6 @@
       }
     ],
     "sources": [],
-    "todo": [
-      {
-        "task": "link",
-        "since": "2026-10-19",
-        "note": "Website https://belfastpride.org.uk entfernt: die Domain existiert nicht (DNS, mit und ohne www, data:links am 2026-10-19). Website oder Instagram suchen oder neu zuordnen."
-      }
-    ],
     "notes": ""
   },
   {
@@ -116,11 +109,13 @@
       {
         "year": 2027,
         "date": "2027-05-29",
-        "status": "announced",
+        "status": "confirmed",
+        "startTime": "12:00",
+        "meetingPoint": "Victoria Square",
         "sources": [
           {
-            "url": "https://www.csd-termine.de/europa/csd-pride-birmingham.html",
-            "checked": "2026-10-20"
+            "url": "https://birminghampride.com/faqs/",
+            "checked": "2026-12-07"
           }
         ]
       }
@@ -163,14 +158,16 @@
     "legacyIds": [
       "bourne-pride-2026-2026-07-11"
     ],
-    "name": "Bourne Pride",
-    "aka": [],
-    "city": "Bourne",
+    "name": "Bourne Free",
+    "aka": [
+      "Bourne Pride"
+    ],
+    "city": "Bournemouth",
     "country": "GB",
-    "region": "Lincolnshire",
-    "lat": 52.77,
-    "lon": -0.378,
-    "website": null,
+    "region": "Dorset",
+    "lat": 50.72,
+    "lon": -1.88,
+    "website": "https://bournefree.co.uk",
     "instagram": null,
     "firstYear": null,
     "size": "small",
@@ -180,7 +177,13 @@
       {
         "year": 2026,
         "date": "2026-07-11",
-        "status": "unverified"
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.gaybournemouth.net/item/295-bourne-free-2026-dates",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -292,6 +295,17 @@
         "year": 2026,
         "date": "2026-07-11",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-07-10",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://bristolpride.co.uk",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -350,6 +364,17 @@
         "year": 2026,
         "date": "2026-06-06",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-12",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://pridecanterbury.com",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -462,7 +487,7 @@
     "region": "Cheshire",
     "lat": 53.19,
     "lon": -2.89,
-    "website": null,
+    "website": "https://chesterpride.co.uk",
     "instagram": null,
     "firstYear": null,
     "size": "small",
@@ -511,6 +536,17 @@
         "year": 2026,
         "date": "2026-06-13",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-12",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.chesterfield.co.uk/events/chesterfield-pride",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -595,6 +631,17 @@
         "year": 2026,
         "date": "2026-08-15",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-07-17",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://www.croydonpride.org.uk/",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -880,6 +927,17 @@
         "year": 2026,
         "date": "2026-05-09",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-05-08",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://www.exeterpride.co.uk",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -908,6 +966,17 @@
         "year": 2026,
         "date": "2026-06-20",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-26",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://www.exmouthpride.co.uk",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -955,7 +1024,7 @@
     "region": "Scotland",
     "lat": 55.864,
     "lon": -4.252,
-    "website": null,
+    "website": "https://glasgowspride.org",
     "instagram": null,
     "firstYear": null,
     "size": "large",
@@ -979,13 +1048,6 @@
       }
     ],
     "sources": [],
-    "todo": [
-      {
-        "task": "link",
-        "since": "2026-10-19",
-        "note": "Website https://glasgowpride.org.uk entfernt: die Domain existiert nicht (DNS, mit und ohne www, data:links am 2026-10-19). Website oder Instagram suchen oder neu zuordnen."
-      }
-    ],
     "notes": ""
   },
   {
@@ -1067,7 +1129,7 @@
     "region": "West Yorkshire",
     "lat": 53.741,
     "lon": -2.01,
-    "website": null,
+    "website": "https://happyvalleypride.co.uk",
     "instagram": null,
     "firstYear": null,
     "size": "small",
@@ -1090,11 +1152,11 @@
     ],
     "name": "Herts Pride",
     "aka": [],
-    "city": "Hertford",
+    "city": "Watford",
     "country": "GB",
     "region": "Hertfordshire",
-    "lat": 51.796,
-    "lon": -0.079,
+    "lat": 51.655,
+    "lon": -0.396,
     "website": null,
     "instagram": null,
     "firstYear": null,
@@ -1105,7 +1167,13 @@
       {
         "year": 2026,
         "date": "2026-08-22",
-        "status": "unverified"
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.watford.gov.uk/news/article/1041/herts-pride-returns-for-its-14th-celebration-in-cassiobury-park-22-aug-",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -1125,7 +1193,7 @@
     "region": "East Yorkshire",
     "lat": 53.745,
     "lon": -0.333,
-    "website": null,
+    "website": "https://prideinhull.co.uk",
     "instagram": null,
     "firstYear": null,
     "size": "medium",
@@ -1139,13 +1207,6 @@
       }
     ],
     "sources": [],
-    "todo": [
-      {
-        "task": "link",
-        "since": "2026-10-19",
-        "note": "Website https://hullpride.co.uk entfernt: die Domain existiert nicht (DNS, mit und ohne www, data:links am 2026-10-19). Website oder Instagram suchen oder neu zuordnen."
-      }
-    ],
     "notes": ""
   },
   {
@@ -1246,6 +1307,17 @@
         "year": 2026,
         "date": "2026-07-18",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-07-18",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://www.leedspride.com/faq",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -1405,6 +1477,17 @@
         "year": 2026,
         "date": "2026-07-04",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-07-03",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://prideinlondon.org",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -1508,7 +1591,7 @@
     "region": "Tyne and Wear",
     "lat": 54.978,
     "lon": -1.618,
-    "website": null,
+    "website": "https://newcastlepride.co.uk",
     "instagram": null,
     "firstYear": null,
     "size": "medium",
@@ -1529,16 +1612,20 @@
         "year": 2026,
         "date": "2026-07-25",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-07-24",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://newcastlepride.co.uk",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],
-    "todo": [
-      {
-        "task": "link",
-        "since": "2026-10-19",
-        "note": "Website https://newcastlepride.org.uk entfernt: die Domain existiert nicht (DNS, mit und ohne www, data:links am 2026-10-19). Website oder Instagram suchen oder neu zuordnen."
-      }
-    ],
     "notes": ""
   },
   {
@@ -1808,6 +1895,17 @@
         "year": 2026,
         "date": "2026-06-06",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-12",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.visitsoutheastengland.com/events/portsmouth-pride-p2950221",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -1995,14 +2093,16 @@
     "legacyIds": [
       "sheffield-pride-csd-sheffield-2026-2026-06-20"
     ],
-    "name": "Sheffield Pride",
-    "aka": [],
+    "name": "Kelham Pride",
+    "aka": [
+      "Sheffield Pride"
+    ],
     "city": "Sheffield",
     "country": "GB",
     "region": "South Yorkshire",
     "lat": 53.381,
     "lon": -1.47,
-    "website": "https://sheffieldpride.org",
+    "website": "https://kelhampride.com",
     "instagram": null,
     "firstYear": null,
     "size": "large",
@@ -2013,6 +2113,17 @@
         "year": 2026,
         "date": "2026-06-20",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-19",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://kelhampride.com/",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -2250,7 +2361,7 @@
     "region": "Devon",
     "lat": 50.463,
     "lon": -3.525,
-    "website": null,
+    "website": "https://www.torbaypride.co.uk",
     "instagram": null,
     "firstYear": null,
     "size": "small",
@@ -2261,6 +2372,19 @@
         "year": 2026,
         "date": "2026-06-13",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-12",
+        "status": "confirmed",
+        "startTime": "12:00",
+        "meetingPoint": "Princess Gardens, Torbay Road",
+        "sources": [
+          {
+            "url": "https://www.torbaypride.co.uk",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -2407,7 +2531,7 @@
     "region": "West Sussex",
     "lat": 50.818,
     "lon": -0.372,
-    "website": null,
+    "website": "https://worthingpride.com",
     "instagram": null,
     "firstYear": null,
     "size": "medium",
@@ -2421,13 +2545,6 @@
       }
     ],
     "sources": [],
-    "todo": [
-      {
-        "task": "link",
-        "since": "2026-10-19",
-        "note": "Website https://worthingpride.org entfernt: die Domain existiert nicht (DNS, mit und ohne www, data:links am 2026-10-19). Website oder Instagram suchen oder neu zuordnen."
-      }
-    ],
     "notes": ""
   },
   {
@@ -2463,6 +2580,17 @@
         "year": 2026,
         "date": "2026-05-30",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-05",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://www.yorkpride.org.uk",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],

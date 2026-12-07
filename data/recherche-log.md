@@ -345,3 +345,102 @@ ersten Durchgang stehen unveraendert dort. Die UK-Seite fuer 2027 gibt es weiter
   schreibt, die Demonstration finde „wie gewohnt samstags“ statt. Ein eigenes Datum fuer
   2027 steht dort noch nicht, deshalb weiter `announced`.
 - Stand danach: 80 von 651 Prides haben einen Termin fuer 2027, einer davon bestaetigt.
+
+---
+
+## 2026-12-07 — PinkUk als Hinweisliste, 81 grosse Prides beim Veranstalter geprueft
+
+Benedict nannte https://pinkuk.com/events/gay-pride-2027/europe/uk und hatte Termine fuer
+Turin, Mailand, Paris und andere gelesen. Dafuer gibt es jetzt den Parser
+`pinkuk-<land>` (21 Laender mit Seite fuer 2027). Ausserdem lief `data:abgleich` noch einmal
+gegen csd-termine.de (/deutschland 70 Eintraege, /europa 15). Die UK-Seite von
+gayprideshop fuer 2027 gibt es weiterhin nicht (404). Berichte in `data/abgleich/2026-12-07-*`.
+
+**PinkUk taugt nur als Hinweisliste.** Die Seite nennt keine Quellen, und bei mehrtaegigen
+Prides steht der Beginn der Festwoche statt des Umzugs: Koeln 11.06. statt 04.07., Stockholm
+02.08., Helsinki 28.06., Prag 02.08., Turin 18.06. Daraus wurde kein Datum direkt
+uebernommen. Stattdessen wurden 81 Prides beim Veranstalter nachgeschlagen: alle grossen
+ausserhalb DE ohne Termin 2027 und alle bekannten mit einem PinkUk-Hinweis, dazu Turin.
+Stichproben von Hand (London, Leeds, Birmingham, Torbay, Helsinki, Oslo, Prag, Paris,
+Bruessel, Dublin, Amsterdam) stimmten wortgleich.
+
+- **30 Ausgaben 2027 neu oder hochgestuft.**
+  - **Bestaetigt beim Veranstalter (24):**
+    - GB: London 03.07., Birmingham 29.05. (Parade 12:00 ab Victoria Square), Bristol 10.07.
+      („Pride Day“), Canterbury 12.06., Croydon 17.07., Exeter 08.05., Exmouth 26.06.,
+      Leeds 18.07. (Parade am Sonntag), Newcastle 24.07., Torbay 12.06. (12:00 ab Princess
+      Gardens), York 05.06.
+    - Uebriges Europa: Paris 26.06. (wieder im Juni nach dem 03.10.2026), Turin/EuroPride
+      26.06., Dublin 26.06., Bruessel 15.05., Amsterdam 07.08. (Canal Parade 12:00 ab
+      Oosterdok), CSD Vorarlberg 26.06., Prag 07.08., Aalborg 10.07., Aarhus 29.05.,
+      Helsinki 03.07., Oslo 26.06., West Pride Goeteborg 12.06., Sundsvall 10.07.
+  - **Nur angekuendigt (6):**
+    - Chesterfield 12.06. und Portsmouth 12.06. (Tourismus-Kalender)
+    - Madrid 03.07. (madridcitytourism.com)
+    - Budapest 22.05. (HVG zitiert die Veranstalter; budapestpride.com sperrt Abrufe mit 403)
+    - Aus csd-termine.de: Wesel 10.07., Rathenow 28.08.
+- **Neu:** `de-gardelegen`, CSD Gardelegen, 22.05.2027, per Nominatim verortet,
+  `todo: link`.
+- **Umbenannt:** `at-bregenz` heisst nach dem Veranstalter CSD Vorarlberg, vorher CSD
+  Bregenz (jetzt in `aka`). Fuer 2027 nennt csd-vlbg.at keinen Ort.
+- **Websites ergaenzt, wo leer:** Torbay, Newcastle, Hebden Bridge, Worthing, Chester, Hull,
+  Glasgow, Belfast, Poznan, Chisinau, CSD Vorarlberg.
+- **Helsinki:** Die finnische Seite nennt Samstag 3.7.2027, die englische „Saturday, July
+  4“, aber der 4.7. ist ein Sonntag. Uebernommen ist der 3.7.
+- **Stand danach:** 108 von 652 Prides haben einen Termin fuer 2027, 25 davon bestaetigt.
+
+**Nur Festwoche, kein Umzugstag:**
+- Brighton (30.07.–02.08.), Manchester (27.–30.08.), Hebden Bridge (17.–25.07.), Worthing
+  (16.–17.07.)
+- Kopenhagen (14.–22.08.), Stockholm (02.–08.08.), Bergen (28.05.–05.06.)
+- Sitges (09.–13.06.), Antwerpen („August 2027“), Rotterdam (16.–26.09.)
+- Wien: nur „Juni 2027“, die 31. Regenbogenparade.
+
+Im monatlichen Lauf wieder schauen.
+
+**Spuren, von einem Menschen zu entscheiden:**
+- **Ort oder Identitaet zweifelhaft:**
+  - `gb-bourne` „Bourne Pride“ in Bourne (Lincs): Das Datum 2026 passt zu Bourne Free in
+    Bournemouth, ein Pride in Bourne wurde nicht gefunden.
+  - `gb-hertford` „Herts Pride“: findet im Cassiobury Park in Watford statt.
+  - `gb-sheffield`: Die Website sheffieldpride.org gehoert zu Sheffield, Massachusetts. Das
+    Datum 2026 passt zu Kelham Pride (kelhampride.com, 2027 am 19.06.).
+  - „CSD Burgenlandkreis“ (csd-termine.de, 07.08.2027, Instagram csd_blk) ist vielleicht der
+    bisherige `de-naumburg-saale`.
+- **Veranstalter gewechselt:**
+  - Manchester: jetzt Manchester Village Pride CIC (manchestervillagepride.org).
+  - Liverpool: lcrpride.co.uk und prideinliverpool.co.uk.
+  - Newcastle: Curious Arts.
+  - Cork: Cork Community Pride (corkcommunitypride.ie).
+  - Mailand: Nach Il Giorno koennte der Termin 2027 vom Ende Juni wegruecken.
+- **Datum 2026 bei uns vermutlich falsch** (sichtbar als „2026 war am …“):
+  - Bukarest 13.06. statt 27.06., Chisinau 21.06. statt 14.06., Kyjiw 21.06. statt 28.06.
+  - Belgrad 05.09. statt 19.09., Barcelona 18.07. statt 28.06., Valencia 20.06. statt
+    27.06., Lissabon 06.06. statt 20.06.
+  - Portsmouth 2026 wurde wegen Sturms abgesagt.
+- **Website kaputt oder falsch:**
+  - Nicht erreichbar: Blackpool und Herts Pride (TLS), West Lothian (DNS), helsinkipride.fi
+    (Zertifikat abgelaufen, aktuell pride.fi), corkpride.ie (TLS), Benidorm (HTTP 500).
+  - Falsche Seite: Bruessel /en (404, /en/home geht), Palermo (Stand 2022), Tirana
+    (gayout.com statt pinkembassy.al), Belgrad (belgradepride.rs; Veranstalter prajd.rs).
+
+**Nachtrag, am selben Tag entschieden** (Benedict bestaetigte Ort und Identitaet und
+nannte die Daten 2026; jedes Datum hier mit eigener Quelle nachgelesen):
+- `gb-bourne` heisst jetzt Bourne Free und liegt in Bournemouth (Dorset), alter Name in `aka`,
+  Website bournefree.co.uk. 2026: 11.07. (Parade), `announced` ueber gaybournemouth.net.
+- `gb-hertford` liegt jetzt in Watford. 2026: 22.08. im Cassiobury Park, `announced` ueber
+  watford.gov.uk.
+- `gb-sheffield` heisst jetzt Kelham Pride, „Sheffield Pride“ in `aka`, Website
+  kelhampride.com statt der Seite aus Massachusetts. 2027: 19.06., `confirmed`. Daneben gibt
+  es Sheffield Radical Pride, einen Protestzug durch die Innenstadt; nicht angelegt, sondern in
+  `data/neben-events.md` notiert, der neuen Liste fuer Neben-Events.
+- `de-naumburg-saale` heisst jetzt CSD Burgenlandkreis, alter Name in `aka`, Instagram
+  csd_blk. 2027: 07.08., **confirmed**, von Benedict auf Instagram (@csd_blk) gesehen; auch
+  csd-termine.de, das keinen Ort nennt.
+- Daten 2026 korrigiert:
+  - `confirmed` beim Veranstalter: Bukarest 13.06. (Pressemitteilung von ACCEPT ueber
+    Agerpres), Kyjiw 21.06. (kyivpride.org), Belgrad 05.09. (prajd.rs), Chisinau 21.06.
+    (gdm.md).
+  - `announced`: Barcelona 18.07. (Nacio Digital), Valencia 20.06. (Stadt Valencia und
+    VilaWeb; Lambda zog den Zug vor, um sich von den Gay Games abzugrenzen), Lissabon
+    06.06. (esqrever.com).

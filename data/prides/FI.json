@@ -32,10 +32,21 @@
         "year": 2026,
         "date": "2026-06-27",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-07-03",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://pride.fi/",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "Termin 2027 am 2026-12-07 von pride.fi: die finnische Seite nennt „lauantaina 3.7.2027“, die englische „Saturday, July 4, 2027“. Der 4.7.2027 ist ein Sonntag, uebernommen ist der Samstag 3.7."
   },
   {
     "id": "fi-joensuu",

@@ -17,7 +17,7 @@
     "region": "Municipiul Chișinău",
     "lat": 47.005,
     "lon": 28.858,
-    "website": null,
+    "website": "https://gdm.md",
     "instagram": null,
     "firstYear": null,
     "size": "large",
@@ -26,18 +26,17 @@
     "editions": [
       {
         "year": 2026,
-        "date": "2026-06-14",
-        "status": "unverified"
+        "date": "2026-06-21",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://gdm.md/landing/pride2026/",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],
-    "todo": [
-      {
-        "task": "link",
-        "since": "2026-10-19",
-        "note": "Website https://www.chisinaupride.md entfernt: die Domain existiert nicht (DNS, mit und ohne www, data:links am 2026-10-19). Website oder Instagram suchen oder neu zuordnen."
-      }
-    ],
     "notes": ""
   }
 ]

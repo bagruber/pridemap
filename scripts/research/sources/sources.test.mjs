@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest'
 import { parseCsdTermine, parseGermanDate, countryFromGerman } from './csd-termine.mjs'
 import { parseGayPrideShop, parseEnglishDate } from './gayprideshop.mjs'
+import { parsePinkUk } from './pinkuk.mjs'
 
 // Hand-built after the markup of the real pages, not copied from them
 const card = (href, name, date, place) => `
@@ -65,5 +66,31 @@ describe('gayprideshop.co.uk', () => {
     expect(entries).toHaveLength(2)
     expect(entries[0]).toMatchObject({ name: 'York Pride 2026', date: '2026-05-30', url: 'https://yorkpride.org.uk/' })
     expect(entries[1]).toMatchObject({ name: 'Wyre Forest & Wychavon Pride 2026', date: null })
+  })
+})
+
+const block = (id, name, date, href) => `
+  <div id="${id}" class="row alert alert-current"><div class="col-md-12">
+    <a href="${href}" class="float-left"><img src="/x_sm.jpg" alt="pic of ${name}" /></a>
+    <a href="#top"><span class="float-right small"> Top of page</span></a>
+    <h3 class="h4 title-past">${name}</h3>
+    <div class="event-details"><p><small>${date}</small><br />Some text [...]</p>
+    <a class="btn btn-primary btn-xs" href="${href}">${name}</a></div></div></div><hr />`
+
+describe('pinkuk.com', () => {
+  it('reads the event blocks once each, without the filing town', () => {
+    const html = [
+      '<h2>June 2027</h2>',
+      block('glasgow-s-pride-2027', 'Glasgow&#39;s Pride 2027', '17 June 2027', '/events/europe/uk/glasgow/glasgow/glasgow-s-pride-2027'),
+      block('tupton-pride-2027', 'Tupton Pride 2027', '22 May 2027', '/events/europe/uk/derbyshire/chesterfield/tupton-pride-2027'),
+      block('glasgow-s-pride-2027', 'Glasgow&#39;s Pride 2027', '17 June 2027', '/events/europe/uk/glasgow/glasgow/glasgow-s-pride-2027'),
+    ].join('\n')
+    const entries = parsePinkUk(html, { year: 2027, country: 'GB' })
+    expect(entries).toHaveLength(2)
+    expect(entries[0]).toMatchObject({
+      name: "Glasgow's Pride 2027", date: '2027-06-17', country: 'GB',
+      url: 'https://pinkuk.com/events/europe/uk/glasgow/glasgow/glasgow-s-pride-2027',
+    })
+    expect(entries[1]).toMatchObject({ name: 'Tupton Pride 2027', place: null })
   })
 })

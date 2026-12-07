@@ -32,9 +32,20 @@
         "year": 2026,
         "date": "2026-06-27",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-05-22",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://hvg.hu/itthon/20261027_32-budapest-pride-felvonulas-majus-22-hoseg",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "Termin 2027 am 2026-12-07 aus HVG (27.10.2026), das die Veranstalter zitiert: Umzug wegen der Hitze frueher, am 22.05., und zu Beginn statt am Ende des Festivals. budapestpride.com war fuer automatischen Abruf gesperrt (403), deshalb announced."
   }
 ]

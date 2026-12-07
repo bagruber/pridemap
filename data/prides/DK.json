@@ -22,6 +22,17 @@
         "year": 2026,
         "date": "2026-07-11",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-07-10",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://aalborgpride.dk/",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -60,6 +71,17 @@
         "year": 2026,
         "date": "2026-05-30",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-05-29",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://www.aarhuspride.dk/",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],

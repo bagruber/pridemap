@@ -176,6 +176,17 @@
         "year": 2026,
         "date": "2026-06-14",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-12",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://www.westpride.se/",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -479,6 +490,17 @@
         "year": 2026,
         "date": "2026-07-05",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-07-10",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://sundsvallpride.se/paraden/",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],

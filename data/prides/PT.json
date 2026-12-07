@@ -66,8 +66,14 @@
     "editions": [
       {
         "year": 2026,
-        "date": "2026-06-20",
-        "status": "unverified"
+        "date": "2026-06-06",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://esqrever.com/2026/06/04/eng-lisbon-pride-march-2026-join-the-fight-for-lgbti-equality-in-portugal/",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],

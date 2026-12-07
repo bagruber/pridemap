@@ -2,6 +2,7 @@
 // here; data/sources.json says which page covers which country.
 import { parseCsdTermine } from './csd-termine.mjs'
 import { parseGayPrideShop } from './gayprideshop.mjs'
+import { PINKUK_COUNTRIES, parsePinkUk } from './pinkuk.mjs'
 
 export const SOURCES = {
   'csd-de': {
@@ -26,4 +27,12 @@ export const SOURCES = {
     organizerLinks: true,
     parse: (html, { year }) => parseGayPrideShop(html, { year }),
   },
+  // One page per country and year: pinkuk-gb, pinkuk-it, pinkuk-fr …
+  ...Object.fromEntries(Object.entries(PINKUK_COUNTRIES).map(([slug, cc]) => [`pinkuk-${cc.toLowerCase()}`, {
+    label: `pinkuk.com, ${cc}`,
+    url: year => `https://pinkuk.com/events/gay-pride-${year}/europe/${slug}`,
+    countries: [cc],
+    perYear: true,
+    parse: (html, { year }) => parsePinkUk(html, { year, country: cc }),
+  }])),
 }

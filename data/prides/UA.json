@@ -26,8 +26,14 @@
     "editions": [
       {
         "year": 2026,
-        "date": "2026-06-28",
-        "status": "unverified"
+        "date": "2026-06-21",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://kyivpride.org/",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],

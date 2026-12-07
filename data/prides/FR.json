@@ -2145,6 +2145,17 @@
         "date": "2026-10-03",
         "status": "rescheduled",
         "movedFrom": "2026-06-27"
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-26",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://www.marchedesfiertes.org/",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],

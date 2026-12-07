@@ -59,8 +59,14 @@
     "editions": [
       {
         "year": 2026,
-        "date": "2026-06-27",
-        "status": "unverified"
+        "date": "2026-06-13",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://agerpres.ro/comunicate/2026/06/11/comunicat-de-presa---asociatia-accept--1565245",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],

@@ -2923,6 +2923,45 @@
     "notes": ""
   },
   {
+    "id": "de-gardelegen",
+    "legacyIds": [],
+    "name": "CSD Gardelegen",
+    "aka": [],
+    "city": "Gardelegen",
+    "country": "DE",
+    "region": "Sachsen-Anhalt",
+    "lat": 52.527,
+    "lon": 11.393,
+    "website": null,
+    "instagram": null,
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2027,
+        "date": "2027-05-22",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-gardelegen.html",
+            "checked": "2026-12-07"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "todo": [
+      {
+        "task": "link",
+        "since": "2026-12-07",
+        "note": "Neu aus dem Abgleich mit csd-termine.de; Website oder Instagram des Veranstalters noch suchen."
+      }
+    ],
+    "notes": "Neu am 2026-12-07 aus dem Abgleich mit csd-termine.de. Ort per Nominatim: Gardelegen, Altmarkkreis Salzwedel, Sachsen-Anhalt, Deutschland."
+  },
+  {
     "id": "de-geilenkirchen",
     "legacyIds": [
       "csd-geilenkirchen-2026-2026-06-06"
@@ -5887,15 +5926,17 @@
     "legacyIds": [
       "csd-naumburg-saale-2026-2026-08-01"
     ],
-    "name": "CSD Naumburg (Saale)",
-    "aka": [],
+    "name": "CSD Burgenlandkreis",
+    "aka": [
+      "CSD Naumburg (Saale)"
+    ],
     "city": "Naumburg (Saale)",
     "country": "DE",
     "region": "Sachsen-Anhalt",
     "lat": 51.149,
     "lon": 11.812,
     "website": null,
-    "instagram": null,
+    "instagram": "https://www.instagram.com/csd_blk/",
     "firstYear": null,
     "size": "small",
     "sizeEstimated": true,
@@ -5905,10 +5946,25 @@
         "year": 2026,
         "date": "2026-08-01",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-08-07",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://www.instagram.com/csd_blk/",
+            "checked": "2026-12-07"
+          },
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-burgenlandkreis.html",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "csd-termine.de nennt fuer 2027 den Burgenlandkreis, aber keinen Ort. 2026 war der CSD in Naumburg."
   },
   {
     "id": "de-nettetal",
@@ -6312,6 +6368,11 @@
     "region": "Bayern",
     "lat": 49.452,
     "lon": 11.078,
+    "station": {
+      "name": "Nürnberg Hbf",
+      "lat": 49.4461,
+      "lon": 11.0828
+    },
     "website": "https://csd-nuernberg.de",
     "instagram": "https://www.instagram.com/csdnuernberg/",
     "firstYear": null,
@@ -7019,6 +7080,17 @@
         "year": 2026,
         "date": "2026-09-12",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-08-28",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-rathenow.html",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -8959,6 +9031,17 @@
         "year": 2026,
         "date": "2026-07-11",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-07-10",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-wesel.html",
+            "checked": "2026-12-07"
+          }
+        ]
       }
     ],
     "sources": [],
