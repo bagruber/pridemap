@@ -26,8 +26,12 @@
       {
         "year": 2027,
         "date": "2027-05-22",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://alkmaarpride.nl/",
+            "checked": "2026-12-10"
+          },
           {
             "url": "https://www.csd-termine.de/europa/csd-pride-alkmaar.html",
             "checked": "2026-10-20"
@@ -37,6 +41,44 @@
     ],
     "sources": [],
     "notes": ""
+  },
+  {
+    "id": "nl-amersfoort",
+    "legacyIds": [],
+    "name": "Amersfoort Pride",
+    "aka": [
+      "Pride Amersfoort"
+    ],
+    "city": "Amersfoort",
+    "country": "NL",
+    "region": "Utrecht",
+    "lat": 52.164,
+    "lon": 5.409,
+    "website": null,
+    "instagram": "https://www.instagram.com/amersfoortpride/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-07-10",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.tijdvooramersfoort.nl/en/events/festivals/amersfoort-pride",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://www.ziggo.nl/entertainment/series/pride",
+            "checked": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11. An einem Freitag: Pre-Pride am Jorisplein, Pridewalk durch die Altstadt, abends Partys. Keine Website gefunden. Ort per Nominatim."
   },
   {
     "id": "nl-amsterdam",
@@ -93,6 +135,327 @@
     "notes": ""
   },
   {
+    "id": "nl-den-haag",
+    "legacyIds": [],
+    "name": "Pride The Hague",
+    "aka": [
+      "Den Haag Pride",
+      "Pride Den Haag"
+    ],
+    "city": "Den Haag",
+    "cityNames": {
+      "en": "The Hague"
+    },
+    "country": "NL",
+    "region": "Zuid-Holland",
+    "lat": 52.075,
+    "lon": 4.27,
+    "website": "https://prideth.nl/",
+    "instagram": "https://www.instagram.com/pridethehague/",
+    "firstYear": null,
+    "size": "medium",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-05-16",
+        "status": "announced",
+        "startTime": "13:30",
+        "meetingPoint": "Koekamp",
+        "sources": [
+          {
+            "url": "https://www.thehagueonline.com/pride-the-hague-8-16-may-2026/",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://www.ziggo.nl/entertainment/series/pride",
+            "checked": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11. Pride-Woche 8.-16. Mai 2026, der Pride Walk am Samstag \"bringing thousands\" (The Hague Online). Die Website verlinkt @pridedenhaag, dort fand sich kein Profil; das Profil @pridethehague heisst Pride The Hague. Ort per Nominatim."
+  },
+  {
+    "id": "nl-deventer",
+    "legacyIds": [],
+    "name": "Deventer Pride",
+    "aka": [
+      "Pride Deventer"
+    ],
+    "city": "Deventer",
+    "country": "NL",
+    "region": "Overijssel",
+    "lat": 52.269,
+    "lon": 6.236,
+    "website": "https://pridedeventer.nl/",
+    "instagram": "https://www.instagram.com/pridedeventer/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-06-20",
+        "status": "confirmed",
+        "startTime": "15:00",
+        "meetingPoint": "Stationsplein",
+        "sources": [
+          {
+            "url": "https://pridedeventer.nl/event/pride-walk-2026/",
+            "checked": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11. Ort per Nominatim."
+  },
+  {
+    "id": "nl-doetinchem",
+    "legacyIds": [],
+    "name": "Achterhoek Pride",
+    "aka": [
+      "Achterhoek Pride Walk",
+      "Doetinchem Pride"
+    ],
+    "city": "Doetinchem",
+    "country": "NL",
+    "region": "Gelderland",
+    "lat": 51.959,
+    "lon": 6.281,
+    "website": "https://achterhoekpride.nl/",
+    "instagram": "https://www.instagram.com/achterhoekpride/",
+    "firstYear": 2026,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-10-09",
+        "status": "rescheduled",
+        "movedFrom": "2026-06-26",
+        "sources": [
+          {
+            "url": "https://achterhoekpride.nl/eerste-achterhoek-pride-walk-kleurt-doetinchem-met-130-wandelaars/",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-249343.html",
+            "checked": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11. Erster Pride Walk der Achterhoek, mit COC Stadsgroep Doetinchem. Genehmigt fuer Freitag 26.06.2026 (Gemeenteblad), wegen extremer Hitze abgesagt und am Freitag 9.10. im Coming Out Weekend nachgeholt; laut Veranstalter rund 130 Teilnehmende. Ort per Nominatim."
+  },
+  {
+    "id": "nl-dordrecht",
+    "legacyIds": [],
+    "name": "Dordrecht Pride",
+    "aka": [],
+    "city": "Dordrecht",
+    "country": "NL",
+    "region": "Zuid-Holland",
+    "lat": 51.814,
+    "lon": 4.669,
+    "website": "https://www.dordrechtpride.org/",
+    "instagram": "https://www.instagram.com/dordrechtpride/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-08-22",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.ziggo.nl/entertainment/series/pride",
+            "checked": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11. Datum nur aus der Pride-Uebersicht von Ziggo. Die Veranstalterseite nennt fuer den Pride Walk Sperrungen von Merwedekade und Boomstraat 15:30-16:45, aber kein Datum. Ort per Nominatim."
+  },
+  {
+    "id": "nl-ede",
+    "legacyIds": [],
+    "name": "Ede Pride",
+    "aka": [],
+    "city": "Ede",
+    "country": "NL",
+    "region": "Gelderland",
+    "lat": 52.072,
+    "lon": 5.746,
+    "website": "https://edepride.nl/",
+    "instagram": "https://www.instagram.com/ede_pride/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-10-02",
+        "status": "confirmed",
+        "startTime": "19:30",
+        "meetingPoint": "Astrant, Kuiperplein 31",
+        "sources": [
+          {
+            "url": "https://edepride.nl/programma2026/pride-walk-2026/",
+            "checked": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11. Pride Walk an einem Freitagabend, Sammeln 19:15, Abmarsch 19:30, Rueckkehr gegen 21:30. Ort per Nominatim."
+  },
+  {
+    "id": "nl-eindhoven",
+    "legacyIds": [],
+    "name": "Eindhoven Pride",
+    "aka": [],
+    "city": "Eindhoven",
+    "country": "NL",
+    "region": "Noord-Brabant",
+    "lat": 51.439,
+    "lon": 5.479,
+    "website": "https://www.eindhovenpride.nl/",
+    "instagram": null,
+    "firstYear": null,
+    "size": "medium",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2027,
+        "date": "2027-06-12",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://www.eindhovenpride.nl/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-10. \"12 juni 2027 Pride Parade & Pride Vibes Festival\", Pride Week 12.-20.06.2027. Ort per Nominatim: Eindhoven, Noord-Brabant."
+  },
+  {
+    "id": "nl-enschede",
+    "legacyIds": [],
+    "name": "Enschede Pride",
+    "aka": [
+      "Pride Twente",
+      "Pridewalk Enschede"
+    ],
+    "city": "Enschede",
+    "country": "NL",
+    "region": "Overijssel",
+    "lat": 52.221,
+    "lon": 6.894,
+    "website": "https://www.pridetwente.nl/",
+    "instagram": "https://www.instagram.com/pridenetwerktwente/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-10-10",
+        "status": "confirmed",
+        "startTime": "14:30",
+        "meetingPoint": "Schoolplein Saxion, Tromplaan 28",
+        "sources": [
+          {
+            "url": "https://www.pridetwente.nl/evenement/pridewalk-enschede/",
+            "checked": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11. Veranstalter Pride Twente. Walk mit einer 40 x 3 Meter grossen Regenbogenfahne, Ende 15:30 am Cafe Stonewall. Ort per Nominatim."
+  },
+  {
+    "id": "nl-geldrop",
+    "legacyIds": [],
+    "name": "Geldrop Pride",
+    "aka": [
+      "GeldropsPride"
+    ],
+    "city": "Geldrop",
+    "country": "NL",
+    "region": "Noord-Brabant",
+    "lat": 51.423,
+    "lon": 5.561,
+    "website": null,
+    "instagram": "https://www.instagram.com/geldropspride/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-09-12",
+        "status": "cancelled",
+        "sources": [
+          {
+            "url": "https://wijkvereniginghetoranjeveld.nl/evenementen-in-geldrop-mierlo",
+            "checked": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "year": 2027,
+        "date": "2027-04-10",
+        "status": "announced",
+        "meetingPoint": "Weeffabriek",
+        "sources": [
+          {
+            "url": "https://wijkvereniginghetoranjeveld.nl/evenementen-in-geldrop-mierlo",
+            "checked": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11. Die Ausgabe vom 12.09.2026 wurde ins Fruehjahr verschoben (\"onze Pride door te schuiven naar het voorjaar\"), neues Datum Samstag 10.04.2027 in der Weeffabriek. Statement des Veranstalters, zitiert im Kalender einer Nachbarschaftsvereinigung. Ort per Nominatim."
+  },
+  {
+    "id": "nl-gorinchem",
+    "legacyIds": [],
+    "name": "Gorinchem Pride",
+    "aka": [],
+    "city": "Gorinchem",
+    "country": "NL",
+    "region": "Zuid-Holland",
+    "lat": 51.841,
+    "lon": 4.981,
+    "website": null,
+    "instagram": "https://www.instagram.com/gorinchempride/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [],
+    "sources": [],
+    "notes": "Neu am 2026-12-11. Zuletzt belegt 2025: Antrag fuer Gorinchem Pride am 20.09.2025, Vijfde Uitgang 3-5 (Gemeenteblad gmb-2025-308835). Fuer 2026 kein Termin gefunden. Ort per Nominatim."
+  },
+  {
     "id": "nl-gouda",
     "legacyIds": [
       "gouda-pride-roze-zaterdag-gouda-2026-2026-06-20"
@@ -130,6 +493,164 @@
     "notes": ""
   },
   {
+    "id": "nl-groningen",
+    "legacyIds": [],
+    "name": "Groningen Pride",
+    "aka": [
+      "Pride Groningen"
+    ],
+    "city": "Groningen",
+    "country": "NL",
+    "region": "Groningen",
+    "lat": 53.219,
+    "lon": 6.568,
+    "website": "https://pridegroningen.nl/",
+    "instagram": "https://www.instagram.com/pridegroningen/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-06-20",
+        "status": "confirmed",
+        "startTime": "12:00",
+        "meetingPoint": "Ossenmarkt",
+        "sources": [
+          {
+            "url": "https://www.pridegroningen.nl/s/PRIDE_2026_PROGRAMMA.pdf",
+            "checked": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11. Pride Walk 12:00-14:00 von der Ossenmarkt zur Grote Markt, Sammeln ab 11:00 (Programm-PDF). 2027 Festival 25.-27. Juni, der Tag des Walks steht noch nicht fest. Ort per Nominatim."
+  },
+  {
+    "id": "nl-haarlem",
+    "legacyIds": [],
+    "name": "Haarlem Pride",
+    "aka": [
+      "Pride Haarlem"
+    ],
+    "city": "Haarlem",
+    "country": "NL",
+    "region": "Noord-Holland",
+    "lat": 52.389,
+    "lon": 4.639,
+    "website": "https://pridehaarlem.info/",
+    "instagram": "https://www.instagram.com/pridehaarlem/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-07-18",
+        "status": "confirmed",
+        "startTime": "12:30",
+        "meetingPoint": "Stationsplein",
+        "sources": [
+          {
+            "url": "https://pridehaarlem.info/",
+            "checked": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11. Pride March 12:30-14:00 ab Stationsplein. Ort per Nominatim."
+  },
+  {
+    "id": "nl-leeuwarden",
+    "legacyIds": [],
+    "name": "Leeuwarden Pride",
+    "aka": [
+      "Pride Leeuwarden"
+    ],
+    "city": "Leeuwarden",
+    "country": "NL",
+    "region": "Fryslân",
+    "lat": 53.201,
+    "lon": 5.792,
+    "website": null,
+    "instagram": "https://www.instagram.com/pride.leeuwarden/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-06-13",
+        "status": "announced",
+        "startTime": "13:00",
+        "meetingPoint": "Arendstuin",
+        "sources": [
+          {
+            "url": "https://zijaanzij.nl/nieuws/7137/Prides-2026",
+            "checked": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11. Pride Walk vom Grasfeld der Arendstuin zum Picknick in der Prinsentuin. Ort per Nominatim."
+  },
+  {
+    "id": "nl-leiden",
+    "legacyIds": [],
+    "name": "Leiden Pride",
+    "aka": [
+      "Pride Leiden",
+      "Canal Pride Leiden"
+    ],
+    "city": "Leiden",
+    "country": "NL",
+    "region": "Zuid-Holland",
+    "lat": 52.159,
+    "lon": 4.491,
+    "website": "https://www.prideleiden.nl/",
+    "instagram": "https://www.instagram.com/prideleiden/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-09-05",
+        "status": "confirmed",
+        "startTime": "13:45",
+        "meetingPoint": "Galgewater",
+        "sources": [
+          {
+            "url": "https://www.prideleiden.nl/program/",
+            "checked": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "year": 2027,
+        "date": "2027-09-04",
+        "status": "confirmed",
+        "startTime": "13:45",
+        "meetingPoint": "Galgewater",
+        "sources": [
+          {
+            "url": "https://www.prideleiden.nl/",
+            "checked": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11. Bootsparade (Canal Pride) ab Galgewater durch die Grachten bis etwa 17:00. Ort per Nominatim."
+  },
+  {
     "id": "nl-maastricht",
     "legacyIds": [
       "maastricht-pride-csd-maastricht-2026-2026-06-27"
@@ -165,6 +686,126 @@
     "notes": ""
   },
   {
+    "id": "nl-nijmegen",
+    "legacyIds": [],
+    "name": "Roze Woensdag",
+    "aka": [
+      "Nijmegen Pride"
+    ],
+    "city": "Nijmegen",
+    "country": "NL",
+    "region": "Gelderland",
+    "lat": 51.843,
+    "lon": 5.839,
+    "website": "https://rozewoensdag.nl/",
+    "instagram": "https://www.instagram.com/rozewoensdag/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-07-22",
+        "status": "confirmed",
+        "startTime": "16:40",
+        "meetingPoint": "Waalkade (Lage Markt)",
+        "sources": [
+          {
+            "url": "https://rozewoensdag.nl/",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://www.vierdaagsefeesten.nl/en/program/pride-walk-2/",
+            "checked": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11. Am Mittwoch der Vierdaagse, mitten in den Vierdaagsefeesten. Pride Walk von Stichting Roze Woensdag: Sammeln 16:15, Abmarsch gegen 16:40 hinter dem letzten Vierdaagse-Wanderer. Ort per Nominatim."
+  },
+  {
+    "id": "nl-purmerend",
+    "legacyIds": [],
+    "name": "Purmerend Pride",
+    "aka": [
+      "Pride Purmerend"
+    ],
+    "city": "Purmerend",
+    "country": "NL",
+    "region": "Noord-Holland",
+    "lat": 52.502,
+    "lon": 4.961,
+    "website": null,
+    "instagram": null,
+    "firstYear": 2026,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-10-10",
+        "status": "announced",
+        "meetingPoint": "Stadhuisplein",
+        "sources": [
+          {
+            "url": "https://www.rodi.nl/purmerend/uit/466330/pride-purmerend-2026-alle-activiteiten-op-een-rij",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://www.rodi.nl/purmerend/nieuws/508829/fotoverslag-regenboogkleuren-tijdens-eerste-pride-walk-in-purmerend-fotos-",
+            "checked": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "todo": [
+      {
+        "task": "link",
+        "since": "2026-12-11",
+        "note": "Weder Website noch Instagram des Veranstalters gefunden (Recherche 2026-12-11)."
+      }
+    ],
+    "notes": "Neu am 2026-12-11. Pride Purmerend gab es schon als Programm, der Pride Walk war 2026 neu: vom Stadhuisplein durch die Innenstadt zur Kaasmarkt. Ort per Nominatim."
+  },
+  {
+    "id": "nl-roermond",
+    "legacyIds": [],
+    "name": "Roermond Pride",
+    "aka": [],
+    "city": "Roermond",
+    "country": "NL",
+    "region": "Limburg",
+    "lat": 51.193,
+    "lon": 5.988,
+    "website": "https://www.roermondpride.nl/",
+    "instagram": "https://www.instagram.com/roermondpride/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-05-23",
+        "status": "confirmed",
+        "startTime": "13:00",
+        "meetingPoint": "Kloosterwandplein",
+        "sources": [
+          {
+            "url": "https://www.roermondpride.nl/",
+            "checked": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11. Pride Walk 13:00-13:45, danach Buehne am Kloosterwandplein. Ort per Nominatim."
+  },
+  {
     "id": "nl-rotterdam",
     "legacyIds": [
       "rotterdam-pride-csd-rotterdam-2026-2026-09-26"
@@ -191,6 +832,49 @@
     ],
     "sources": [],
     "notes": ""
+  },
+  {
+    "id": "nl-roze-zaterdag",
+    "legacyIds": [],
+    "name": "Roze Zaterdag",
+    "aka": [],
+    "city": "Arnhem",
+    "country": "NL",
+    "region": "Gelderland",
+    "lat": 51.984,
+    "lon": 5.911,
+    "website": "https://rozezaterdagen.nl/",
+    "instagram": "https://www.instagram.com/rozezaterdagnl/",
+    "firstYear": null,
+    "size": "medium",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-06-27",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.noordwijk.info/nl/highlights/roze-zaterdag-2026",
+            "checked": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-19",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://rozezaterdagen.nl/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11. Die landesweite Pride wandert jedes Jahr, der Pin steht in der Stadt der naechsten Ausgabe: 2025 Zaanstad, 2026 Noordwijk, 2027 Arnhem (\"Deze editie staat gepland op zaterdag 19 juni 2027\"), 2028 Zwolle. Veranstalter Stichting Roze Zaterdagen Nederland vergibt die Ausgaben zwei Jahre im Voraus. Ort per Nominatim."
   },
   {
     "id": "nl-tilburg",
@@ -272,5 +956,151 @@
     ],
     "sources": [],
     "notes": ""
+  },
+  {
+    "id": "nl-zaandam",
+    "legacyIds": [],
+    "name": "ZaanPride",
+    "aka": [
+      "Zaanstad Pride",
+      "Zaanse Regenboogparade"
+    ],
+    "city": "Zaandam",
+    "country": "NL",
+    "region": "Noord-Holland",
+    "lat": 52.442,
+    "lon": 4.83,
+    "website": "https://dezaanseregenboog.nl/",
+    "instagram": "https://www.instagram.com/zaanseregenboog/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-06-13",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://zijaanzij.nl/nieuws/7137/Prides-2026",
+            "checked": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-12",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://dezaanseregenboog.nl/event/zaanpride-2027/",
+            "checked": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11. Veranstalter De Zaanse Regenboog. Hoehepunkt der Pride-Woche ist die Zaanse Regenboogparade am Samstag, rund um Zaantheater und Damstraat. 2027 Pride-Woche 4.-12. Juni. Ort per Nominatim."
+  },
+  {
+    "id": "nl-zandvoort",
+    "legacyIds": [],
+    "name": "Pride at the Beach",
+    "aka": [
+      "Zandvoort Pride"
+    ],
+    "city": "Zandvoort",
+    "country": "NL",
+    "region": "Noord-Holland",
+    "lat": 52.372,
+    "lon": 4.53,
+    "website": "https://prideatthebeach.com/",
+    "instagram": "https://www.instagram.com/prideatthebeach.amsterdam/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-07-27",
+        "status": "confirmed",
+        "startTime": "15:00",
+        "meetingPoint": "Stationsplein",
+        "sources": [
+          {
+            "url": "https://prideatthebeach.com/",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-335840.html",
+            "checked": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11. 2026 an einem Montag und Teil von WorldPride Amsterdam. Parade laut Gemeenteblad 15:00-16:00 ab Stationsplein. Ort per Nominatim."
+  },
+  {
+    "id": "nl-zutphen",
+    "legacyIds": [],
+    "name": "Zutphen Pride",
+    "aka": [],
+    "city": "Zutphen",
+    "country": "NL",
+    "region": "Gelderland",
+    "lat": 52.14,
+    "lon": 6.195,
+    "website": null,
+    "instagram": "https://www.instagram.com/zutphenpride/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-07-11",
+        "status": "announced",
+        "startTime": "16:00",
+        "meetingPoint": "Stadhuis, 's-Gravenhof 2",
+        "sources": [
+          {
+            "url": "https://cocdeventer.nl/overzicht-zutphen-pride-2-2/",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://www.ziggo.nl/entertainment/series/pride",
+            "checked": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11. Termin auf der Seite von COC Deventer; ob COC Deventer selbst veranstaltet, ist dort nicht klar. Ort per Nominatim."
+  },
+  {
+    "id": "nl-zwolle",
+    "legacyIds": [],
+    "name": "Zwolle Pride",
+    "aka": [
+      "Pride Week Zwolle"
+    ],
+    "city": "Zwolle",
+    "country": "NL",
+    "region": "Overijssel",
+    "lat": 52.509,
+    "lon": 6.094,
+    "website": "https://pridezwolle.nl/",
+    "instagram": null,
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [],
+    "sources": [],
+    "notes": "Neu am 2026-12-11. Pride Week 24.-30.08.2026 laut Programmseite, einen Tag fuer einen Marsch nennt sie nicht. 2028 ist Zwolle Gaststadt von Roze Zaterdag. Ort per Nominatim."
   }
 ]

@@ -120,8 +120,14 @@
     "editions": [
       {
         "year": 2026,
-        "date": "2026-06-20",
-        "status": "unverified"
+        "date": "2026-06-27",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://planomato.com/es/bilbao/p/orgullo-lgtbi-bilbao-bizkaia-harro-2026",
+            "checked": "2026-12-10"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -288,12 +294,18 @@
     "editions": [
       {
         "year": 2026,
-        "date": "2026-05-09",
-        "status": "unverified"
+        "date": "2026-06-27",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://planomato.com/es/las%20palmas/p/manifestacion-orgullo-lgtbiq-las-palmas-2026",
+            "checked": "2026-12-10"
+          }
+        ]
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "Vorher stand hier der 09.05.2026, das Datum des Pride in Maspalomas (San Bartolome de Tirajana)."
   },
   {
     "id": "es-madrid",

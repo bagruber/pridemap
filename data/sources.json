@@ -26,6 +26,7 @@
   "FR": {
     "languages": ["fr"],
     "overview": [
+      { "url": "https://www.amnesty.fr/evenements/marches-des-fiertes-2026/", "name": "Amnesty International France, Marches des fiertes", "covers": "ganz FR samt Uebersee", "checked": "2026-12-10", "note": "Beste Gesamtliste: 2026 nach eigener Angabe 113 Maersche, je unter dem Tag des Marsches ('Samedi 6 juin'), ohne Links zu den Veranstaltern. Erscheint jedes Jahr als eigene Seite (.../marches-des-fiertes-<jahr>/), die fuer 2027 vermutlich im Fruehjahr. 23 Orte darauf fehlten am 10.12.2026 bei uns, dazu die Pride radicale in Paris. Am 11.12.2026 22 davon angelegt; Tinqueux nicht, weil sich die gemeldete Absage nicht nachlesen liess. Die Pride radicale steht in `data/neben-events.md`." },
       { "url": "https://www.lechni.info/", "name": "Le Chni", "covers": "Franche-Comte", "checked": null, "note": "nur regional, aus der Recherche Mai/Juni 2026 belegt" }
     ],
     "outlets": [],
@@ -36,13 +37,13 @@
       "attendance": ["participants marche des fiertes", "spectateurs"]
     },
     "announceWindow": null,
-    "lastSweep": null
+    "lastSweep": "2026-12-11"
   },
 
   "IT": {
     "languages": ["it"],
     "overview": [
-      { "url": "https://ondapride.it/pride/", "name": "Onda Pride", "covers": "ganz IT", "checked": null, "note": "Gesamtkalender nach Monat, je mit Social-Link, Vorjahre als Archiv. Luecken bei Prides ohne Arcigay-Bezug moeglich." }
+      { "url": "https://ondapride.it/pride/", "name": "Onda Pride", "covers": "ganz IT", "checked": "2026-12-10", "note": "Gesamtkalender nach Monat, je mit Social-Link, Vorjahre als Archiv. Luecken bei Prides ohne Arcigay-Bezug moeglich. Am 10.12.2026: 71 Eintraege, alle 2026, keiner fuer 2027; 8 Orte darauf fehlten bei uns, seit 2026-12-11 angelegt." }
     ],
     "outlets": [],
     "terms": {
@@ -52,13 +53,15 @@
       "attendance": ["partecipanti Pride", "spettatori"]
     },
     "announceWindow": null,
-    "lastSweep": null
+    "lastSweep": "2026-12-11"
   },
 
   "PL": {
     "languages": ["pl"],
     "overview": [
-      { "url": "https://polishprides.org/", "name": "Polish Prides Alliance", "covers": "ganz PL", "checked": null, "note": "Koalicja Miast Maszerujacych. 29 Maersche fuer 2025, 31 fuer 2024 — bei uns stehen 6. Das TLS-Zertifikat der Domain ist auf nazwa.pl ausgestellt, die Seite ist deshalb nur mit 'curl -k' lesbar, mit WebFetch nicht. Termine des laufenden Jahres hinken nach, die muessen bei den Gruppen selbst gesucht werden." }
+      { "url": "https://polishprides.org/", "name": "Polish Prides Alliance", "covers": "ganz PL", "checked": null, "note": "Koalicja Miast Maszerujacych. 29 Maersche fuer 2025, 31 fuer 2024 — bei uns stehen 6. Das TLS-Zertifikat der Domain ist auf nazwa.pl ausgestellt, die Seite ist deshalb nur mit 'curl -k' lesbar, mit WebFetch nicht. Termine des laufenden Jahres hinken nach, die muessen bei den Gruppen selbst gesucht werden. Am 10.12.2026 endete der Kalender (polishprides.org/calendar/) bei 2025." },
+      { "url": "https://queer.pl/artykul/207365/marsze-rownosci-parada-rownosci-2026-mapka-daty-trasy", "name": "queer.pl, Marsze Rownosci mit Karte, Daten und Routen", "covers": "ganz PL", "checked": "2026-12-10", "note": "Vollstaendigste Liste fuer 2026: 20 Eintraege mit Tag des Marsches, etwa die Haelfte mit Link zum Veranstalter. Jaehrlicher Artikel, der fuer 2027 vermutlich im Fruehjahr. 12 Maersche von 2026 darauf fehlten bei uns (Slubice/Frankfurt ist `de-frankfurt-oder`). Am 11.12.2026 mit Lokalpresse und Homokomando 14 polnische Maersche nachgetragen." },
+      { "url": "https://www.homokomando.pl/marsze/", "name": "Homokomando, Marsze Rownosci", "covers": "ganz PL", "checked": "2026-12-10", "note": "12 Eintraege fuer 2026 samt Warschauer Neben-Events, Links auf Facebook-Events. Hat Milicz, das bei queer.pl fehlt (seit 2026-12-11 als `pl-milicz`)." }
     ],
     "outlets": [],
     "terms": {
@@ -68,7 +71,7 @@
       "attendance": ["uczestnikow Marszu", "widzowie"]
     },
     "announceWindow": null,
-    "lastSweep": null
+    "lastSweep": "2026-12-11"
   },
 
   "GB": {
@@ -98,6 +101,74 @@
       "date": ["Pride 2027 date"],
       "first": ["first ever Pride"],
       "attendance": ["attended Pride"]
+    },
+    "announceWindow": null,
+    "lastSweep": null
+  },
+
+  "NO": {
+    "languages": ["no"],
+    "overview": [
+      { "url": "https://foreningenfri.no/aktuelt/pridekalender/", "name": "FRI, Pridekalender", "covers": "ganz NO, auch kleine Orte", "checked": "2026-12-10", "note": "Vom Landesverband FRI. Jeder Eintrag steht zusaetzlich als schema.org-Event im HTML (Name, Zeitraum, Link), liesse sich also ohne Raten parsen. Fuehrt auch Absagen, etwa 'Skeive Sørlandsdager 2026 - parade avlyst'." }
+    ],
+    "outlets": [],
+    "terms": {
+      "event": ["Pride", "Pridetog", "Prideparade", "Skeive dager"],
+      "date": ["Pride 2027"],
+      "first": ["første Pride"],
+      "attendance": ["deltok i paraden"]
+    },
+    "announceWindow": null,
+    "lastSweep": null
+  },
+
+  "NL": {
+    "languages": ["nl"],
+    "overview": [
+      { "url": "https://rozezaterdagen.nl/", "name": "Roze Zaterdag", "covers": "nur die wandernde landesweite Pride", "checked": "2026-12-10", "note": "Alle Ausgaben seit 1979 und die kommenden Gaststaedte: 2027 Arnhem am Samstag, 19. Juni. Seit 2026-12-11 als `nl-roze-zaterdag` angelegt, der Pin steht in der Gaststadt der naechsten Ausgabe. Der Eintrag fuer 2028 widerspricht sich (Ueberschrift Zwolle, Text Arnhem)." },
+      { "url": "https://coupleofmen.com/pride-calendar-holland-the-netherlands/", "name": "Couple of Men, Pride Calendar Holland", "covers": "ganz NL", "checked": "2026-12-10", "note": "Privates Reiseblog, Liste der Prides 2026 nach Provinz, meist mit Link. Viel mehr Orte als bei uns (8), als Hinweisliste brauchbar. Am 11.12.2026 20 niederlaendische Prides nachgetragen, jeder Termin selbst beim Veranstalter, in der Lokalpresse, im Gemeenteblad oder bei Ziggo nachgelesen." },
+      { "url": "https://www.ziggo.nl/entertainment/series/pride", "name": "Ziggo, Pride 2026 programma", "covers": "die groesseren NL-Prides", "checked": "2026-12-11", "note": "Seite eines Kabelanbieters mit einer Terminliste von 11 groesseren Prides 2026. Einzige gefundene Quelle fuer Dordrecht am 22.08.2026; brachte Amersfoort (10.07.) auf die Liste." }
+    ],
+    "outlets": [],
+    "terms": {
+      "event": ["Pride", "Pride Walk", "Pride Parade", "Roze Zaterdag"],
+      "date": ["Pride 2027"],
+      "first": ["eerste Pride"],
+      "attendance": ["bezoekers Pride"]
+    },
+    "announceWindow": null,
+    "lastSweep": "2026-12-11"
+  },
+
+  "CH": {
+    "languages": ["de", "fr", "it"],
+    "overview": [
+      { "url": "https://www.queeramnesty.ch/pride-calendar", "name": "Queeramnesty, Pride-Kalender", "covers": "ganz CH", "checked": "2026-12-10", "note": "Zeigte am 10.12.2026 keine Termine; die Prides kommen dazu, sobald ihre Daten bekannt sind. Im Fruehjahr wieder schauen. Die Pride Romande wandert, 2027 kehrt sie nach Genf zurueck (genevapride.ch: 05.-11.07.2027, Umzugstag noch offen; seit 2026-12-11 als `ch-geneve`)." }
+    ],
+    "outlets": [],
+    "terms": {
+      "event": ["Pride", "CSD", "Pride Walk", "Marche des fiertes"],
+      "date": ["Pride 2027"],
+      "first": ["erste Pride", "premiere Pride"],
+      "attendance": ["Teilnehmende Pride"]
+    },
+    "announceWindow": null,
+    "lastSweep": null
+  },
+
+  "BE": {
+    "languages": ["nl", "fr", "de"],
+    "overview": [
+      { "url": "https://www.vlaanderen.be/inclusie/nieuwsberichten/zes-organisaties-krijgen-steun-voor-pride-events-in-2026", "name": "Vlaanderen, Foerderung von Pride-Events", "covers": "Flandern und Bruessel", "checked": "2026-12-10", "note": "Meldung vom 17.02.2026 ueber sechs gefoerderte Pride-Events. Die Ausschreibung fuer 2027-2029 lief bis 31.07.2026; wenn deren Liste erscheint, deckt sie die groesseren flaemischen Prides fuer 2027 ab." }
+    ],
+    "outlets": [
+      { "url": "https://tripbytrip.org/", "name": "tripbytrip", "note": "Belgisches LGBTQ+-Reiseblog, berichtet Pride fuer Pride mit Veranstalterzitaten; Quelle fuer Limburg Pride 2026 und 2027." }
+    ],
+    "terms": {
+      "event": ["Pride", "Pride Parade", "Marche des fiertes"],
+      "date": ["Pride 2027"],
+      "first": ["eerste Pride", "premiere Pride"],
+      "attendance": ["deelnemers Pride"]
     },
     "announceWindow": null,
     "lastSweep": null

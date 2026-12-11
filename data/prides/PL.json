@@ -1,5 +1,45 @@
 [
   {
+    "id": "pl-bielsko-biala",
+    "legacyIds": [],
+    "name": "Bielsko-Biała Pride",
+    "aka": [
+      "Bielski Marsz Równości"
+    ],
+    "city": "Bielsko-Biała",
+    "country": "PL",
+    "region": "Śląskie",
+    "lat": 49.812,
+    "lon": 19.029,
+    "website": null,
+    "instagram": "https://www.instagram.com/bielski_marsz_rownosci/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-06-20",
+        "status": "announced",
+        "startTime": "16:00",
+        "meetingPoint": "Plac Chrobrego",
+        "sources": [
+          {
+            "url": "https://bielskirynek.pl/pl/11_wiadomosci/26765_kilkaset-osob-uczestniczylo-w-vi-marszu-rownosci-w-bielsku-bialej.html",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://beskidinfo.pl/bielsko-biala-znow-stanie-sie-teczowa-marsz-rownosci-przejdzie-przez-centrum-miasta/",
+            "checked": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus queer.pl. Veranstalter Tęczowe Podbeskidzie. queer.pl nennt den 20.06.2025, ein Freitag; der VI. Marsch war laut bielskirynek.pl am Samstag, 20.06.2026. Ort per Nominatim."
+  },
+  {
     "id": "pl-gdansk",
     "legacyIds": [
       "danzig-pride-csd-danzig-2026-2026-06-06"
@@ -17,7 +57,7 @@
     "lat": 54.352,
     "lon": 18.646,
     "website": "https://tolerado.org",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/stowarzyszenie_tolerado/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,
@@ -26,11 +66,57 @@
       {
         "year": 2026,
         "date": "2026-06-06",
-        "status": "unverified"
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://queer.pl/artykul/207365/marsze-rownosci-parada-rownosci-2026-mapka-daty-trasy",
+            "checked": "2026-12-10"
+          }
+        ]
       }
     ],
     "sources": [],
     "notes": ""
+  },
+  {
+    "id": "pl-gorzow-wielkopolski",
+    "legacyIds": [],
+    "name": "Gorzów Wielkopolski Pride",
+    "aka": [
+      "Marsz Równości w Gorzowie"
+    ],
+    "city": "Gorzów Wielkopolski",
+    "country": "PL",
+    "region": "Lubuskie",
+    "lat": 52.731,
+    "lon": 15.211,
+    "website": null,
+    "instagram": "https://www.instagram.com/teczart_gorzow/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-09-05",
+        "status": "announced",
+        "startTime": "15:00",
+        "meetingPoint": "Skwer przy Łaźni Miejskiej",
+        "sources": [
+          {
+            "url": "https://gorzowianin.com/wiadomosc/29658-trasa-marszu-rownosci-gorzow-2026-utrudnienia.html",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://queer.pl/artykul/207365/marsze-rownosci-parada-rownosci-2026-mapka-daty-trasy",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus queer.pl. Veranstalter Stowarzyszenie TęczArt; 2026 der sechste Marsch. Ort per Nominatim."
   },
   {
     "id": "pl-katowice",
@@ -64,7 +150,13 @@
       {
         "year": 2026,
         "date": "2026-09-05",
-        "status": "unverified"
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://queer.pl/artykul/207365/marsze-rownosci-parada-rownosci-2026-mapka-daty-trasy",
+            "checked": "2026-12-10"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -76,6 +168,125 @@
       }
     ],
     "notes": ""
+  },
+  {
+    "id": "pl-kielce",
+    "legacyIds": [],
+    "name": "Kielce Pride",
+    "aka": [
+      "Marsz Równości w Kielcach"
+    ],
+    "city": "Kielce",
+    "country": "PL",
+    "region": "Świętokrzyskie",
+    "lat": 50.854,
+    "lon": 20.61,
+    "website": null,
+    "instagram": "https://www.instagram.com/teczowedziki/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-07-25",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.kielce.plus/dzieje-sie-w-kielcach/marsz-rownosci-w-kielcach-bez-politykow-i-korporacji-aktywisci-stawiaja-na-oddolny-charakter/",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://queer.pl/artykul/207365/marsze-rownosci-parada-rownosci-2026-mapka-daty-trasy",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus queer.pl. 2026 organisiert von den Kollektiven Tęczowe Dziki, Anarchistyczne Kielce und Federacja Alternatywnych Kielc; fruehere Ausgaben von Prowincja Równości. Ort per Nominatim."
+  },
+  {
+    "id": "pl-kolobrzeg",
+    "legacyIds": [],
+    "name": "Kołobrzeg Pride",
+    "aka": [
+      "Marsz Równości w Kołobrzegu"
+    ],
+    "city": "Kołobrzeg",
+    "country": "PL",
+    "region": "Zachodniopomorskie",
+    "lat": 54.176,
+    "lon": 15.577,
+    "website": null,
+    "instagram": null,
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-07-04",
+        "status": "announced",
+        "startTime": "14:00",
+        "meetingPoint": "Plac 18 Marca",
+        "sources": [
+          {
+            "url": "https://gazetakolobrzeska.pl/marsz-rownosci-kolobrzeg/",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://queer.pl/artykul/207365/marsze-rownosci-parada-rownosci-2026-mapka-daty-trasy",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "todo": [
+      {
+        "task": "link",
+        "since": "2026-12-11",
+        "note": "Veranstalter laut Presse wohl Stowarzyszenie Równy Brzeg (nur Facebook, nicht selbst gelesen); Website oder Instagram suchen."
+      }
+    ],
+    "notes": "Neu am 2026-12-11 aus queer.pl. 2026 der dritte Marsch; Picknick ab Mittag, Marsch ab 14:00. Ort per Nominatim."
+  },
+  {
+    "id": "pl-koszalin",
+    "legacyIds": [],
+    "name": "Koszalin Pride",
+    "aka": [
+      "Marsz Równości w Koszalinie"
+    ],
+    "city": "Koszalin",
+    "country": "PL",
+    "region": "Zachodniopomorskie",
+    "lat": 54.207,
+    "lon": 16.218,
+    "website": "https://www.falarownosci.org/marsz-rownosci-w-koszalinie/",
+    "instagram": "https://www.instagram.com/falarownosci/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-06-27",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://www.falarownosci.org/post/mamy-date-siodmego-marszu-rownosci/",
+            "checked": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus queer.pl. Veranstalter Fundacja Fala Równości: \"Siódmy Marsz Równości w Koszalinie odbędzie się 27 czerwca 2026.\" Ort per Nominatim."
   },
   {
     "id": "pl-krakow",
@@ -94,8 +305,8 @@
     "region": "Małopolskie",
     "lat": 50.061,
     "lon": 19.938,
-    "website": null,
-    "instagram": null,
+    "website": "https://www.queerowymaj.org/",
+    "instagram": "https://www.instagram.com/queerowymaj/",
     "firstYear": null,
     "size": "large",
     "sizeEstimated": true,
@@ -104,7 +315,13 @@
       {
         "year": 2026,
         "date": "2026-05-23",
-        "status": "unverified"
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://queer.pl/artykul/207365/marsze-rownosci-parada-rownosci-2026-mapka-daty-trasy",
+            "checked": "2026-12-10"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -118,11 +335,205 @@
     "notes": ""
   },
   {
+    "id": "pl-lodz",
+    "legacyIds": [],
+    "name": "Łódź Pride",
+    "aka": [
+      "Marsz Równości w Łodzi"
+    ],
+    "city": "Łódź",
+    "country": "PL",
+    "region": "Łódzkie",
+    "lat": 51.773,
+    "lon": 19.478,
+    "website": "https://rownasie.org/",
+    "instagram": "https://www.instagram.com/fabrykarownosci/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-05-09",
+        "status": "announced",
+        "startTime": "13:00",
+        "meetingPoint": "Stary Rynek",
+        "sources": [
+          {
+            "url": "https://lodz.pl/artykul/marsz-rownosci-lodz-2026-powraca-swieto-tolerancji-i-kolorow-szczegoly-73406/",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://queer.pl/artykul/207365/marsze-rownosci-parada-rownosci-2026-mapka-daty-trasy",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus queer.pl. Veranstalter Stowarzyszenie Fabryka Równości (rownasie.org, ohne eigene Seite zum Marsch). 2026 der 15. Marsch, Datum von der Stadt (lodz.pl). Ort per Nominatim."
+  },
+  {
+    "id": "pl-lublin",
+    "legacyIds": [],
+    "name": "Lublin Pride",
+    "aka": [
+      "Marsz Równości w Lublinie"
+    ],
+    "city": "Lublin",
+    "country": "PL",
+    "region": "Lubelskie",
+    "lat": 51.218,
+    "lon": 22.555,
+    "website": null,
+    "instagram": "https://www.instagram.com/unia_rownosci/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-10-17",
+        "status": "announced",
+        "startTime": "14:30",
+        "sources": [
+          {
+            "url": "https://www.lublin112.pl/marsz-rownosci-w-lublinie-17-pazdziernika-na-trasie-przemarszu-pojawia-sie-utrudnienia-w-ruchu/",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://queer.pl/artykul/207365/marsze-rownosci-parada-rownosci-2026-mapka-daty-trasy",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus queer.pl. Veranstalter Stowarzyszenie Unia Równości. Ort per Nominatim."
+  },
+  {
+    "id": "pl-milicz",
+    "legacyIds": [],
+    "name": "Milicz Pride",
+    "aka": [
+      "Milicki Marsz Równości"
+    ],
+    "city": "Milicz",
+    "country": "PL",
+    "region": "Dolnośląskie",
+    "lat": 51.532,
+    "lon": 17.275,
+    "website": null,
+    "instagram": null,
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-05-23",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.homokomando.pl/marsze/",
+            "checked": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "todo": [
+      {
+        "task": "link",
+        "since": "2026-12-11",
+        "note": "Nur Facebook gefunden (Stowarzyszenie Myślmy, nicht selbst gelesen); Website oder Instagram suchen."
+      }
+    ],
+    "notes": "Neu am 2026-12-11 aus Homokomando. Nicht bei queer.pl, nur bei Homokomando (\"23 maja Kraków Milicz\"). Fruehere Ausgaben laut Suche vom Stowarzyszenie Myślmy. Ort per Nominatim."
+  },
+  {
+    "id": "pl-olsztyn",
+    "legacyIds": [],
+    "name": "Olsztyn Pride",
+    "aka": [
+      "Olsztyński Marsz Równości"
+    ],
+    "city": "Olsztyn",
+    "country": "PL",
+    "region": "Warmińsko-Mazurskie",
+    "lat": 53.776,
+    "lon": 20.478,
+    "website": "https://www.olsztynskimarsz.pl/",
+    "instagram": "https://www.instagram.com/olsztynskimarsz/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-07-04",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://www.olsztynskimarsz.pl/marsze/",
+            "checked": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus queer.pl. \"VI Olsztyński Marsz Równości przeszedł ulicami Olsztyna 4 lipca 2026 roku\". Termine gibt der Veranstalter erst 30 Tage vorher bekannt. Ort per Nominatim."
+  },
+  {
+    "id": "pl-opole",
+    "legacyIds": [],
+    "name": "Opole Pride",
+    "aka": [
+      "Marsz Równości w Opolu"
+    ],
+    "city": "Opole",
+    "country": "PL",
+    "region": "Opolskie",
+    "lat": 50.679,
+    "lon": 17.93,
+    "website": null,
+    "instagram": "https://www.instagram.com/teczowe.opole/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-09-12",
+        "status": "announced",
+        "startTime": "14:00",
+        "meetingPoint": "Plac Daszyńskiego",
+        "sources": [
+          {
+            "url": "https://www.prostozopolskiego.pl/viii-marsz-rownosci-w-opolu-w-sobote-teczowy-pochod-przejdzie-ulicami-miasta/",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://queer.pl/artykul/207365/marsze-rownosci-parada-rownosci-2026-mapka-daty-trasy",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus queer.pl. Veranstalter Stowarzyszenie Tęczowe Opole; 2026 der achte Marsch. Ort per Nominatim."
+  },
+  {
     "id": "pl-poznan",
     "legacyIds": [
       "poznan-pride-csd-poznan-2026-2026-06-20"
     ],
-    "name": "Poznan Pride",
+    "name": "Poznań Pride",
     "aka": [],
     "city": "Poznań",
     "country": "PL",
@@ -130,7 +541,7 @@
     "lat": 52.41,
     "lon": 16.925,
     "website": "https://poznanpride.pl",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/poznan.pride/",
     "firstYear": null,
     "size": "large",
     "sizeEstimated": true,
@@ -139,7 +550,13 @@
       {
         "year": 2026,
         "date": "2026-06-20",
-        "status": "unverified"
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://queer.pl/artykul/207365/marsze-rownosci-parada-rownosci-2026-mapka-daty-trasy",
+            "checked": "2026-12-10"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -150,7 +567,85 @@
         "note": "Website https://www.poznanpride.eu entfernt: die Domain existiert nicht (DNS, mit und ohne www, data:links am 2026-10-19). Website oder Instagram suchen oder neu zuordnen."
       }
     ],
-    "notes": ""
+    "notes": "poznanpride.pl verlinkt zwei Instagram-Konten, @poznan.pride (18 Tsd. Follower) und @poznan_pride (\"Poznań Pride 2025\"); genommen das groessere. queer.pl nennt fuer 2027 den 27.06., einen Sonntag; nicht uebernommen."
+  },
+  {
+    "id": "pl-rzeszow",
+    "legacyIds": [],
+    "name": "Rzeszów Pride",
+    "aka": [
+      "Rzeszowski Marsz Równości"
+    ],
+    "city": "Rzeszów",
+    "country": "PL",
+    "region": "Podkarpackie",
+    "lat": 50.013,
+    "lon": 22.016,
+    "website": null,
+    "instagram": "https://www.instagram.com/marsz.rownosci.rzeszow/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-08-29",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://rzeszow-news.pl/rzeszow-znow-bedzie-kolorowy-vii-marsz-rownosci-oglasza-date/",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://queer.pl/artykul/207365/marsze-rownosci-parada-rownosci-2026-mapka-daty-trasy",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus queer.pl. 2026 der siebte Marsch. Ort per Nominatim."
+  },
+  {
+    "id": "pl-slupsk",
+    "legacyIds": [],
+    "name": "Słupsk Pride",
+    "aka": [
+      "Słupski Marsz Równości"
+    ],
+    "city": "Słupsk",
+    "country": "PL",
+    "region": "Pomorskie",
+    "lat": 54.465,
+    "lon": 17.028,
+    "website": null,
+    "instagram": "https://www.instagram.com/slupsq/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-05-30",
+        "status": "announced",
+        "startTime": "13:00",
+        "meetingPoint": "Plac Zwycięstwa",
+        "sources": [
+          {
+            "url": "https://zblizenia.pl/marsz-rownosci-przejdzie-przez-slupsk/",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://queer.pl/artykul/207365/marsze-rownosci-parada-rownosci-2026-mapka-daty-trasy",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus queer.pl. Veranstalter Stowarzyszenie SłupsQ+, mit Tęczowy Piknik. Ort per Nominatim."
   },
   {
     "id": "pl-srem",
@@ -192,6 +687,86 @@
     "notes": "Instagram der Gruppe „Dzialamy razem dla Sremu“, verlinkt von csd-termine.de. polishprides.org fuehrt fuer 2025 den „2. Karnawal dla Rownosci w Sremie“ am 23.08.2025; ob der Termin im Oktober 2026 dieselbe Veranstaltung ist, ist nicht geprueft. Websuche auf Polnisch am 19.10.2026 („Marsz Rownosci Srem 2026“, „Karnawal dla Rownosci Srem 2026“) ohne Treffer."
   },
   {
+    "id": "pl-szczecin",
+    "legacyIds": [],
+    "name": "Szczecin Pride",
+    "aka": [
+      "Szczeciński Marsz Równości"
+    ],
+    "city": "Szczecin",
+    "country": "PL",
+    "region": "Zachodniopomorskie",
+    "lat": 53.43,
+    "lon": 14.593,
+    "website": "https://lambda.szczecin.pl/",
+    "instagram": "https://www.instagram.com/lambda.szczecin/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-07-18",
+        "status": "announced",
+        "startTime": "14:00",
+        "meetingPoint": "Plac Lotników",
+        "sources": [
+          {
+            "url": "https://wzp.pl/aktualnosci/newsy/polityka-spoleczna/rusza-szczecinski-festiwal-dumy-2026-tydzien-kultury-rozmowy-i-spotkan-oraz-8-szczecinski-marsz-rownosci/",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://queer.pl/artykul/207365/marsze-rownosci-parada-rownosci-2026-mapka-daty-trasy",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus queer.pl. Veranstalter Stowarzyszenie Lambda Szczecin; der Marsch schliesst den Szczeciński Festiwal Dumy ab. Datum von der Woiwodschaft (wzp.pl). Ort per Nominatim."
+  },
+  {
+    "id": "pl-torun",
+    "legacyIds": [],
+    "name": "Toruń Pride",
+    "aka": [
+      "Toruński Marsz Równości"
+    ],
+    "city": "Toruń",
+    "country": "PL",
+    "region": "Kujawsko-Pomorskie",
+    "lat": 53.015,
+    "lon": 18.597,
+    "website": null,
+    "instagram": "https://www.instagram.com/marsz_rownosci_torun/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-08-29",
+        "status": "announced",
+        "startTime": "13:00",
+        "meetingPoint": "Plac Teatralny",
+        "sources": [
+          {
+            "url": "https://torun.eska.pl/vii-marsz-rownosci-przeszedl-ulicami-torunia-towarzyszyla-mu-grupa-przeciwnikow-aa-NT5i-aXgC-BKXB.html",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://queer.pl/artykul/207365/marsze-rownosci-parada-rownosci-2026-mapka-daty-trasy",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus queer.pl. 2026 der siebte Marsch, laut Eska rund 300 Teilnehmende. Ort per Nominatim."
+  },
+  {
     "id": "pl-warszawa",
     "legacyIds": [
       "warschau-pride-csd-warschau-2026-2026-06-13"
@@ -229,11 +804,28 @@
       {
         "year": 2026,
         "date": "2026-06-13",
-        "status": "unverified"
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://queer.pl/artykul/207365/marsze-rownosci-parada-rownosci-2026-mapka-daty-trasy",
+            "checked": "2026-12-10"
+          }
+        ]
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-12",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://www.paradarownosci.pl/",
+            "checked": "2026-12-10"
+          }
+        ]
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "paradarownosci.pl liefert ohne \"Accept-Language: pl\" eine englische Fassung ohne den Termin 2027 (10.12.2026)."
   },
   {
     "id": "pl-wroclaw",
@@ -249,8 +841,8 @@
     "region": "Dolnośląskie",
     "lat": 51.107,
     "lon": 17.039,
-    "website": "https://www.wroclawguide.com",
-    "instagram": null,
+    "website": "https://kulturarownosci.org/marszrownosci/",
+    "instagram": "https://www.instagram.com/kultura_rownosci/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": false,
@@ -269,10 +861,30 @@
       {
         "year": 2026,
         "date": "2026-05-30",
-        "status": "unverified"
+        "status": "confirmed",
+        "startTime": "15:00",
+        "meetingPoint": "Plac Wolności",
+        "sources": [
+          {
+            "url": "https://kulturarownosci.org/marszrownosci/",
+            "checked": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-05",
+        "status": "announced",
+        "meetingPoint": "Plac Wolności",
+        "sources": [
+          {
+            "url": "https://queer.pl/artykul/207528/marsze-rownosci-i-parada-2027-mapka-daty-trasy",
+            "checked": "2026-12-11"
+          }
+        ]
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "Veranstalter Stowarzyszenie Kultura Równości; die alte Website wroclawguide.com war ein Reisefuehrer."
   }
 ]

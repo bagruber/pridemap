@@ -80,6 +80,21 @@
         "year": 2026,
         "date": "2026-05-16",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-05-08",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://eskilstuna.rfsl.se/om-springpride/",
+            "checked": "2026-12-10"
+          },
+          {
+            "url": "https://rio.se/springpride",
+            "checked": "2026-12-10"
+          }
+        ]
       }
     ],
     "sources": [],

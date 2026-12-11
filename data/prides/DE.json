@@ -4711,14 +4711,16 @@
     "legacyIds": [
       "csd-krefeld-2026-2026-08-15"
     ],
-    "name": "CSD Krefeld",
-    "aka": [],
+    "name": "Crefelder CSD",
+    "aka": [
+      "CSD Krefeld"
+    ],
     "city": "Krefeld",
     "country": "DE",
     "region": "Nordrhein-Westfalen",
     "lat": 51.335,
     "lon": 6.556,
-    "website": null,
+    "website": "https://www.crefelder-csd.de/",
     "instagram": null,
     "firstYear": null,
     "size": "medium",
@@ -4729,6 +4731,17 @@
         "year": 2026,
         "date": "2026-08-15",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-08-14",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://www.crefelder-csd.de/",
+            "checked": "2026-12-10"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -6092,17 +6105,22 @@
   {
     "id": "de-neustadt-an-der-orla",
     "legacyIds": [
-      "csd-neustadt-an-der-orla-2026-2026-05-23"
+      "csd-neustadt-an-der-orla-2026-2026-05-23",
+      "csd-neustadt-an-der-orla"
     ],
-    "name": "CSD Neustadt an der Orla",
-    "aka": [],
-    "city": "Neustadt an der Orla",
+    "name": "CSD Saale-Orla-Kreis",
+    "aka": [
+      "CSD Neustadt an der Orla",
+      "CSD Bad Lobenstein",
+      "CSD SOK"
+    ],
+    "city": "Bad Lobenstein",
     "country": "DE",
     "region": "Thüringen",
-    "lat": 50.737,
-    "lon": 11.761,
+    "lat": 50.449,
+    "lon": 11.638,
     "website": null,
-    "instagram": null,
+    "instagram": "https://www.instagram.com/csd.sok/",
     "firstYear": null,
     "size": "small",
     "sizeEstimated": true,
@@ -6112,10 +6130,23 @@
         "year": 2026,
         "date": "2026-05-23",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-05-15",
+        "status": "announced",
+        "startTime": "13:00",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-bad-lobenstein.html",
+            "checked": "2026-12-10"
+          }
+        ],
+        "meetingPoint": "Busbahnhof"
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "Kreis-CSD, der den Ort wechselt (Instagram csd.sok, von Benedict bestaetigt); der Pin steht im Ort des naechsten Umzugs. 2027 laut csd-termine.de \"der dritte CSD im Saale-Orla-Kreis\", in Bad Lobenstein. 2026 stand bei uns Neustadt an der Orla. Ort per Nominatim."
   },
   {
     "id": "de-neustrelitz",
@@ -6489,6 +6520,17 @@
         "year": 2026,
         "date": "2026-06-27",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-26",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-termine.de/deutschland/csd-pride-offenburg.html",
+            "checked": "2026-12-10"
+          }
+        ]
       }
     ],
     "sources": [],

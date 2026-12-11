@@ -184,6 +184,17 @@
             "checked": "2026-12-07"
           }
         ]
+      },
+      {
+        "year": 2027,
+        "date": "2027-07-10",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://www.bournefree.co.uk/bourne-free-pride-parade-2027",
+            "checked": "2026-12-10"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -607,6 +618,38 @@
     ],
     "sources": [],
     "notes": ""
+  },
+  {
+    "id": "gb-crawley",
+    "legacyIds": [],
+    "name": "Crawley Pride",
+    "aka": [],
+    "city": "Crawley",
+    "country": "GB",
+    "region": "West Sussex",
+    "lat": 51.11,
+    "lon": -0.18,
+    "website": "https://www.crawleylgbt.com/",
+    "instagram": null,
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2027,
+        "date": "2027-08-21",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.ents24.com/festival/crawley-pride-2027/7524277",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-10. Veranstalter Crawley LGBT+, Fest im Goffs Park. 2027 laut Ents24 und Visit Brighton am Samstag, 21.08., ab 11:00; auf crawleylgbt.com noch kein Datum. Ort per Nominatim: Crawley, West Sussex."
   },
   {
     "id": "gb-croydon",

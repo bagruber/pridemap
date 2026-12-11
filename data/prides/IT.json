@@ -1,5 +1,37 @@
 [
   {
+    "id": "it-agrigento",
+    "legacyIds": [],
+    "name": "Agrigento Pride",
+    "aka": [],
+    "city": "Agrigento",
+    "country": "IT",
+    "region": "Sicilia",
+    "lat": 37.312,
+    "lon": 13.575,
+    "website": null,
+    "instagram": "https://www.instagram.com/agrigentopride/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-08-29",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://ondapride.it/pride/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus Onda Pride, Instagram von dort (am 11.12. geprueft). Ort per Nominatim."
+  },
+  {
     "id": "it-alessandria",
     "legacyIds": [
       "alpride-alessandria-pride-2026-05-30"
@@ -193,6 +225,40 @@
     ],
     "sources": [],
     "notes": ""
+  },
+  {
+    "id": "it-bacoli",
+    "legacyIds": [],
+    "name": "Pride Campi Flegrei – Bacoli",
+    "aka": [
+      "Bacoli Pride"
+    ],
+    "city": "Bacoli",
+    "country": "IT",
+    "region": "Campania",
+    "lat": 40.797,
+    "lon": 14.078,
+    "website": null,
+    "instagram": "https://www.instagram.com/pridecampiflegrei/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-09-19",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://ondapride.it/pride/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus Onda Pride, Instagram von dort (am 11.12. geprueft). Ort per Nominatim."
   },
   {
     "id": "it-bari",
@@ -541,6 +607,38 @@
     ],
     "sources": [],
     "notes": ""
+  },
+  {
+    "id": "it-catanzaro",
+    "legacyIds": [],
+    "name": "Catanzaro Pride",
+    "aka": [],
+    "city": "Catanzaro",
+    "country": "IT",
+    "region": "Calabria",
+    "lat": 38.83,
+    "lon": 16.432,
+    "website": null,
+    "instagram": "https://www.instagram.com/arci.equa/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-08-08",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://ondapride.it/pride/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus Onda Pride, Instagram von dort (am 11.12. geprueft). Ort per Nominatim."
   },
   {
     "id": "it-civitavecchia",
@@ -897,6 +995,38 @@
     "notes": ""
   },
   {
+    "id": "it-giugliano-in-campania",
+    "legacyIds": [],
+    "name": "Giugliano Pride",
+    "aka": [],
+    "city": "Giugliano in Campania",
+    "country": "IT",
+    "region": "Campania",
+    "lat": 40.928,
+    "lon": 14.201,
+    "website": null,
+    "instagram": "https://www.instagram.com/giuglianopride/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-09-26",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://ondapride.it/pride/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus Onda Pride, Instagram von dort (am 11.12. geprueft). Ort per Nominatim."
+  },
+  {
     "id": "it-giulianova",
     "legacyIds": [
       "abruzzo-pride-giulianova-2026-06-27"
@@ -925,6 +1055,40 @@
     "notes": ""
   },
   {
+    "id": "it-gravellona-toce",
+    "legacyIds": [],
+    "name": "VCO Pride – Gravellona Toce",
+    "aka": [
+      "Gravellona VCO Pride"
+    ],
+    "city": "Gravellona Toce",
+    "country": "IT",
+    "region": "Piemonte",
+    "lat": 45.93,
+    "lon": 8.431,
+    "website": null,
+    "instagram": "https://www.instagram.com/vcopride/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-10-04",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://ondapride.it/pride/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus Onda Pride, Instagram von dort (am 11.12. geprueft). Ort per Nominatim."
+  },
+  {
     "id": "it-grosseto",
     "legacyIds": [
       "tuscany-pride-grosseto-2026-06-13"
@@ -951,6 +1115,40 @@
     ],
     "sources": [],
     "notes": ""
+  },
+  {
+    "id": "it-imola",
+    "legacyIds": [],
+    "name": "Imola Pride",
+    "aka": [
+      "Rivolta Gaya"
+    ],
+    "city": "Imola",
+    "country": "IT",
+    "region": "Emilia-Romagna",
+    "lat": 44.354,
+    "lon": 11.714,
+    "website": null,
+    "instagram": "https://www.instagram.com/rivoltagaya/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-07-11",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://ondapride.it/pride/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus Onda Pride, Instagram von dort (am 11.12. geprueft). Ort per Nominatim."
   },
   {
     "id": "it-la-spezia",
@@ -1057,6 +1255,38 @@
     ],
     "sources": [],
     "notes": ""
+  },
+  {
+    "id": "it-legnano",
+    "legacyIds": [],
+    "name": "Legnano Pride",
+    "aka": [],
+    "city": "Legnano",
+    "country": "IT",
+    "region": "Lombardia",
+    "lat": 45.595,
+    "lon": 8.918,
+    "website": null,
+    "instagram": "https://www.instagram.com/pridelegnano/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-09-13",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://ondapride.it/pride/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus Onda Pride, Instagram von dort (am 11.12. geprueft). Ort per Nominatim."
   },
   {
     "id": "it-lipari",
@@ -1628,12 +1858,52 @@
     "editions": [
       {
         "year": 2026,
-        "date": "2026-07-18",
-        "status": "unverified"
+        "date": "2026-09-05",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://ondapride.it/pride/",
+            "checked": "2026-12-10"
+          }
+        ]
       }
     ],
     "sources": [],
     "notes": ""
+  },
+  {
+    "id": "it-potenza",
+    "legacyIds": [],
+    "name": "Basilicata Pride – Potenza",
+    "aka": [
+      "Potenza Pride"
+    ],
+    "city": "Potenza",
+    "country": "IT",
+    "region": "Basilicata",
+    "lat": 40.517,
+    "lon": 15.822,
+    "website": null,
+    "instagram": "https://www.instagram.com/potenzabasilicata.pride/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-08-22",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://ondapride.it/pride/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus Onda Pride, Instagram von dort (am 11.12. geprueft). Ort per Nominatim."
   },
   {
     "id": "it-ragusa",
@@ -2099,8 +2369,14 @@
     "editions": [
       {
         "year": 2026,
-        "date": "2026-09-26",
-        "status": "unverified"
+        "date": "2026-10-03",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://ondapride.it/pride/",
+            "checked": "2026-12-10"
+          }
+        ]
       }
     ],
     "sources": [],

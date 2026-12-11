@@ -1,47 +1,18 @@
 [
   {
-    "id": "lu-esch-sur-alzette",
-    "legacyIds": [
-      "esch-sur-alzette-pride-csd-esch-sur-alzette-2026-2026-07-11"
-    ],
-    "name": "Esch-sur-Alzette Pride",
-    "aka": [],
-    "city": "Esch-sur-Alzette",
-    "country": "LU",
-    "region": "",
-    "lat": 49.495,
-    "lon": 5.979,
-    "website": null,
-    "instagram": null,
-    "firstYear": null,
-    "size": "small",
-    "sizeEstimated": true,
-    "attendance": [],
-    "editions": [
-      {
-        "year": 2026,
-        "date": "2026-07-11",
-        "status": "unverified"
-      }
-    ],
-    "sources": [],
-    "todo": [
-      {
-        "task": "link",
-        "since": "2026-10-19",
-        "note": "Website https://eschpride.lu entfernt: die Domain existiert nicht (DNS, mit und ohne www, data:links am 2026-10-19). Website oder Instagram suchen oder neu zuordnen."
-      }
-    ],
-    "notes": ""
-  },
-  {
     "id": "lu-luxembourg",
     "legacyIds": [
-      "luxemburg-pride-csd-luxemburg-2026-2026-07-11"
+      "luxemburg-pride-csd-luxemburg-2026-2026-07-11",
+      "lu-esch-sur-alzette",
+      "esch-sur-alzette-pride-csd-esch-sur-alzette-2026-2026-07-11",
+      "esch-sur-alzette-pride",
+      "luxemburg-pride"
     ],
-    "name": "Luxemburg Pride",
+    "name": "Luxembourg Pride",
     "aka": [
-      "Lëtzebuerg"
+      "Lëtzebuerg",
+      "Luxemburg Pride",
+      "Esch-sur-Alzette Pride"
     ],
     "city": "Luxembourg",
     "cityNames": {
@@ -66,6 +37,6 @@
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "Wechselt laut Stadt Luxemburg ab 2026 jaehrlich zwischen Luxemburg-Stadt und Esch-sur-Alzette (vdl.lu, gelesen nur im Suchergebnis, die Seite sperrt Bots). 2026 war die Parade am 11.07. in Luxemburg-Stadt. Bis 2026-12-11 stand Esch als zweiter Eintrag daneben (lu-esch-sur-alzette). Der Pin zieht nach Esch, sobald der Veranstalter 2027 dort bestaetigt."
   }
 ]

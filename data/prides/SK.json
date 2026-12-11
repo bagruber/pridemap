@@ -11,7 +11,7 @@
     "region": "Bratislavský kraj",
     "lat": 48.148,
     "lon": 17.107,
-    "website": "https://bratislavapride.sk",
+    "website": "https://duhovypride.sk/",
     "instagram": null,
     "firstYear": null,
     "size": "medium",
@@ -32,9 +32,20 @@
         "year": 2026,
         "date": "2026-07-18",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-07-17",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://duhovypride.sk/",
+            "checked": "2026-12-10"
+          }
+        ]
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "bratislavapride.sk scheitert am TLS-Zertifikat (10.12.2026), der Veranstalter ist unter duhovypride.sk erreichbar."
   }
 ]

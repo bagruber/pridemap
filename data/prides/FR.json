@@ -62,6 +62,84 @@
     "notes": ""
   },
   {
+    "id": "fr-ajaccio",
+    "legacyIds": [],
+    "name": "Marche des Fiertés de Corse",
+    "aka": [
+      "Ajaccio Pride"
+    ],
+    "city": "Ajaccio",
+    "country": "FR",
+    "region": "Corse",
+    "lat": 41.926,
+    "lon": 8.738,
+    "website": null,
+    "instagram": "https://www.instagram.com/arcucorsica/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-06-13",
+        "status": "announced",
+        "startTime": "17:00",
+        "meetingPoint": "Place Abbatucci",
+        "sources": [
+          {
+            "url": "https://www.corsenetinfos.corsica/Marche-des-fiertes-a-Ajaccio-une-quatrieme-edition-placee-sous-le-signe-de-la-visibilite-et-de-la-resistance_a91038.html",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://www.amnesty.fr/evenements/marches-des-fiertes-2026/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus der Liste von Amnesty France. Veranstalter L'Arcu; 2026 \"la quatrième Marche des fiertés de Corse\" in Ajaccio. Laut Suche 2025 in Bastia, wechselt vielleicht den Ort; nicht selbst gelesen. Ort per Nominatim."
+  },
+  {
+    "id": "fr-albi",
+    "legacyIds": [],
+    "name": "Albi Pride",
+    "aka": [
+      "Marche des Fiertés Tarnaises"
+    ],
+    "city": "Albi",
+    "country": "FR",
+    "region": "Occitanie",
+    "lat": 43.928,
+    "lon": 2.148,
+    "website": "https://diversitespastel.fr/marche-des-fiertes",
+    "instagram": "https://www.instagram.com/diversites_pastel/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-06-27",
+        "status": "cancelled",
+        "sources": [
+          {
+            "url": "https://diversitespastel.fr/marche-des-fiertes",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://france3-regions.franceinfo.fr/occitanie/tarn/albi/la-prefecture-ne-nous-aurait-pas-laisses-marcher-sous-39-c-la-marche-des-fiertes-d-albi-annulee-mais-des-activites-restent-prevues-3376522.html",
+            "checked": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus der Liste von Amnesty France. Veranstalter Diversités Pastel. Der dritte Marsch am 27.06.2026 fiel wegen der Hitze aus (bis 39 Grad), das Fest im Jardin national fand statt. Ort per Nominatim."
+  },
+  {
     "id": "fr-alencon",
     "legacyIds": [
       "alencon-pride-2026-05-30"
@@ -248,6 +326,57 @@
     "notes": ""
   },
   {
+    "id": "fr-arbois",
+    "legacyIds": [],
+    "name": "Arbois Pride",
+    "aka": [
+      "Marche des Fiertés rurales"
+    ],
+    "city": "Arbois",
+    "country": "FR",
+    "region": "Bourgogne-Franche-Comté",
+    "lat": 46.903,
+    "lon": 5.773,
+    "website": null,
+    "instagram": null,
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-06-27",
+        "status": "announced",
+        "startTime": "20:00",
+        "meetingPoint": "Jardin de la Tour du Raisin",
+        "sources": [
+          {
+            "url": "https://www.lechni.info/20260414/en-franche-comte-plusieurs-marches-des-fiertes-prevues-pour-2026/",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://www.lechni.info/20260629/le-photoreportage-du-mois-a-arbois-les-fiertes-en-marche-rurale-et-nocturne/",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://www.amnesty.fr/evenements/marches-des-fiertes-2026/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "todo": [
+      {
+        "task": "link",
+        "since": "2026-12-11",
+        "note": "Weder Website noch Instagram des Veranstalters gefunden (Recherche 2026-12-11)."
+      }
+    ],
+    "notes": "Neu am 2026-12-11 aus der Liste von Amnesty France. Ländliche Pride des Jura, 2026 getragen vom Collectif Fiertés Potager (nur E-Mail). Wegen der Hitze vom Vormittag auf den Abend verlegt. Ort per Nominatim."
+  },
+  {
     "id": "fr-arles",
     "legacyIds": [
       "arles-pride-2026-06-06"
@@ -309,6 +438,89 @@
       }
     ],
     "notes": ""
+  },
+  {
+    "id": "fr-aubenas",
+    "legacyIds": [],
+    "name": "Aubenas Pride",
+    "aka": [
+      "Marche des Fiertés Sud Ardèche"
+    ],
+    "city": "Aubenas",
+    "country": "FR",
+    "region": "Auvergne-Rhône-Alpes",
+    "lat": 44.621,
+    "lon": 4.39,
+    "website": null,
+    "instagram": null,
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-06-06",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.inforc.fr/thematique/festival-des-fiertes-2026/",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://www.amnesty.fr/evenements/marches-des-fiertes-2026/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "todo": [
+      {
+        "task": "link",
+        "since": "2026-12-11",
+        "note": "Weder Website noch Instagram des Veranstalters gefunden (Recherche 2026-12-11)."
+      }
+    ],
+    "notes": "Neu am 2026-12-11 aus der Liste von Amnesty France. Marsch im Rahmen des Festival des Fiertés. Ort per Nominatim."
+  },
+  {
+    "id": "fr-auch",
+    "legacyIds": [],
+    "name": "Auch Pride",
+    "aka": [
+      "Marche des Fiertés d'Auch"
+    ],
+    "city": "Auch",
+    "country": "FR",
+    "region": "Occitanie",
+    "lat": 43.646,
+    "lon": 0.585,
+    "website": null,
+    "instagram": "https://www.instagram.com/planningfamilial_32/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-06-20",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.sudct-regionoccitanie.org/Marches-des-Fiertes-2026-en-Occitanie.html",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://www.amnesty.fr/evenements/marches-des-fiertes-2026/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus der Liste von Amnesty France. Instagram des Planning Familial 32 mit dem Centre LGBT+ du Gers, laut Suche Veranstalter der Vorjahre. Ort per Nominatim."
   },
   {
     "id": "fr-auxerre",
@@ -477,8 +689,14 @@
     "editions": [
       {
         "year": 2026,
-        "date": "2026-06-13",
-        "status": "unverified"
+        "date": "2026-06-06",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.amnesty.fr/evenements/marches-des-fiertes-2026/",
+            "checked": "2026-12-10"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -761,8 +979,14 @@
     "editions": [
       {
         "year": 2026,
-        "date": "2026-06-06",
-        "status": "unverified"
+        "date": "2026-06-07",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.amnesty.fr/evenements/marches-des-fiertes-2026/",
+            "checked": "2026-12-10"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -795,6 +1019,46 @@
     ],
     "sources": [],
     "notes": ""
+  },
+  {
+    "id": "fr-chalon-sur-saone",
+    "legacyIds": [],
+    "name": "Chalon-sur-Saône Pride",
+    "aka": [
+      "Marche des Fiertés de Chalon"
+    ],
+    "city": "Chalon-sur-Saône",
+    "country": "FR",
+    "region": "Bourgogne-Franche-Comté",
+    "lat": 46.783,
+    "lon": 4.853,
+    "website": null,
+    "instagram": "https://www.instagram.com/planningfamilial71/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-06-20",
+        "status": "announced",
+        "startTime": "14:30",
+        "meetingPoint": "Conservatoire",
+        "sources": [
+          {
+            "url": "https://www.infos-dijon.com/news/vie-locale/vie-locale/marches-des-fiertes-mobilisation-du-mouvement-lgbt-a-dijon-et-chalon-sur-saone-1781042400.html",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://www.amnesty.fr/evenements/marches-des-fiertes-2026/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus der Liste von Amnesty France. Instagram des Planning Familial 71, laut Suche Mitveranstalter. Ort per Nominatim."
   },
   {
     "id": "fr-chambery",
@@ -895,6 +1159,51 @@
     ],
     "sources": [],
     "notes": ""
+  },
+  {
+    "id": "fr-cherbourg-en-cotentin",
+    "legacyIds": [],
+    "name": "Cherbourg Pride",
+    "aka": [
+      "Marche des Fiertés de Cherbourg"
+    ],
+    "city": "Cherbourg-en-Cotentin",
+    "country": "FR",
+    "region": "Normandie",
+    "lat": 49.643,
+    "lon": -1.625,
+    "website": null,
+    "instagram": null,
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-05-30",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.ici.fr/normandie/manche-50/cherbourg-en-cotentin/en-images-la-marche-des-fiertes-de-cherbourg-en-cotentin-reunit-plusieurs-centaines-de-personnes-1026013",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://www.amnesty.fr/evenements/marches-des-fiertes-2026/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "todo": [
+      {
+        "task": "link",
+        "since": "2026-12-11",
+        "note": "Weder Website noch Instagram des Veranstalters gefunden (Recherche 2026-12-11)."
+      }
+    ],
+    "notes": "Neu am 2026-12-11 aus der Liste von Amnesty France. 2026 von einem Kollektiv getragen, nachdem der Centre LGBTI de Normandie ausgestiegen war (laut Suche, nicht selbst gelesen). Ort per Nominatim."
   },
   {
     "id": "fr-clermont-ferrand",
@@ -1109,6 +1418,128 @@
     "notes": ""
   },
   {
+    "id": "fr-dunkerque",
+    "legacyIds": [],
+    "name": "Dunkerque Pride",
+    "aka": [
+      "Marche des Fiertés de Dunkerque"
+    ],
+    "city": "Dunkerque",
+    "country": "FR",
+    "region": "Hauts-de-France",
+    "lat": 51.035,
+    "lon": 2.377,
+    "website": null,
+    "instagram": null,
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-07-04",
+        "status": "announced",
+        "startTime": "15:00",
+        "meetingPoint": "Place du Palais de Justice",
+        "sources": [
+          {
+            "url": "https://dunkerque.demosphere.net/rv/4440",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://www.amnesty.fr/evenements/marches-des-fiertes-2026/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "todo": [
+      {
+        "task": "link",
+        "since": "2026-12-11",
+        "note": "Weder Website noch Instagram des Veranstalters gefunden (Recherche 2026-12-11)."
+      }
+    ],
+    "notes": "Neu am 2026-12-11 aus der Liste von Amnesty France. Laut Suche 2026 der dritte Marsch, Veranstalter Collectif Pride Dunkerque. Ort per Nominatim."
+  },
+  {
+    "id": "fr-faches-thumesnil",
+    "legacyIds": [],
+    "name": "Faches-Thumesnil Pride",
+    "aka": [
+      "Marche des Fiertés de Faches-Thumesnil"
+    ],
+    "city": "Faches-Thumesnil",
+    "country": "FR",
+    "region": "Hauts-de-France",
+    "lat": 50.603,
+    "lon": 3.07,
+    "website": null,
+    "instagram": null,
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-04-25",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.amnesty.fr/evenements/marches-des-fiertes-2026/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "todo": [
+      {
+        "task": "link",
+        "since": "2026-12-11",
+        "note": "Weder Website noch Instagram des Veranstalters gefunden (Recherche 2026-12-11)."
+      }
+    ],
+    "notes": "Neu am 2026-12-11 aus der Liste von Amnesty France. Ort per Nominatim."
+  },
+  {
+    "id": "fr-fecamp",
+    "legacyIds": [],
+    "name": "Fécamp Pride",
+    "aka": [
+      "Marche des Fiertés de Fécamp"
+    ],
+    "city": "Fécamp",
+    "country": "FR",
+    "region": "Normandie",
+    "lat": 49.757,
+    "lon": 0.376,
+    "website": "https://rainbowncaux.fr/",
+    "instagram": "https://www.instagram.com/rainbow.n.caux/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-06-13",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.amnesty.fr/evenements/marches-des-fiertes-2026/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus der Liste von Amnesty France. Veranstalter Rainbow'n'Caux; 2026 der vierte Marsch. Ort per Nominatim."
+  },
+  {
     "id": "fr-fougeres",
     "legacyIds": [
       "fougeres-pride-2026-06-06"
@@ -1209,6 +1640,44 @@
     "notes": ""
   },
   {
+    "id": "fr-joigny",
+    "legacyIds": [],
+    "name": "Joigny Pride",
+    "aka": [],
+    "city": "Joigny",
+    "country": "FR",
+    "region": "Bourgogne-Franche-Comté",
+    "lat": 47.981,
+    "lon": 3.4,
+    "website": null,
+    "instagram": "https://www.instagram.com/joignypride/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-06-20",
+        "status": "announced",
+        "startTime": "16:00",
+        "meetingPoint": "Fontaine de la place du Marché",
+        "sources": [
+          {
+            "url": "https://independantdelyonne.com/sortir-dans-lyonne-139/",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://www.amnesty.fr/evenements/marches-des-fiertes-2026/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus der Liste von Amnesty France. 2026 die vierte Pride in Joigny. Ort per Nominatim."
+  },
+  {
     "id": "fr-l-arbresle",
     "legacyIds": [
       "l-arbresle-pride-2026-05-30"
@@ -1263,6 +1732,43 @@
     ],
     "sources": [],
     "notes": ""
+  },
+  {
+    "id": "fr-la-courneuve",
+    "legacyIds": [],
+    "name": "Pride des Banlieues",
+    "aka": [],
+    "city": "La Courneuve",
+    "country": "FR",
+    "region": "Île-de-France",
+    "lat": 48.927,
+    "lon": 2.39,
+    "website": "https://www.pridedesbanlieues.org/",
+    "instagram": "https://www.instagram.com/pridedesbanlieues/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-06-06",
+        "status": "announced",
+        "startTime": "13:00",
+        "sources": [
+          {
+            "url": "https://lacourneuve.fr/agenda/2026/pride-des-banlieues",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://www.amnesty.fr/evenements/marches-des-fiertes-2026/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus der Liste von Amnesty France. Eigene Pride der Vorstaedte, nicht die von Paris; 2026 Umzug und Village im Parc de la Liberté (Stadt La Courneuve). Ort per Nominatim."
   },
   {
     "id": "fr-la-roche-sur-yon",
@@ -1359,6 +1865,40 @@
     ],
     "sources": [],
     "notes": ""
+  },
+  {
+    "id": "fr-le-havre",
+    "legacyIds": [],
+    "name": "Le Havre Pride",
+    "aka": [
+      "Marche des Fiertés Havraise"
+    ],
+    "city": "Le Havre",
+    "country": "FR",
+    "region": "Normandie",
+    "lat": 49.494,
+    "lon": 0.108,
+    "website": null,
+    "instagram": "https://www.instagram.com/fiertes_havraises/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-07-04",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.amnesty.fr/evenements/marches-des-fiertes-2026/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus der Liste von Amnesty France. Ort per Nominatim."
   },
   {
     "id": "fr-le-mans",
@@ -1496,6 +2036,41 @@
     "notes": ""
   },
   {
+    "id": "fr-limoges",
+    "legacyIds": [],
+    "name": "Limoges Pride",
+    "aka": [
+      "Marche des Fiertés de Limoges"
+    ],
+    "city": "Limoges",
+    "country": "FR",
+    "region": "Nouvelle-Aquitaine",
+    "lat": 45.835,
+    "lon": 1.264,
+    "website": "https://limbow.fr/",
+    "instagram": "https://www.instagram.com/limbow_87/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-09-12",
+        "status": "confirmed",
+        "startTime": "14:00",
+        "sources": [
+          {
+            "url": "https://limbow.fr/5eme-marche-des-fiertes-de-limoges-2026/",
+            "checked": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus der Liste von Amnesty France. Veranstalter Centre LGBTI+ Lim'Bow; 2026 der fuenfte Marsch. Ort per Nominatim."
+  },
+  {
     "id": "fr-lisieux",
     "legacyIds": [
       "lisieux-pride-2026-06-27"
@@ -1592,7 +2167,7 @@
     "lat": 45.75,
     "lon": 4.845,
     "website": null,
-    "instagram": "https://www.instagram.com/cfl.lyon/",
+    "instagram": "https://www.instagram.com/fierteslyon/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": false,
@@ -1610,18 +2185,18 @@
     "editions": [
       {
         "year": 2026,
-        "date": "2026-06-27",
-        "status": "unverified",
+        "date": "2026-07-11",
+        "status": "announced",
         "sources": [
           {
-            "url": "https://www.instagram.com/cfl.lyon/",
-            "checked": "2026-05-27"
+            "url": "https://www.lyonmag.com/article/152040/deux-marches-des-fiertes-a-lyon-en-2026-le-mouvement-lgbt-local-se-fracture",
+            "checked": "2026-12-11"
           }
         ]
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "2026 gab es zwei Maersche. Dieser Eintrag ist der des Centre LGBTI+ am 11.07. (Instagram \"Pride de Lyon\", von Benedict genannt). Das Collectif Fiertés en Lutte (cfl.lyon) hielt an seinem 27.06. fest und verschob ihn wegen der Hitze auf den 10.10., siehe data/neben-events.md."
   },
   {
     "id": "fr-marseille",
@@ -1675,6 +2250,53 @@
       }
     ],
     "notes": ""
+  },
+  {
+    "id": "fr-massy",
+    "legacyIds": [],
+    "name": "Massy Pride",
+    "aka": [
+      "Marche des Fiertés 91"
+    ],
+    "city": "Massy",
+    "country": "FR",
+    "region": "Île-de-France",
+    "lat": 48.73,
+    "lon": 2.277,
+    "website": null,
+    "instagram": null,
+    "firstYear": 2026,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-06-13",
+        "status": "announced",
+        "startTime": "14:00",
+        "meetingPoint": "Bourse du travail",
+        "sources": [
+          {
+            "url": "https://paris-luttes.info/premiere-marche-des-fiertes-en-20919?lang=fr",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://www.amnesty.fr/evenements/marches-des-fiertes-2026/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "todo": [
+      {
+        "task": "link",
+        "since": "2026-12-11",
+        "note": "Weder Website noch Instagram des Veranstalters gefunden (Recherche 2026-12-11)."
+      }
+    ],
+    "notes": "Neu am 2026-12-11 aus der Liste von Amnesty France. Erste Pride im Departement Essonne (\"la première Pride du 91\"); Veranstalter nicht genannt. Ort per Nominatim."
   },
   {
     "id": "fr-metz",
@@ -1826,6 +2448,51 @@
       }
     ],
     "notes": ""
+  },
+  {
+    "id": "fr-morlaix",
+    "legacyIds": [],
+    "name": "Morlaix Pride",
+    "aka": [
+      "Marche des Fiertés de Morlaix"
+    ],
+    "city": "Morlaix",
+    "country": "FR",
+    "region": "Bretagne",
+    "lat": 48.582,
+    "lon": -3.833,
+    "website": null,
+    "instagram": null,
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-06-13",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.le-chiffon-rouge-morlaix.fr/2026/06/marche-des-fiertes-a-morlaix-ce-samedi-13-juin-une-grande-reussite.html",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://www.amnesty.fr/evenements/marches-des-fiertes-2026/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "todo": [
+      {
+        "task": "link",
+        "since": "2026-12-11",
+        "note": "Weder Website noch Instagram des Veranstalters gefunden (Recherche 2026-12-11)."
+      }
+    ],
+    "notes": "Neu am 2026-12-11 aus der Liste von Amnesty France. 2026 rund 550 Teilnehmende laut Le Chiffon Rouge. Ort per Nominatim."
   },
   {
     "id": "fr-mulhouse",
@@ -2302,6 +2969,46 @@
     "notes": ""
   },
   {
+    "id": "fr-redon",
+    "legacyIds": [],
+    "name": "Redon Pride",
+    "aka": [
+      "Marche des Fiertés radicale et rurale du Pays Redonnais"
+    ],
+    "city": "Redon",
+    "country": "FR",
+    "region": "Bretagne",
+    "lat": 47.651,
+    "lon": -2.084,
+    "website": null,
+    "instagram": "https://www.instagram.com/collectifqueerredon/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-07-11",
+        "status": "announced",
+        "startTime": "16:30",
+        "meetingPoint": "Place Saint-Sauveur",
+        "sources": [
+          {
+            "url": "https://association-la-marmite.fr/Ce-samedi-2e-Marche-des-Fiertes-radicale-et-ruale-du-Pays-Redonnais.html",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://www.amnesty.fr/evenements/marches-des-fiertes-2026/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus der Liste von Amnesty France. Veranstalter Collectif queer du pays de Redon, 2026 die zweite Ausgabe. Laut einem Suchergebnis von Ouest-France fiel der Marsch wegen der Hitze aus, der Abend fand statt; nicht selbst gelesen (403). Ort per Nominatim."
+  },
+  {
     "id": "fr-reims",
     "legacyIds": [
       "reims-pride-2026-05-23"
@@ -2453,6 +3160,41 @@
     "notes": ""
   },
   {
+    "id": "fr-rostrenen",
+    "legacyIds": [],
+    "name": "Rostrenen Pride",
+    "aka": [
+      "Marche des Fiertés de Rostrenen"
+    ],
+    "city": "Rostrenen",
+    "country": "FR",
+    "region": "Bretagne",
+    "lat": 48.238,
+    "lon": -3.316,
+    "website": "https://antidotes.harpan.bzh/",
+    "instagram": "https://www.instagram.com/asso_antidotes/",
+    "firstYear": 2026,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-04-25",
+        "status": "confirmed",
+        "startTime": "15:30",
+        "sources": [
+          {
+            "url": "https://antidotes.harpan.bzh/2026/02/17/stage-dautodefense-11-et-12-04-2026/",
+            "checked": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus der Liste von Amnesty France. Veranstalter Antidotes: \"Antidotes organise le 25 avril 2026 la première Marche des Fiertés de Rostrenen\", Marsch ab 15h30. Ort per Nominatim."
+  },
+  {
     "id": "fr-roubaix",
     "legacyIds": [
       "roubaix-pride-2026-06-06"
@@ -2560,6 +3302,46 @@
     "notes": ""
   },
   {
+    "id": "fr-saint-etienne",
+    "legacyIds": [],
+    "name": "Saint-Étienne Pride",
+    "aka": [
+      "Marche des Fiertés de Saint-Étienne"
+    ],
+    "city": "Saint-Étienne",
+    "country": "FR",
+    "region": "Auvergne-Rhône-Alpes",
+    "lat": 45.44,
+    "lon": 4.387,
+    "website": null,
+    "instagram": "https://www.instagram.com/fiertes_saintetienne/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-06-06",
+        "status": "announced",
+        "startTime": "15:00",
+        "meetingPoint": "Place Chavanelle",
+        "sources": [
+          {
+            "url": "https://www.tl7.fr/actualites-loire/actualite/actualite_1/saint-etienne-la-marche-des-fiertes-de-retour-le-6-juin_13970.html",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://www.amnesty.fr/evenements/marches-des-fiertes-2026/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus der Liste von Amnesty France. Veranstalter Fiertés Saint-Étienne; 2026 der vierte Marsch. Ort per Nominatim."
+  },
+  {
     "id": "fr-saint-gaudens",
     "legacyIds": [
       "saint-gaudens-pride-2026-06-06"
@@ -2614,6 +3396,47 @@
     ],
     "sources": [],
     "notes": ""
+  },
+  {
+    "id": "fr-saint-lo",
+    "legacyIds": [],
+    "name": "Saint-Lô Pride",
+    "aka": [
+      "Marche des Fiertés de Saint-Lô"
+    ],
+    "city": "Saint-Lô",
+    "country": "FR",
+    "region": "Normandie",
+    "lat": 49.116,
+    "lon": -1.091,
+    "website": null,
+    "instagram": null,
+    "firstYear": 2026,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-06-28",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.amnesty.fr/evenements/marches-des-fiertes-2026/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "todo": [
+      {
+        "task": "link",
+        "since": "2026-12-11",
+        "note": "Wohl Centre LGBTI de Normandie, Antenne Saint-Lô (centrelgbt-normandie.fr/lantenne-de-st-lo/, die Seite nennt die Pride nicht); bestaetigen."
+      }
+    ],
+    "notes": "Neu am 2026-12-11 aus der Liste von Amnesty France. Sonntag. Laut Suche die erste Pride in Saint-Lô, ausgerichtet von der Antenne des Centre LGBTI de Normandie; nicht selbst gelesen. Ort per Nominatim."
   },
   {
     "id": "fr-saint-martin-en-haut",
@@ -2922,6 +3745,17 @@
         "year": 2026,
         "date": "2026-06-13",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-12",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://fiertes-toulon.fr/",
+            "checked": "2026-12-10"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -3028,6 +3862,43 @@
     "notes": ""
   },
   {
+    "id": "fr-troyes",
+    "legacyIds": [],
+    "name": "Troyes Pride",
+    "aka": [
+      "Pride de Troyes",
+      "Marche des Fiertés de Troyes"
+    ],
+    "city": "Troyes",
+    "country": "FR",
+    "region": "Grand Est",
+    "lat": 48.297,
+    "lon": 4.075,
+    "website": "https://pride2troyes.fr/",
+    "instagram": "https://www.instagram.com/pride.de.troyes/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-06-06",
+        "status": "confirmed",
+        "startTime": "14:30",
+        "meetingPoint": "Place de la Préfecture",
+        "sources": [
+          {
+            "url": "https://pride2troyes.fr/blog/pride-2026",
+            "checked": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus der Liste von Amnesty France. Veranstalter Association pour la Pride de Troyes. Ort per Nominatim."
+  },
+  {
     "id": "fr-valence",
     "legacyIds": [
       "valence-pride-2026-05-16"
@@ -3096,6 +3967,44 @@
     "notes": ""
   },
   {
+    "id": "fr-vernon",
+    "legacyIds": [],
+    "name": "Vernon Pride",
+    "aka": [
+      "Pride de Vernon"
+    ],
+    "city": "Vernon",
+    "country": "FR",
+    "region": "Normandie",
+    "lat": 49.093,
+    "lon": 1.486,
+    "website": null,
+    "instagram": "https://www.instagram.com/lgbtq.eure/",
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-06-13",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://qluvis.com/Vernon/Pride-de-Vernon-2026-434862",
+            "checked": "2026-12-11"
+          },
+          {
+            "url": "https://www.amnesty.fr/evenements/marches-des-fiertes-2026/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-11 aus der Liste von Amnesty France. Veranstalter Collectif LGBTQ'Eure, die einzige Pride im Departement Eure. Ort per Nominatim."
+  },
+  {
     "id": "fr-vesoul",
     "legacyIds": [
       "vesoul-pride-2026-06-20"
@@ -3116,8 +4025,14 @@
     "editions": [
       {
         "year": 2026,
-        "date": "2026-06-20",
-        "status": "unverified"
+        "date": "2026-06-06",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.amnesty.fr/evenements/marches-des-fiertes-2026/",
+            "checked": "2026-12-10"
+          }
+        ]
       }
     ],
     "sources": [],

@@ -87,6 +87,56 @@
     "notes": ""
   },
   {
+    "id": "be-hasselt",
+    "legacyIds": [],
+    "name": "Limburg Pride",
+    "aka": [],
+    "city": "Hasselt",
+    "country": "BE",
+    "region": "Vlaanderen",
+    "lat": 50.93,
+    "lon": 5.338,
+    "website": null,
+    "instagram": null,
+    "firstYear": null,
+    "size": "medium",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2026,
+        "date": "2026-07-12",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://tripbytrip.org/2026/07/16/pride-and-prejudice-europe-must-defend-diversity-and-democracy-against-growing-pressure-says-professor-hendrik-vos/",
+            "checked": "2026-12-10"
+          }
+        ]
+      },
+      {
+        "year": 2027,
+        "date": "2027-07-04",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://tripbytrip.org/2026/07/16/pride-and-prejudice-europe-must-defend-diversity-and-democracy-against-growing-pressure-says-professor-hendrik-vos/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "todo": [
+      {
+        "task": "link",
+        "since": "2026-12-10",
+        "note": "limburgpride.be antwortete am 10.12.2026 mit HTTP 500; Website und Instagram des Veranstalters (Limburg Pride vzw) nachtragen."
+      }
+    ],
+    "notes": "Neu am 2026-12-10. tripbytrip nennt \"Limburg Pride (Hasselt, 12 July)\" fuer 2026 und \"Limburg Pride 2027 on Sunday 4 July\", fuer 2027 ohne Ort. Beide Termine Sonntage. Ort per Nominatim: Hasselt, Limburg."
+  },
+  {
     "id": "be-namur",
     "legacyIds": [
       "namur-pride-fiert-s-namuroises-2026-2026-05-30"

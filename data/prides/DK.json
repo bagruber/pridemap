@@ -132,6 +132,38 @@
     "notes": ""
   },
   {
+    "id": "dk-odense",
+    "legacyIds": [],
+    "name": "Odense Pride",
+    "aka": [],
+    "city": "Odense",
+    "country": "DK",
+    "region": "Syddanmark",
+    "lat": 55.4,
+    "lon": 10.385,
+    "website": "https://odensepride.dk/",
+    "instagram": null,
+    "firstYear": null,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2027,
+        "date": "2027-05-15",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://odensepride.dk/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-10. \"Odense samles igen d. 15. maj\"; die Startseite nennt keine Uhrzeit und keinen Treffpunkt. Ort per Nominatim: Odense, Region Syddanmark."
+  },
+  {
     "id": "dk-torshavn",
     "legacyIds": [
       "t-rshavn-pride-csd-t-rshavn-2026-2026-07-27"

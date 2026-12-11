@@ -11,7 +11,7 @@
     "region": "Basel-Stadt",
     "lat": 47.559,
     "lon": 7.588,
-    "website": "https://baselpride.ch",
+    "website": "https://baselticktbunt.ch/",
     "instagram": null,
     "firstYear": null,
     "size": "medium",
@@ -22,24 +22,37 @@
         "year": 2026,
         "date": "2026-06-27",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-26",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://baselticktbunt.ch/",
+            "checked": "2026-12-10"
+          }
+        ]
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "Veranstalter heisst \"Basel tickt bunt!\", baselpride.ch leitet dorthin weiter. 2027: Countdown auf \"Samstag, 26. Juni 2027\" mit dem Pride Walk darunter; die Unterseite des Pride Walk zeigte am 10.12.2026 noch 2026."
   },
   {
     "id": "ch-bern",
     "legacyIds": [
       "csd-bern-2026-2026-07-25"
     ],
-    "name": "CSD Bern",
-    "aka": [],
+    "name": "BernPride",
+    "aka": [
+      "CSD Bern"
+    ],
     "city": "Bern",
     "country": "CH",
     "region": "Bern",
     "lat": 46.948,
     "lon": 7.448,
-    "website": "https://csd-bern.ch/",
+    "website": "https://bernpride.ch/",
     "instagram": "https://www.instagram.com/csd_bern/",
     "firstYear": null,
     "size": "medium",
@@ -50,18 +63,55 @@
         "year": 2026,
         "date": "2026-07-25",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-07-31",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://bernpride.ch/",
+            "checked": "2026-12-10"
+          }
+        ]
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "Bis 10.12.2026 als \"CSD Bern\" mit csd-bern.ch gefuehrt. Das ist ein eigener, antikapitalistischer CSD (siehe data/neben-events.md); Datum 2026 und 2027 gehoeren zu BernPride."
+  },
+  {
+    "id": "ch-geneve",
+    "legacyIds": [],
+    "name": "Geneva Pride",
+    "aka": [],
+    "city": "Genève",
+    "cityNames": {
+      "de": "Genf",
+      "en": "Geneva"
+    },
+    "country": "CH",
+    "region": "Genève",
+    "lat": 46.202,
+    "lon": 6.147,
+    "website": "https://www.genevapride.ch/",
+    "instagram": "https://www.instagram.com/genevaprideofficiel/",
+    "firstYear": null,
+    "size": "medium",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [],
+    "sources": [],
+    "notes": "Neu am 2026-12-11. 2027 Gastgeberin der wandernden Pride Romande zu deren 30. Geburtstag (\"En 2027, la pride romande revient a Geneve\"), Pride-Woche 05.-11.07.2027, Tag des Umzugs noch offen. Ort per Nominatim."
   },
   {
     "id": "ch-lausanne",
     "legacyIds": [
       "csd-lausanne-2026-2026-06-27"
     ],
-    "name": "CSD Lausanne",
-    "aka": [],
+    "name": "Lausanne Pride",
+    "aka": [
+      "CSD Lausanne"
+    ],
     "city": "Lausanne",
     "country": "CH",
     "region": "Vaud",
@@ -77,11 +127,17 @@
       {
         "year": 2026,
         "date": "2026-06-27",
-        "status": "unverified"
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://lausannepride.ch/",
+            "checked": "2026-12-11"
+          }
+        ]
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "2026 war Lausanne Gastgeberin der wandernden Pride Romande, \"apres vingt ans d'absence\"; der Veranstalter spricht von 23'000 Teilnehmenden. 2027 geht die Pride Romande nach Genf (Geneva Pride, 05.-11.07.)."
   },
   {
     "id": "ch-lugano",
@@ -153,8 +209,12 @@
       {
         "year": 2027,
         "date": "2027-06-12",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://zurichpridefestival.ch/",
+            "checked": "2026-12-10"
+          },
           {
             "url": "https://www.csd-termine.de/europa/csd-pride-zuerich.html",
             "checked": "2026-10-20"

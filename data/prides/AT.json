@@ -316,8 +316,12 @@
       {
         "year": 2027,
         "date": "2027-06-19",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://www.linzpride.at/",
+            "checked": "2026-12-10"
+          },
           {
             "url": "https://www.csd-termine.de/europa/csd-pride-linz.html",
             "checked": "2026-11-29"
@@ -361,6 +365,17 @@
         "year": 2026,
         "date": "2026-05-30",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-05-22",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://www.mistelbach-pride.at/",
+            "checked": "2026-12-10"
+          }
+        ]
       }
     ],
     "sources": [],

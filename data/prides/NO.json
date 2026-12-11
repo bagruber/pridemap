@@ -43,7 +43,7 @@
     "region": "Agder",
     "lat": 58.147,
     "lon": 7.996,
-    "website": "https://kristiansandpride.no",
+    "website": "https://www.skeivesorlandsdager.no/",
     "instagram": null,
     "firstYear": null,
     "size": "small",
@@ -53,11 +53,64 @@
       {
         "year": 2026,
         "date": "2026-08-29",
-        "status": "unverified"
+        "status": "cancelled",
+        "sources": [
+          {
+            "url": "https://foreningenfri.no/aktuelt/pridekalender/",
+            "checked": "2026-12-10"
+          }
+        ]
+      },
+      {
+        "year": 2027,
+        "date": "2027-08-28",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://www.skeivesorlandsdager.no/",
+            "checked": "2026-12-10"
+          }
+        ]
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "Parade 2026 abgesagt wegen des Todes von Koenig Harald am 28.08.2026 (FRI). Pridewoche 2027: 22.-28.08., Parade am 28.08."
+  },
+  {
+    "id": "no-lillehammer",
+    "legacyIds": [],
+    "name": "Vinterpride Lillehammer",
+    "aka": [
+      "Hele Norges Vinterpride"
+    ],
+    "city": "Lillehammer",
+    "country": "NO",
+    "region": "Innlandet",
+    "lat": 61.115,
+    "lon": 10.467,
+    "website": "https://vinterpride.no/",
+    "instagram": null,
+    "firstYear": 2019,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2027,
+        "date": "2027-02-27",
+        "status": "confirmed",
+        "startTime": "14:00",
+        "meetingPoint": "Prideparken",
+        "sources": [
+          {
+            "url": "https://vinterpride.no/",
+            "checked": "2026-12-10"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-10. Pridewoche 22.-28.02.2027, \"for niende år på rad\"; Parade am Samstag ab Prideparken durch die Storgata zum Heartbox. Ort per Nominatim: Lillehammer (Stadt), Innlandet."
   },
   {
     "id": "no-oslo",

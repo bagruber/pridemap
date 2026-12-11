@@ -58,8 +58,14 @@
     "editions": [
       {
         "year": 2026,
-        "date": "2026-06-13",
-        "status": "unverified"
+        "date": "2026-06-06",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.tportal.hr/vijesti/clanak/u-zagrebu-upravo-pocinje-25-povorka-ponosa-korak-po-korak-iskorak-20260606",
+            "checked": "2026-12-10"
+          }
+        ]
       }
     ],
     "sources": [],

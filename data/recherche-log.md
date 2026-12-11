@@ -458,3 +458,170 @@ schon angelegt waren.
 - **2026 confirmed:** 05.06.2026, Beginn 11:30 (Aufstellung), Treffpunkt Skanderbeg
   Square, laut prishtinapride.org und cel-ks.org. Die Parade selbst startet um 12:00.
 - **2027:** noch kein Termin. prishtinapride.org zeigt noch die Pride Week 2026.
+
+---
+
+## 2026-12-10 — Dritter Abgleich und nationale Uebersichten, 16 neue Termine 2027
+
+Benedict bat um eine neue Suche nach Terminen und um nationale Uebersichten in den
+Landessprachen (Marche des Fiertés, Orgullo, Marsz Równości, Pridetog usw.). Zuerst lief
+`data:abgleich` gegen csd-termine.de (/deutschland, /europa) und PinkUk (alle 33
+Laenderseiten); die UK-Seite von gayprideshop fuer 2027 gibt es weiterhin nicht (404).
+Berichte in `data/abgleich/2026-12-10-*`. Gegen den 07.12. waren nur wenige Eintraege neu.
+Danach wurden je Region Uebersichtsseiten und Veranstalter gesucht. Jeder Termin unten ist
+an der genannten Quelle nachgelesen; aus PinkUk ist wieder nichts direkt uebernommen.
+
+- **16 neue Ausgaben 2027.**
+  - **Bestaetigt beim Veranstalter (13):**
+    - Crefelder CSD (`de-krefeld`) 14.08., Bourne Free 10.07. (Parade, Festival 09.-11.07.)
+    - Warschau 12.06. (nur die polnische Startseite nennt ihn, siehe Notiz am Pride),
+      Bratislava 17.07. (Namestie slobody), Toulon 12.06.
+    - Basel 26.06., BernPride 31.07.
+    - Kristiansand 28.08. (Pridewoche 22.-28.08.; PinkUks 22.08. war der Wochenbeginn),
+      Eskilstuna 08.05. (Springpride, 20. Ausgabe), Mistelbach 22.05.
+    - Neu angelegt: Vinterpride Lillehammer 27.02. (14:00 ab Prideparken), Eindhoven Pride
+      12.06., Odense Pride 15.05.
+  - **Nur angekuendigt (3):** Offenburg 26.06. (csd-termine.de), neu angelegt Crawley Pride
+    21.08. (Ents24 und Visit Brighton, beim Veranstalter noch nichts) und Limburg Pride in
+    Hasselt, Sonntag 04.07. (tripbytrip; Ort fuer 2027 nicht genannt, 2026 Hasselt am 12.07.).
+- **Hochgestuft auf confirmed:** Zuerich 12.06. (zurichpridefestival.ch: Demonstration am
+  Samstag), Linz 19.06., Alkmaar 22.05. (Pride Walk).
+- **Umbenannt:** `de-krefeld` heisst nach dem Verein Crefelder CSD. `ch-bern` heisst BernPride,
+  Website bernpride.ch. Unter „CSD Bern“ und csd-bern.ch laeuft ein eigener,
+  antikapitalistischer CSD (16.05.2026), jetzt in `data/neben-events.md`.
+- **Websites:** Krefeld (crefelder-csd.de), Bratislava (duhovypride.sk; bratislavapride.sk
+  scheitert am Zertifikat), Basel (baselticktbunt.ch), Sarajevo (povorkaponosa.ba),
+  Kristiansand (skeivesorlandsdager.no).
+- **Daten 2026 korrigiert:**
+  - Zagreb 06.06. (tportal am selben Tag), Tallinn 06.06. (Baltic Pride, Via Baltica nach
+    ERR), Sarajevo 20.06. (`confirmed`, Veranstalter und RSE).
+  - Bilbao 27.06. und Las Palmas 27.06. (planomato; bei Las Palmas stand der Tag von
+    Maspalomas).
+  - Udine 03.10. und Portici 05.09. (Onda Pride).
+  - Béziers 06.06., Vesoul 06.06., Calais Sonntag 07.06. (Amnesty France).
+  - Kristiansand: Parade 29.08.2026 abgesagt wegen des Todes von Koenig Harald (FRI).
+- **Riga:** Der 17.06.2027 aus csd-termine.de ist ein Donnerstag. Bleibt `announced`, mit
+  Notiz; rigapride.lv nennt noch nichts.
+- **Geprueft und unveraendert:** Turin 26.06. bleibt `confirmed`. europride2027.eu/programma
+  schreibt „a sabato 26 giugno, con la marcia dell'EuroPride“; andere Seiten nennen nur die
+  Woche 18.-26.06. Madrid 03.07. bleibt `announced` (nur der Tourismuskalender, madridorgullo.com
+  antwortete mit HTTP 500).
+- **Neue Uebersichten in `data/sources.json`:** Amnesty France (113 Maersche 2026, 23 Orte
+  fehlen bei uns), queer.pl und Homokomando (PL, 12 Maersche 2026 fehlen bei uns), FRI
+  Pridekalender (NO, mit schema.org-Events), Roze Zaterdag und Couple of Men (NL),
+  Queeramnesty (CH, noch leer), Foerderliste Flandern (BE). Onda Pride: 71 Eintraege, alle
+  2026, 8 Orte fehlen bei uns. Fuer ES, PT, AT, SE, FI und DK wurde keine Gesamtliste
+  gefunden.
+- **Stand danach:** 658 Prides, 126 mit Termin 2027, 43 davon bestaetigt.
+
+**Von einem Menschen zu entscheiden:**
+- **Kreis-CSD Saale-Orla:** csd-termine.de fuehrt CSD Bad Lobenstein am 15.05.2027, Veranstalter
+  „CSD SOK“, und mit demselben Instagram (csd.sok) unseren `de-neustadt-an-der-orla`
+  („voraussichtlich Mai 2027“). Wohl ein Kreis-CSD, der den Ort wechselt, wie der
+  Burgenlandkreis. Ein Pin in Neustadt laege 2027 rund 40 km daneben.
+- **Wandernde Prides:** Roze Zaterdag (NL, 2027 in Arnhem am 19.06.), Pride Romande (2027
+  Geneva Pride, 05.-11.07., Umzugstag offen; Genf fehlt bei uns), Luxembourg Pride (bei uns
+  doppelt als `lu-luxembourg` und `lu-esch-sur-alzette`, beide 11.07.2026; 2027 in Esch).
+- **Lyon 2026:** zwei Maersche, einer am 11.07. (Centre LGBTI+, auch bei Amnesty), einer
+  wegen der Hitze auf den 10.10. verschoben (Collectif Fiertés en Lutte). Bei uns steht 27.06.
+- **Prides ohne Termin 2027, die bei uns fehlen:** 23 Orte bei Amnesty (FR), 12 Maersche
+  (PL), 8 Orte bei Onda Pride (IT), viele in NL. Anlegen auch ohne Termin 2027?
+
+**Hinweise, nicht einzeln nachgelesen:**
+- Nur Festwoche, kein Umzugstag 2027: Sitges 09.-13.06., Maspalomas 03.-09.05., Tampere
+  07.-13.06., Limerick 05.-10.07., Gävle 20.-21.08., Stockholm 02.-08.08., Kopenhagen
+  14.-22.08., Bergen 28.05.-05.06. (Parade am letzten Tag), Luxembourg 02.-11.07., Antwerpen
+  „zweite Augustwoche“, Groningen 25.-27.06.
+- Vorlaeufig: Galway 07.08.2027 (tbc), Steyr 03.07.2027 (Tourismuskalender, Text noch 2026),
+  Roze Woensdag Nijmegen 21.07.2027.
+- Daten 2026, die nach Wochenbeginn statt Umzug aussehen: Lahti, Tampere, Joensuu,
+  Norrköping, Borås, Östersund, Katrineholm, Falun. Ausserdem Brașov (06.09., ein Sonntag,
+  kein Beleg), Udine/Arco und Portici/Pompei (vielleicht vertauscht oder doppelt), Lugano
+  (Website von 2018), Cork (neuer Veranstalter Cork Community Pride).
+- Ohne Treffer ausser PinkUk: Barnsley, Lincoln (Website sperrt mit 403), Esbjerg.
+
+---
+
+## 2026-12-11 — Saale-Orla, Lyon, Lausanne
+
+Benedict entschied drei der offenen Punkte vom 10.12.
+
+- **`de-neustadt-an-der-orla` heisst jetzt CSD Saale-Orla-Kreis**, Instagram csd.sok (von
+  Benedict bestaetigt), alte Namen und CSD Bad Lobenstein in `aka`. 2027: 15.05., 13:00,
+  `announced` ueber csd-termine.de, das ihn den "dritten CSD im Saale-Orla-Kreis" nennt, in
+  Bad Lobenstein ab Busbahnhof. Der Pin bleibt vorerst in Neustadt; wie wandernde Prides
+  auf die Karte kommen, ist noch offen.
+- **Lyon 2026 ist der 11.07.** Laut LyonMag gab es 2026 zwei Maersche: der Centre LGBTI+
+  rief zum 11.07. auf, das Collectif Fiertés en Lutte hielt an seinem 27.06. fest (unser
+  bisheriges Datum, von dessen Instagram) und verschob ihn wegen der Hitze auf den 10.10.
+  Benedict nannte den 11.07. als den Hauptmarsch und @fierteslyon ("Pride de Lyon") als
+  dessen Instagram. Der Marsch des Kollektivs steht jetzt in `data/neben-events.md`.
+- **`ch-lausanne` heisst Lausanne Pride**, wie auf lausannepride.ch. 2026 war Lausanne
+  Gastgeberin der wandernden Pride Romande; 27.06.2026 jetzt `confirmed` ("toutes ces
+  personnes ont pris leur place a la Pride le 27 juin 2026"), nach Angabe des Veranstalters
+  23'000 Teilnehmende. 2027 zieht die Pride Romande nach Genf (Geneva Pride, 05.-11.07.).
+- **Nachgelesen fuer den Vorschlag zu wandernden Prides:** Roze Zaterdag 2026 war in
+  Noordwijk, 2027 Arnhem (19.06.), 2028 Zwolle (rozezaterdagen.nl). Gouda war 2018
+  Gastgeberin; unser `nl-gouda` ("Roze Zaterdag Gouda", 20.06.2026) ist deshalb fraglich.
+  Luxembourg Pride wechselt laut Stadt Luxemburg ab 2026 jaehrlich zwischen Esch und
+  Luxemburg-Stadt; 2026 war die Parade am 11.07. in Luxemburg-Stadt (vdl.lu,
+  Suchergebnis; die Seite selbst antwortet Bots mit 403, luxembourgpride.lu war nicht
+  erreichbar).
+
+### Wandernde Prides, nach Benedicts Entscheidung
+
+Benedict nahm den Vorschlag an: ein Eintrag je Veranstalter, der Pin steht in der Stadt der
+naechsten Ausgabe. Ein wechselnder Titel wie Pride Romande bleibt eine Notiz an
+eigenstaendigen Stadt-Eintraegen.
+
+- `de-neustadt-an-der-orla` (CSD Saale-Orla-Kreis) steht jetzt in Bad Lobenstein, dem Ort
+  der Ausgabe 2027. Der alte Seiten-Slug ist in `legacyIds`.
+- `lu-esch-sur-alzette` ist in `lu-luxembourg` aufgegangen, jetzt "Luxembourg Pride". Die
+  alten Ids und Slugs leiten weiter. Der Pin wandert nach Esch, sobald der Veranstalter 2027
+  bestaetigt.
+- Neu `nl-roze-zaterdag` (Pin Arnhem fuer 2027, 2026 Noordwijk am 27.06. laut
+  noordwijk.info) und `ch-geneve` (Geneva Pride, Gastgeberin der Pride Romande 2027).
+
+### Fehlende Orte aus den nationalen Uebersichten
+
+Benedict wollte die fehlenden Orte nachgetragen haben, mit Termin 2026, wo es einen gibt,
+und mit Website oder Instagram. Jeder Termin und jedes Profil wurde selbst nachgelesen,
+Instagram ueber den Profilnamen der Seite.
+
+- **Italien, 8 neu** aus Onda Pride, alle 2026 `announced`: Imola, Catanzaro, Potenza
+  (Basilicata Pride), Agrigento, Legnano, Bacoli (Pride Campi Flegrei), Giugliano, Gravellona
+  Toce (VCO Pride). Taranto HumanPride steht in `data/neben-events.md`.
+- **Polen, 14 neu** aus queer.pl, Homokomando und Lokalpresse: Bielsko-Biala, Lodz, Slupsk,
+  Koszalin, Kolobrzeg, Olsztyn, Szczecin, Kielce, Rzeszow, Torun, Gorzow Wielkopolski, Opole,
+  Lublin, Milicz. Krakow, Gdansk, Katowice, Warszawa und Poznan 2026 von `unverified` auf
+  `announced` (queer.pl), Instagram neu bei Krakow, Gdansk und Poznan. Wroclaw: Website jetzt Kultura Rownosci statt eines
+  Reisefuehrers, 2026 `confirmed`, 2027 am 05.06. `announced` (queer.pl 2027). Den 27.06.2027
+  fuer Poznan nennt queer.pl ebenfalls, er ist ein Sonntag und wurde nicht uebernommen.
+- **Frankreich, 22 neu** aus der Liste von Amnesty France. Nicht angelegt: Tinqueux, weil
+  sich die gemeldete Absage auf gaypride.fr nicht laden liess. info.fr kennzeichnet seine
+  Texte als KI-geschrieben und dient deshalb nirgends als Quelle; Faches-Thumesnil und
+  Fecamp stuetzen sich auf Amnesty. Albi 2026 `cancelled` (Hitze). Redon: Absage wegen Hitze
+  nur aus einem Suchergebnis, deshalb nur als Notiz. Die Pride radicale in Paris (14.06.)
+  steht in `data/neben-events.md`.
+- **Niederlande, 20 neu**, Termine beim Veranstalter, in der Lokalpresse, im Gemeenteblad oder
+  in der Ziggo-Uebersicht: ZaanPride (2027 am 12.06. `confirmed`), Haarlem, Pride at the Beach
+  (Zandvoort), Purmerend, Pride The Hague, Dordrecht, Leiden (2027 am 04.09. `confirmed`),
+  Gorinchem, Geldrop, Ede, Zutphen, Achterhoek Pride (Doetinchem), Roze Woensdag (Nijmegen),
+  Groningen, Roermond, Zwolle, Deventer, Enschede, Leeuwarden, Amersfoort.
+  - Achterhoek: genehmigt fuer den 26.06.2026 (Gemeenteblad), wegen Hitze abgesagt, am 09.10.
+    nachgeholt; deshalb `rescheduled` mit `movedFrom`.
+  - Geldrop: 12.09.2026 abgesagt, verschoben auf den 10.04.2027.
+  - Dordrecht 22.08.2026 nur aus der Ziggo-Uebersicht; die Veranstalterseite nennt die
+    Sperrzeiten des Walks, aber kein Datum.
+  - Gorinchem und Zwolle ohne Termin 2026: Gorinchem zuletzt 20.09.2025 (Gemeenteblad),
+    Zwolle hat eine Pride Week 24.-30.08.2026 ohne erkennbaren Marschtag.
+  - Pride The Hague: die Website verlinkt @pridedenhaag, das kein Profil liefert; eingetragen
+    ist @pridethehague.
+  - Nicht angelegt: Sittard (nichts gefunden), das Be Proud Weekend in Breda (Programm ohne
+    Marsch).
+- **Offen:** `nl-gouda` ("Gouda Pride", 20.06.2026 `unverified`). Eine eigene Pride in Gouda
+  liess sich nicht finden; die Regenboog Alliantie Gouda macht im Oktober einen
+  Regenboogmaand, und 2018 war Gouda Gastgeberin von Roze Zaterdag. Ob der Eintrag bleibt,
+  entscheidet Benedict.
+
+Stand danach: 723 Prides, 132 mit Termin 2027, davon 46 `confirmed`.
