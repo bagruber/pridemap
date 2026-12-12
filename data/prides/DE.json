@@ -11,6 +11,11 @@
     "region": "Nordrhein-Westfalen",
     "lat": 50.776,
     "lon": 6.083,
+    "station": {
+      "name": "Aachen Hbf",
+      "lat": 50.7678,
+      "lon": 6.0914
+    },
     "website": "https://csd-aachen.de",
     "instagram": null,
     "firstYear": null,
@@ -314,6 +319,11 @@
     "region": "Bayern",
     "lat": 48.366,
     "lon": 10.898,
+    "station": {
+      "name": "Augsburg Hbf",
+      "lat": 48.3655,
+      "lon": 10.8857
+    },
     "website": "https://www.csd-augsburg.de",
     "instagram": "https://www.instagram.com/csdaugsburg/",
     "firstYear": null,
@@ -829,6 +839,11 @@
     "region": "Nordrhein-Westfalen",
     "lat": 52.02,
     "lon": 8.532,
+    "station": {
+      "name": "Bielefeld Hbf",
+      "lat": 52.0293,
+      "lon": 8.5327
+    },
     "website": "https://csd-bielefeld.de",
     "instagram": "https://www.instagram.com/csdbielefeld/",
     "firstYear": null,
@@ -935,6 +950,11 @@
     "region": "Nordrhein-Westfalen",
     "lat": 51.481,
     "lon": 7.216,
+    "station": {
+      "name": "Bochum Hbf",
+      "lat": 51.4785,
+      "lon": 7.2232
+    },
     "website": null,
     "instagram": null,
     "firstYear": null,
@@ -963,6 +983,11 @@
     "region": "Nordrhein-Westfalen",
     "lat": 50.734,
     "lon": 7.098,
+    "station": {
+      "name": "Bonn Hbf",
+      "lat": 50.732,
+      "lon": 7.0968
+    },
     "website": null,
     "instagram": "https://www.instagram.com/rheinqueer/",
     "firstYear": null,
@@ -1058,6 +1083,11 @@
     "region": "Niedersachsen",
     "lat": 52.269,
     "lon": 10.522,
+    "station": {
+      "name": "Braunschweig Hbf",
+      "lat": 52.2521,
+      "lon": 10.5403
+    },
     "website": "https://csd-braunschweig.de",
     "instagram": null,
     "firstYear": null,
@@ -1417,6 +1447,11 @@
     "region": "Sachsen",
     "lat": 50.832,
     "lon": 12.922,
+    "station": {
+      "name": "Chemnitz Hbf",
+      "lat": 50.8396,
+      "lon": 12.9306
+    },
     "website": "https://csd-chemnitz.de",
     "instagram": null,
     "firstYear": null,
@@ -1778,6 +1813,11 @@
     "region": "Nordrhein-Westfalen",
     "lat": 51.514,
     "lon": 7.466,
+    "station": {
+      "name": "Dortmund Hbf",
+      "lat": 51.5179,
+      "lon": 7.4593
+    },
     "website": "https://csd-dortmund.de",
     "instagram": null,
     "firstYear": null,
@@ -1816,6 +1856,11 @@
     "region": "Sachsen",
     "lat": 51.05,
     "lon": 13.738,
+    "station": {
+      "name": "Dresden Hbf",
+      "lat": 51.0402,
+      "lon": 13.7321
+    },
     "website": "https://csd-dresden.de",
     "instagram": "https://www.instagram.com/csddresden/",
     "firstYear": null,
@@ -1865,6 +1910,11 @@
     "region": "Nordrhein-Westfalen",
     "lat": 51.432,
     "lon": 6.762,
+    "station": {
+      "name": "Duisburg Hbf",
+      "lat": 51.4297,
+      "lon": 6.7762
+    },
     "website": "https://csd-duisburg.de",
     "instagram": "https://www.instagram.com/csdduisburg/",
     "firstYear": null,
@@ -1921,6 +1971,11 @@
     "region": "Nordrhein-Westfalen",
     "lat": 51.225,
     "lon": 6.776,
+    "station": {
+      "name": "Düsseldorf Hbf",
+      "lat": 51.2197,
+      "lon": 6.7943
+    },
     "website": "https://www.csd-d.de",
     "instagram": "https://www.instagram.com/csdduesseldorf/",
     "firstYear": null,
@@ -2216,6 +2271,11 @@
     "region": "Thüringen",
     "lat": 50.977,
     "lon": 11.029,
+    "station": {
+      "name": "Erfurt Hbf",
+      "lat": 50.9723,
+      "lon": 11.0381
+    },
     "website": "https://csd-erfurt.de",
     "instagram": null,
     "firstYear": null,
@@ -2339,6 +2399,11 @@
     "region": "Nordrhein-Westfalen",
     "lat": 51.455,
     "lon": 7.011,
+    "station": {
+      "name": "Essen Hbf",
+      "lat": 51.4515,
+      "lon": 7.0145
+    },
     "website": null,
     "instagram": null,
     "firstYear": null,
@@ -2641,6 +2706,11 @@
     "region": "Baden-Württemberg",
     "lat": 47.996,
     "lon": 7.849,
+    "station": {
+      "name": "Freiburg (Breisgau) Hbf",
+      "lat": 47.9977,
+      "lon": 7.8413
+    },
     "website": null,
     "instagram": "https://www.instagram.com/csdfreiburg/",
     "firstYear": null,
@@ -3378,6 +3448,11 @@
     "region": "Sachsen-Anhalt",
     "lat": 51.482,
     "lon": 11.97,
+    "station": {
+      "name": "Halle (Saale) Hbf",
+      "lat": 51.4775,
+      "lon": 11.9873
+    },
     "website": null,
     "instagram": null,
     "firstYear": null,
@@ -4311,6 +4386,11 @@
     "region": "Baden-Württemberg",
     "lat": 49.006,
     "lon": 8.404,
+    "station": {
+      "name": "Karlsruhe Hbf",
+      "lat": 48.9936,
+      "lon": 8.4021
+    },
     "website": "https://www.csd-karlsruhe.de",
     "instagram": "https://www.instagram.com/csdkarlsruhe/",
     "firstYear": null,
@@ -4360,6 +4440,11 @@
     "region": "Hessen",
     "lat": 51.314,
     "lon": 9.495,
+    "station": {
+      "name": "Kassel Hbf",
+      "lat": 51.3183,
+      "lon": 9.4896
+    },
     "website": null,
     "instagram": "https://www.instagram.com/csdkassel/",
     "firstYear": null,
@@ -4517,6 +4602,11 @@
     "region": "Schleswig-Holstein",
     "lat": 54.323,
     "lon": 10.135,
+    "station": {
+      "name": "Kiel Hbf",
+      "lat": 54.3135,
+      "lon": 10.131
+    },
     "website": "https://www.csd-kiel.de",
     "instagram": "https://www.instagram.com/csdkiel/",
     "firstYear": null,
@@ -4720,6 +4810,11 @@
     "region": "Nordrhein-Westfalen",
     "lat": 51.335,
     "lon": 6.556,
+    "station": {
+      "name": "Krefeld Hbf",
+      "lat": 51.3257,
+      "lon": 6.5702
+    },
     "website": "https://www.crefelder-csd.de/",
     "instagram": null,
     "firstYear": null,
@@ -5019,6 +5114,11 @@
     "region": "Schleswig-Holstein",
     "lat": 53.869,
     "lon": 10.686,
+    "station": {
+      "name": "Lübeck Hbf",
+      "lat": 53.8676,
+      "lon": 10.6699
+    },
     "website": "https://www.luebeck-pride.de/",
     "instagram": "https://www.instagram.com/luebeck.pride/",
     "firstYear": null,
@@ -5256,6 +5356,11 @@
     "region": "Sachsen-Anhalt",
     "lat": 52.131,
     "lon": 11.636,
+    "station": {
+      "name": "Magdeburg Hbf",
+      "lat": 52.1305,
+      "lon": 11.6267
+    },
     "website": "https://csd-magdeburg.de",
     "instagram": null,
     "firstYear": null,
@@ -5295,6 +5400,11 @@
     "region": "Rheinland-Pfalz",
     "lat": 49.999,
     "lon": 8.274,
+    "station": {
+      "name": "Mainz Hbf",
+      "lat": 50.0011,
+      "lon": 8.2587
+    },
     "website": "https://csd-mainz.de",
     "instagram": "https://www.instagram.com/csdmainz/",
     "firstYear": null,
@@ -5323,6 +5433,11 @@
     "region": "Baden-Württemberg",
     "lat": 49.487,
     "lon": 8.466,
+    "station": {
+      "name": "Mannheim Hbf",
+      "lat": 49.4792,
+      "lon": 8.4694
+    },
     "website": null,
     "instagram": "https://www.instagram.com/monnempride/",
     "firstYear": null,
@@ -5644,6 +5759,11 @@
     "region": "Nordrhein-Westfalen",
     "lat": 51.196,
     "lon": 6.435,
+    "station": {
+      "name": "Mönchengladbach Hbf",
+      "lat": 51.1967,
+      "lon": 6.4463
+    },
     "website": null,
     "instagram": null,
     "firstYear": null,
@@ -5879,6 +5999,11 @@
     "region": "Nordrhein-Westfalen",
     "lat": 51.962,
     "lon": 7.626,
+    "station": {
+      "name": "Münster (Westf) Hbf",
+      "lat": 51.9564,
+      "lon": 7.6358
+    },
     "website": "https://csd-muenster.de",
     "instagram": null,
     "firstYear": null,
@@ -6481,6 +6606,11 @@
     "region": "Nordrhein-Westfalen",
     "lat": 51.47,
     "lon": 6.852,
+    "station": {
+      "name": "Oberhausen Hbf",
+      "lat": 51.4749,
+      "lon": 6.8517
+    },
     "website": null,
     "instagram": null,
     "firstYear": null,
@@ -7585,6 +7715,11 @@
     "region": "Mecklenburg-Vorpommern",
     "lat": 54.09,
     "lon": 12.099,
+    "station": {
+      "name": "Rostock Hbf",
+      "lat": 54.0782,
+      "lon": 12.1311
+    },
     "website": "https://csd-rostock.de",
     "instagram": "https://www.instagram.com/csd_rostock/",
     "firstYear": null,
@@ -7652,6 +7787,11 @@
     "region": "Saarland",
     "lat": 49.234,
     "lon": 6.997,
+    "station": {
+      "name": "Saarbrücken Hbf",
+      "lat": 49.2412,
+      "lon": 6.9908
+    },
     "website": null,
     "instagram": "https://www.instagram.com/lsvdsaar/",
     "firstYear": null,
@@ -9131,6 +9271,11 @@
     "region": "Hessen",
     "lat": 50.078,
     "lon": 8.24,
+    "station": {
+      "name": "Wiesbaden Hbf",
+      "lat": 50.0698,
+      "lon": 8.244
+    },
     "website": "https://www.wiesbaden.de",
     "instagram": null,
     "firstYear": null,
@@ -9286,6 +9431,11 @@
     "region": "Nordrhein-Westfalen",
     "lat": 51.256,
     "lon": 7.149,
+    "station": {
+      "name": "Wuppertal Hbf",
+      "lat": 51.2546,
+      "lon": 7.1501
+    },
     "website": "https://csd-wuppertal.de",
     "instagram": null,
     "firstYear": null,

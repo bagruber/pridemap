@@ -176,6 +176,11 @@
     "region": "Tirol",
     "lat": 47.269,
     "lon": 11.394,
+    "station": {
+      "name": "Innsbruck Hbf",
+      "lat": 47.2633,
+      "lon": 11.401
+    },
     "website": "https://pride.tirol",
     "instagram": "https://www.instagram.com/pridetirol/",
     "firstYear": null,
@@ -291,6 +296,11 @@
     "region": "Oberösterreich",
     "lat": 48.306,
     "lon": 14.286,
+    "station": {
+      "name": "Linz Hbf",
+      "lat": 48.2902,
+      "lon": 14.2919
+    },
     "website": "https://www.linzpride.at",
     "instagram": null,
     "firstYear": null,
@@ -477,6 +487,11 @@
     "region": "Salzburg",
     "lat": 47.8,
     "lon": 13.045,
+    "station": {
+      "name": "Salzburg Hbf",
+      "lat": 47.8131,
+      "lon": 13.0459
+    },
     "website": "https://www.hosi.or.at/pride",
     "instagram": "https://www.instagram.com/pridefestivalsalzburg/",
     "firstYear": null,

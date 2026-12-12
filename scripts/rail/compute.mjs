@@ -39,6 +39,16 @@ const SHOWCASE = [
   'de-berlin', 'de-hamburg', 'de-koln', 'de-munchen',
   'ch-zurich', 'at-wien', 'de-frankfurt-am-main', 'de-stuttgart',
   'de-bremen', 'de-leipzig', 'de-hannover', 'de-nurnberg', 'at-graz',
+  // Stage 1 (11.12.2026): cities over 200,000 people, the largest Prides first,
+  // plus Saarbrücken, Linz, Salzburg, Innsbruck and the Swiss cities.
+  'de-mannheim', 'de-freiburg-im-breisgau', 'de-dresden', 'de-saarbrucken',
+  'de-dusseldorf', 'de-dortmund', 'de-essen', 'de-karlsruhe', 'de-kiel', 'de-wiesbaden',
+  'de-augsburg', 'de-kassel', 'de-duisburg', 'de-bochum', 'de-wuppertal', 'de-bielefeld',
+  'de-bonn', 'de-munster', 'de-monchengladbach', 'de-aachen', 'de-braunschweig',
+  'de-chemnitz', 'de-halle-saale', 'de-magdeburg', 'de-krefeld', 'de-mainz', 'de-lubeck',
+  'de-erfurt', 'de-oberhausen', 'de-rostock',
+  'at-linz', 'at-salzburg', 'at-innsbruck',
+  'ch-basel', 'ch-bern', 'ch-lausanne', 'ch-geneve', 'ch-lugano',
 ]
 const OUT = 'data/rail'
 

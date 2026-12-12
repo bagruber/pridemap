@@ -11,6 +11,11 @@
     "region": "Basel-Stadt",
     "lat": 47.559,
     "lon": 7.588,
+    "station": {
+      "name": "Basel SBB",
+      "lat": 47.5476,
+      "lon": 7.5896
+    },
     "website": "https://baselticktbunt.ch/",
     "instagram": null,
     "firstYear": null,
@@ -52,6 +57,11 @@
     "region": "Bern",
     "lat": 46.948,
     "lon": 7.448,
+    "station": {
+      "name": "Bern",
+      "lat": 46.9489,
+      "lon": 7.44
+    },
     "website": "https://bernpride.ch/",
     "instagram": "https://www.instagram.com/csd_bern/",
     "firstYear": null,
@@ -93,6 +103,11 @@
     "region": "Genève",
     "lat": 46.202,
     "lon": 6.147,
+    "station": {
+      "name": "Genève",
+      "lat": 46.2102,
+      "lon": 6.1426
+    },
     "website": "https://www.genevapride.ch/",
     "instagram": "https://www.instagram.com/genevaprideofficiel/",
     "firstYear": null,
@@ -117,6 +132,11 @@
     "region": "Vaud",
     "lat": 46.522,
     "lon": 6.633,
+    "station": {
+      "name": "Lausanne",
+      "lat": 46.517,
+      "lon": 6.6292
+    },
     "website": "https://lausannepride.ch",
     "instagram": "https://www.instagram.com/lausannepride/",
     "firstYear": null,
@@ -151,6 +171,11 @@
     "region": "Ticino",
     "lat": 46.005,
     "lon": 8.952,
+    "station": {
+      "name": "Lugano",
+      "lat": 46.0055,
+      "lon": 8.9468
+    },
     "website": "https://www.pride2018.ch",
     "instagram": null,
     "firstYear": null,
