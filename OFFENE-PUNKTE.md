@@ -100,19 +100,26 @@ in einen Windows-Pfad um; fuer `vite preview --base=/` deshalb PowerShell nehmen
 
 `pnpm run data:bahn` rechnet die Bahn-Ansicht neu (Phase J im Plan) und schreibt
 `data/rail/`. Danach committen und deployen, sonst bleibt die alte Rechnung live.
-Rechnet nur Prides mit Zielbahnhof (`station` in `data/prides/`); am 02.12.2026
-hatten den nur die elf Schaufenster-Prides. Jeder weitere DACH-Pride braucht einen,
-bevor er im 90-Tage-Fenster auftaucht.
+Rechnet nur Prides mit Zielbahnhof (`station` in `data/prides/`); seit dem 11.12.2026
+haben den die 13 Schaufenster-Staedte und die 38 Staedte von Stufe 1. Jeder weitere
+DACH-Pride braucht einen, bevor er im 90-Tage-Fenster auftaucht.
 
-Seit dem 02.12.2026 gehoert die U-Bahn zum Filter. Das Skript rechnet jede Datei neu,
-die mit einem anderen Filter entstand; der naechste Lauf faellt deshalb fuer alle
-sieben uebrigen Schaufenster an, rund 700 Abfragen, also zwei Tage.
+Eine Datei auf einem Ersatztag rechnet das Skript seit dem 11.12.2026 nur neu, wenn
+sich Filter, Ankunftszeit, Wochentag oder Fahrplanjahr aendern oder der echte Termin
+ins Fenster rueckt (`isCurrent` in `scripts/rail/lib.mjs`). Ausserhalb der Saison
+kostet der Monatslauf deshalb fast nichts. Im November, wenn der Ersatztag ins neue
+Fahrplanjahr faellt, rechnet er alle Schaufenster einmal neu.
+
+Stufe 1 laeuft in Schueben, je Tag mit dem Rest des Budgets:
+`node scripts/rail/compute.mjs --date 2026-12-05 --budget <rest>`. `--date` haelt den
+Ersatztag aller Staedte auf dem 16.01.2027; das geht nur, solange der noch im Fahrplan
+liegt, also bis Mitte Januar. Fertige Dateien gehen erst mit ihrem Schub live.
 
 Das Skript haelt sich an `--budget` (600) je Lauf, zaehlt aber nicht mit, was am
 selben Tag schon lief. Nach Probeabfragen das Budget von Hand kleiner setzen.
 Transitous spricht ab 720 Abfragen am Tag von Schwerlast und will vorher Bescheid
-wissen. Ein Pride kostet 50 bis 150
-Abfragen; sobald im Fruehjahr viele Termine ins Fenster ruecken, reicht ein Tag
+wissen. Ein Pride kostet 20 bis 250 Abfragen, in dichten Netzen wie Rhein-Ruhr oder
+um Zuerich die volle Obergrenze von 250; sobald im Fruehjahr viele Termine ins Fenster ruecken, reicht ein Tag
 nicht mehr. Dann ueber mehrere Tage laufen lassen und vorher im Matrix-Kanal von
 Transitous Bescheid geben.
 

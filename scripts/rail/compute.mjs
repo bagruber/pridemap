@@ -19,8 +19,8 @@
 // counts a client as heavy load, and their terms ask for a heads-up before that.
 import { existsSync, mkdirSync, readdirSync, readFileSync, unlinkSync, writeFileSync } from 'node:fs'
 import {
-  addDays, boardings, clusterStations, decodePolyline, dedupeLines, metres, nearest,
-  pickName, simplify, standInDate, weekdayOf, zonedToUtc,
+  addDays, boardings, clusterStations, decodePolyline, dedupeLines, isCurrent, metres, nearest,
+  nextToAsk, pickName, simplify, standInDate, weekdayOf, zonedToUtc,
 } from './lib.mjs'
 
 const API = 'https://api.transitous.org/api'
@@ -38,7 +38,7 @@ const NEAR_M = 3000 // closer than this a station belongs to the Pride's own cit
 const SHOWCASE = [
   'de-berlin', 'de-hamburg', 'de-koln', 'de-munchen',
   'ch-zurich', 'at-wien', 'de-frankfurt-am-main', 'de-stuttgart',
-  'de-bremen', 'de-leipzig', 'de-hannover',
+  'de-bremen', 'de-leipzig', 'de-hannover', 'de-nurnberg', 'at-graz',
 ]
 const OUT = 'data/rail'
 
@@ -78,7 +78,7 @@ async function get(path, params) {
   }
 }
 
-async function compute(pride, date, arrival) {
+async function compute(pride, date, arrival, before = []) {
   const target = pride.station
   const one = `${target.lat},${target.lon}`
   const time = zonedToUtc(date, arrival)
@@ -99,9 +99,16 @@ async function compute(pride, date, arrival) {
   const lines = []
   let routes = 0
 
-  const open = () => clusters.filter(c => c.min == null && !c.asked)
-  while (open().length && routes < ROUTE_CAP) {
-    const st = open().reduce((a, b) => (b.oneToAll > a.oneToAll ? b : a))
+  // A station a route only passes through keeps that route's train, which can
+  // be the slow one: Wuppertal-Unterbarmen got 71 minutes from a route out of a
+  // station further away, while the bulk answer, wait included, promised 68
+  // (05.12.2026; the run before had 44). A time above the bulk one cannot be
+  // the fastest, so that station is asked too. So is one the previous file had
+  // faster: Dieburg came out at 63 instead of 48 (07.12.2026), below the bulk
+  // time, but that file had found the faster train.
+  for (const s of before) { const c = nearest(clusters, s, 300); if (c) c.before = Math.min(c.before ?? Infinity, s.min) }
+  let st
+  while (routes < ROUTE_CAP && (st = nextToAsk(clusters))) {
     st.asked = true
     routes++
     let its
@@ -185,17 +192,15 @@ for (const job of jobs) {
   const { pride, date, arrival } = job
   if (only && !only.includes(pride.id)) continue
   const file = `${OUT}/${pride.id}.json`
-  if (!force && existsSync(file)) {
-    const old = JSON.parse(readFileSync(file, 'utf8'))
-    if (old.date === date && old.arrival === arrival && old.modes === MODES && old.computed >= addDays(today, -25)) {
-      console.log(`${pride.id}: aktuell (${old.computed})`)
-      continue
-    }
+  const old = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : null
+  if (!force && isCurrent(old, job, MODES, today)) {
+    console.log(`${pride.id}: aktuell (${old.computed})`)
+    continue
   }
   const before = sent
   try {
     console.log(`${pride.id}: ${date} bis ${arrival} an ${pride.station.name}${job.standIn ? ' (Stellvertreter)' : ''}`)
-    const r = await compute(pride, date, arrival)
+    const r = await compute(pride, date, arrival, old?.stations)
     const json = JSON.stringify({
       pride: pride.id, station: pride.station.name,
       date, arrival, standIn: job.standIn, prideDate: job.prideDate,

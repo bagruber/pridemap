@@ -1,6 +1,7 @@
 import { RAIL_COLOR, RAIL_STEPS } from '../config/rail.js'
 import { useLang } from '../contexts/LangContext.jsx'
 import { t, tf, formatDate } from '../utils/i18n.js'
+import { timetableYear } from '../utils/days.js'
 
 /**
  * The legend and the small print of the rail view, shown in the detail while
@@ -11,7 +12,9 @@ export default function RailInfo({ rail, error }) {
   const { lang } = useLang()
   if (error) return <p className="rail-info">{t('railFailed', lang)}</p>
 
-  const day = rail && formatDate(rail.date, lang, { weekday: 'short', day: 'numeric', month: 'long', year: 'numeric' })
+  // The stand-in day itself is not named: a file keeps it for the whole
+  // timetable year, so a date would soon read as stale.
+  const weekday = rail && formatDate(rail.date, lang, { weekday: 'long' })
   return (
     <div className="rail-info">
       <ul className="rail-steps">
@@ -24,7 +27,7 @@ export default function RailInfo({ rail, error }) {
       </ul>
       <p>
         {rail ? tf('railArrival', lang, { station: rail.station, time: rail.arrival }) : ' '}
-        {rail?.standIn && ` ${tf('railStandIn', lang, { day })}`}
+        {rail?.standIn && ` ${tf('railStandIn', lang, { weekday, year: timetableYear(rail.date) })}`}
       </p>
       <p className="rail-fine">
         {t('railCheck', lang)} ·{' '}

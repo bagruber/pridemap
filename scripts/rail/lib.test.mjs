@@ -1,8 +1,9 @@
 import { describe, expect, it } from 'vitest'
 import {
-  boardings, cleanName, clusterStations, decodePolyline, dedupeLines, pickName,
+  boardings, cleanName, clusterStations, decodePolyline, dedupeLines, isCurrent, nextToAsk, pickName,
   simplify, standInDate, zonedToUtc,
 } from './lib.mjs'
+import { timetableYear } from '../../src/utils/days.js'
 
 describe('cleanName', () => {
   it.each([
@@ -14,6 +15,11 @@ describe('cleanName', () => {
     ['S Hohen Neuendorf', 'Hohen Neuendorf'],
     ['Freiburg(Breisgau) Hbf', 'Freiburg(Breisgau) Hbf'],
     ['Gare de Rouffach', 'Gare de Rouffach'],
+    ['Velbert Neviges Markt/Bahnhof', 'Velbert Neviges Markt'],
+    ['Gifhorn, Stadt (Bahnhof)', 'Gifhorn, Stadt'],
+    ['Bahnhof/ZOB, Kierspe', 'Kierspe'],
+    ['Geilenkirchen, Bf', 'Geilenkirchen'],
+    ['Grimma ob Bf', 'Grimma ob Bf'],
   ])('%s → %s', (raw, clean) => expect(cleanName(raw)).toBe(clean))
 })
 
@@ -23,6 +29,14 @@ describe('pickName', () => {
   })
   it('takes the shorter one on a tie', () => {
     expect(pickName(['Kehl Bahnhof', 'Kehl (Rhein)'])).toBe('Kehl')
+  })
+  it('passes over the bus station even when it has more stops', () => {
+    expect(pickName([...Array(32).fill('Merseburg, ZOB'), ...Array(21).fill('Merseburg Hbf')])).toBe('Merseburg Hbf')
+    expect(pickName([...Array(84).fill('Riesa Busbf/Bahnhof'), 'Riesa, Bahnhof/Busbahnhof', 'Riesa, Bahnhof/Busbahnhof'])).toBe('Riesa')
+    expect(pickName(['Geilenkirchen, Bahnhof (Bus)', 'Geilenkirchen, Bahnhof (Bus)', 'Geilenkirchen, Bf'])).toBe('Geilenkirchen')
+  })
+  it('keeps a bus name when there is nothing else', () => {
+    expect(pickName(['Freital Busbf/Bf Deuben'])).toBe('Freital Busbf/Bf Deuben')
   })
 })
 
@@ -46,6 +60,23 @@ describe('clusterStations', () => {
       at('Hbf', 48.1, 8, 3, ['REGIONAL_RAIL'], 0),
     ])
     expect(c).toHaveLength(0)
+  })
+})
+
+describe('nextToAsk', () => {
+  const st = (name, oneToAll, min = null, more = {}) => ({ name, oneToAll, min, ...more })
+
+  it('asks a station without any time before one whose time may be slow', () => {
+    const far = st('Aalen', 110, 104, { before: 95 })
+    const near = st('Asperg', 25)
+    expect(nextToAsk([far, near]).name).toBe('Asperg')
+  })
+  it('then the suspect ones, farthest first', () => {
+    const c = [st('Asperg', 25, 18, { asked: true }), st('Aalen', 110, 104, { before: 95 }), st('Esslingen', 30, 40)]
+    expect(nextToAsk(c).name).toBe('Aalen')
+  })
+  it('leaves a station alone once asked or when its time holds', () => {
+    expect(nextToAsk([st('Aalen', 110, 95, { before: 95 }), st('Asperg', 25, null, { asked: true })])).toBeNull()
   })
 })
 
@@ -111,5 +142,39 @@ describe('standInDate', () => {
   })
   it('skips Christmas to Epiphany', () => {
     expect(standInDate('2026-11-10', 6)).toBe('2027-01-09')
+  })
+})
+
+describe('timetableYear', () => {
+  it('turns on the second Sunday of December', () => {
+    expect(timetableYear('2026-12-12')).toBe(2026)
+    expect(timetableYear('2026-12-13')).toBe(2027)
+    expect(timetableYear('2027-01-16')).toBe(2027)
+    expect(timetableYear('2027-12-11')).toBe(2027)
+    expect(timetableYear('2027-12-12')).toBe(2028)
+  })
+})
+
+describe('isCurrent', () => {
+  const MODES = 'REGIONAL_RAIL,SUBWAY'
+  const standIn = { date: '2027-01-16', arrival: '12:00', standIn: true, computed: '2026-12-05', modes: MODES }
+  const job = (date, extra = {}) => ({ date, arrival: '12:00', standIn: true, ...extra })
+
+  it('keeps a stand-in day for the rest of its timetable year, however old', () => {
+    expect(isCurrent(standIn, job('2027-04-17'), MODES, '2027-03-06')).toBe(true)
+  })
+  it('recomputes a stand-in when the weekday, the timetable year or the filter changes', () => {
+    expect(isCurrent(standIn, job('2027-04-18'), MODES, '2027-03-06')).toBe(false)
+    expect(isCurrent(standIn, job('2027-12-18'), MODES, '2027-11-06')).toBe(false)
+    expect(isCurrent(standIn, job('2027-04-17'), 'REGIONAL_RAIL', '2027-03-06')).toBe(false)
+    expect(isCurrent(standIn, job('2027-04-17', { arrival: '14:00' }), MODES, '2027-03-06')).toBe(false)
+  })
+  it('recomputes once the real date comes within reach', () => {
+    expect(isCurrent(standIn, job('2027-06-26', { standIn: false }), MODES, '2027-04-01')).toBe(false)
+  })
+  it('refreshes a real date monthly', () => {
+    const real = { ...standIn, date: '2027-06-26', standIn: false, computed: '2027-04-01' }
+    expect(isCurrent(real, job('2027-06-26', { standIn: false }), MODES, '2027-04-20')).toBe(true)
+    expect(isCurrent(real, job('2027-06-26', { standIn: false }), MODES, '2027-05-01')).toBe(false)
   })
 })

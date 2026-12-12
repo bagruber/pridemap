@@ -1,4 +1,5 @@
 // The parts of the rail computation that need no network and no files.
+import { timetableYear } from '../../src/utils/days.js'
 
 // A stop counts as a station if a train of any kind calls there
 export const isStation = place => (place?.modes ?? []).some(m => /RAIL|SUBURBAN/.test(m))
@@ -15,19 +16,24 @@ export function cleanName(name) {
   return name
     .replace(/^(S\+U|S|U)\s+/, '')
     .replace(/,?\s*\bBahnhof\b(\/\w+)?/g, ' ')
+    .replace(/,\s*Bh?f\.?\s*$/, '')
+    .replace(/\(\s*\)/g, '')
     .replace(/\s+,/g, ',')
     .replace(/\s{2,}/g, ' ')
-    .replace(/[\s,]+$/, '')
-    .trim()
+    .replace(/^[\s,/]+|[\s,/]+$/g, '')
 }
 
+// The bus station in front of a station often has more stops in the feeds
+// than the station itself: "Merseburg, ZOB" came 32 times, "Merseburg Hbf" 21.
+const BUS = /\bZOB\b|\bBus(bf|bahnhof|hof)?\b|Omnibus|Schulbus|central bus|gare rout|autobus/i
+
 // One name for a station that several feeds spell differently: the most
-// common cleaned spelling, never an all-caps one if there is another, and the
-// shorter one on a tie.
+// common cleaned spelling, never a bus stop's or an all-caps one if there is
+// another, and the shorter one on a tie.
 export function pickName(names) {
+  const prefer = (list, ok) => (list.some(ok) ? list.filter(ok) : list)
   const cleaned = names.map(cleanName).filter(Boolean)
-  const mixed = cleaned.filter(n => n !== n.toUpperCase())
-  const pool = mixed.length ? mixed : cleaned
+  const pool = prefer(prefer(cleaned, n => !BUS.test(n)), n => n !== n.toUpperCase())
   const count = new Map()
   for (const n of pool) count.set(n, (count.get(n) ?? 0) + 1)
   return [...count].sort((a, b) => b[1] - a[1] || a[0].length - b[0].length)[0]?.[0] ?? names[0]
@@ -46,6 +52,17 @@ export function clusterStations(reachable, mergeM = 300) {
     clusters.push({ lat: a.place.lat, lon: a.place.lon, names: [a.place.name], oneToAll: a.duration, min: null, transfers: null })
   }
   return clusters
+}
+
+// The station to ask next, farthest first. One without any time comes before
+// one whose time may be the slow train (see compute.mjs): a missing station is
+// a hole in the map, a slow one some minutes off. Stuttgart used up the route
+// cap on those and left the S-Bahn at 18 to 32 minutes untimed (09.12.2026).
+export function nextToAsk(clusters) {
+  const open = clusters.filter(c => !c.asked && (c.min == null || c.min > c.oneToAll || c.min > c.before))
+  const untimed = open.filter(c => c.min == null)
+  const pool = untimed.length ? untimed : open
+  return pool.length ? pool.reduce((a, b) => (b.oneToAll > a.oneToAll ? b : a)) : null
 }
 
 export function nearest(clusters, p, maxM) {
@@ -179,4 +196,18 @@ export function addDays(date, n) {
   const d = new Date(`${date}T00:00:00Z`)
   d.setUTCDate(d.getUTCDate() + n)
   return d.toISOString().slice(0, 10)
+}
+
+// Whether a file computed earlier still answers a job. A stand-in day stands
+// for the regular timetable, and that holds until the December change, so
+// recomputing it every month bought the same answer again; with 51 Prides that
+// was half the monthly budget (Benedict, 11.12.2026). A real Pride date keeps
+// the monthly refresh, at most three runs while it lies within the horizon.
+export function isCurrent(old, job, modes, today) {
+  if (!old || old.modes !== modes || old.arrival !== job.arrival) return false
+  if (job.standIn) {
+    return old.standIn === true && weekdayOf(old.date) === weekdayOf(job.date) &&
+      timetableYear(old.date) === timetableYear(job.date)
+  }
+  return old.date === job.date && old.computed >= addDays(today, -25)
 }
