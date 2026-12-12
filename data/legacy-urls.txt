@@ -1379,3 +1379,20 @@
 /en/york-pride-2026/
 /en/zagreb-pride-csd-zagreb-2026/
 /en/zaragoza-pride-csd-zaragoza-2026/
+
+# Live bis zum Deploy am 12.12.2026, danach umbenannt, zusammengefuehrt oder
+# geloescht (Sitemap 971f7101 gegen a513799e).
+/de/csd-bern/
+/de/csd-krefeld/
+/de/csd-lausanne/
+/de/csd-neustadt-an-der-orla/
+/de/esch-sur-alzette-pride/
+/de/gouda-pride/
+/de/luxemburg-pride/
+/en/csd-bern/
+/en/csd-krefeld/
+/en/csd-lausanne/
+/en/csd-neustadt-an-der-orla/
+/en/esch-sur-alzette-pride/
+/en/gouda-pride/
+/en/luxemburg-pride/
