@@ -456,43 +456,6 @@
     "notes": "Neu am 2026-12-11. Zuletzt belegt 2025: Antrag fuer Gorinchem Pride am 20.09.2025, Vijfde Uitgang 3-5 (Gemeenteblad gmb-2025-308835). Fuer 2026 kein Termin gefunden. Ort per Nominatim."
   },
   {
-    "id": "nl-gouda",
-    "legacyIds": [
-      "gouda-pride-roze-zaterdag-gouda-2026-2026-06-20"
-    ],
-    "name": "Gouda Pride",
-    "aka": [
-      "Roze Zaterdag Gouda"
-    ],
-    "city": "Gouda",
-    "country": "NL",
-    "region": "Zuid-Holland",
-    "lat": 52.017,
-    "lon": 4.707,
-    "website": null,
-    "instagram": null,
-    "firstYear": null,
-    "size": "small",
-    "sizeEstimated": true,
-    "attendance": [],
-    "editions": [
-      {
-        "year": 2026,
-        "date": "2026-06-20",
-        "status": "unverified"
-      }
-    ],
-    "sources": [],
-    "todo": [
-      {
-        "task": "link",
-        "since": "2026-10-19",
-        "note": "Website https://goudapride.nl entfernt: die Domain existiert nicht (DNS, mit und ohne www, data:links am 2026-10-19). Website oder Instagram suchen oder neu zuordnen."
-      }
-    ],
-    "notes": ""
-  },
-  {
     "id": "nl-groningen",
     "legacyIds": [],
     "name": "Groningen Pride",

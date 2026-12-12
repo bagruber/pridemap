@@ -625,3 +625,12 @@ Instagram ueber den Profilnamen der Seite.
   entscheidet Benedict.
 
 Stand danach: 723 Prides, 132 mit Termin 2027, davon 46 `confirmed`.
+
+## 2026-12-12 — Gouda geloescht
+
+`nl-gouda` ("Gouda Pride", aka "Roze Zaterdag Gouda", 20.06.2026 `unverified`) auf
+Benedicts Entscheidung entfernt. Der Eintrag stammte aus dem Grunddatensatz und hatte
+keine Quelle, goudapride.nl existiert nicht. Gouda war 2018 Gastgeberin von Roze Zaterdag,
+2026 fand Roze Zaterdag am 27.06. in Noordwijk statt. Eine eigene Pride in Gouda liess
+sich nicht finden: die Regenboog Alliantie Gouda macht im Oktober einen Regenboogmaand, im
+Maerz gab es eine historische Regenboogwandeling fuer hoechstens 20 Personen.
