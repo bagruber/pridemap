@@ -84,10 +84,9 @@ ab dem 25.11.2026 jedes neue Bild still, bis es am 29.11.2026 auffiel.
 Dieses Repo hat keinen CI-Workflow. Gebaut und veroeffentlicht wird ueber
 `pnpm run deploy` (GitHub-Pages-Spiegel, nur SPA) und `pnpm run deploy:hostinger`
 (kanonische Seite mit statischen Seiten, Weiterleitungen und Share-Bildern).
-Zuletzt deployt am 12.12.2026: Hostinger von `fa05e173`, der Spiegel von `a513799e`
-(dazwischen kamen nur Weiterleitungen, die der Spiegel nicht hat). Live sind die
-Recherche vom 10./11.12., die Bahn-Ansicht fuer 13 Staedte (Graz und Nuernberg neu,
-alle mit U-Bahn gerechnet) und der Satz zum Ersatztag ohne Datum.
+Zuletzt deployt am 15.12.2026 von `1c92efa8`, auf beide Branches. Live sind die
+Recherche vom 10./11.12. und die Bahn-Ansicht fuer 22 Staedte: die 13 Schaufenster und
+die ersten neun von Stufe 1, mit einheitlichen Bahnhofsnamen.
 
 Vor jedem Deploy die gebaute Sitemap mit der live vergleichen. Adressen, die wegfallen
 (umbenannt, zusammengefuehrt, geloescht), gehoeren ans Ende von `data/legacy-urls.txt`,
