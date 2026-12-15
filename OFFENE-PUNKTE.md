@@ -122,8 +122,8 @@ liegt, also bis Mitte Januar. Fertige Dateien gehen erst mit ihrem Schub live.
 Das Skript haelt sich an `--budget` (600) je Lauf, zaehlt aber nicht mit, was am
 selben Tag schon lief. Nach Probeabfragen das Budget von Hand kleiner setzen.
 Transitous spricht ab 720 Abfragen am Tag von Schwerlast und will vorher Bescheid
-wissen. Ein Pride kostet 20 bis 250 Abfragen, in dichten Netzen wie Rhein-Ruhr oder
-um Zuerich die volle Obergrenze von 250; sobald im Fruehjahr viele Termine ins Fenster ruecken, reicht ein Tag
+wissen. Ein Pride kostet 20 bis 250 Abfragen, in dichten Netzen wie um Mannheim oder
+Zuerich die volle Obergrenze von 250; sobald im Fruehjahr viele Termine ins Fenster ruecken, reicht ein Tag
 nicht mehr. Dann ueber mehrere Tage laufen lassen und vorher im Matrix-Kanal von
 Transitous Bescheid geben.
 
