@@ -20,6 +20,16 @@ describe('cleanName', () => {
     ['Bahnhof/ZOB, Kierspe', 'Kierspe'],
     ['Geilenkirchen, Bf', 'Geilenkirchen'],
     ['Grimma ob Bf', 'Grimma ob Bf'],
+    ['Dresden S-Bahnhof Reick', 'Dresden Reick'],
+    ['Dresden S-Bf. Pieschen', 'Dresden Pieschen'],
+    ['Mönchengladb. Lürrip S-Bf.', 'Mönchengladb. Lürrip'],
+    ['D-Derendorf S', 'D-Derendorf'],
+    ['Mannheim, Hauptbahnhof', 'Mannheim Hbf'],
+    ['Mülheim Hauptbahnhof', 'Mülheim Hbf'],
+    ['Duisburg central train station', 'Duisburg Hbf'],
+    ['Erfurt central train station (ZOB)', 'Erfurt Hbf'],
+    ['Hauptbahnhof', 'Hauptbahnhof'],
+    ['Bahnstadt, Hauptbahnhof Süd', 'Bahnstadt, Hauptbahnhof Süd'],
   ])('%s → %s', (raw, clean) => expect(cleanName(raw)).toBe(clean))
 })
 

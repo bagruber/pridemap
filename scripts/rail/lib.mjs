@@ -15,12 +15,18 @@ export function metres(a, b) {
 export function cleanName(name) {
   return name
     .replace(/^(S\+U|S|U)\s+/, '')
+    // before the Bahnhof rule, which turns "Dresden S-Bahnhof Reick" into "Dresden S- Reick"
+    .replace(/\s*\bS-(Bahnhof|Bf\.?)(?=\s|$)/g, '')
     .replace(/,?\s*\bBahnhof\b(\/\w+)?/g, ' ')
     .replace(/,\s*Bh?f\.?\s*$/, '')
     .replace(/\(\s*\)/g, '')
     .replace(/\s+,/g, ',')
     .replace(/\s{2,}/g, ' ')
     .replace(/^[\s,/]+|[\s,/]+$/g, '')
+    // only at the end: "Bahnstadt, Hauptbahnhof Süd" is a stop of its own
+    .replace(/,?\s+(Hauptbahnhof|central train station( \(ZOB\))?)$/, ' Hbf')
+    // the Rhine-Ruhr feed marks its S-Bahn stops: "D-Derendorf S"
+    .replace(/\s+S$/, '')
 }
 
 // The bus station in front of a station often has more stops in the feeds
