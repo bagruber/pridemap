@@ -25,8 +25,8 @@ export function cleanName(name) {
     .replace(/^[\s,/]+|[\s,/]+$/g, '')
     // only at the end: "Bahnstadt, Hauptbahnhof Süd" is a stop of its own
     .replace(/,?\s+(Hauptbahnhof|central train station( \(ZOB\))?)$/, ' Hbf')
-    // the Rhine-Ruhr feed marks its S-Bahn stops: "D-Derendorf S"
-    .replace(/\s+S$/, '')
+    // the Rhine-Ruhr feed marks its S- and U-Bahn stops: "D-Derendorf S", "D-Oberbilk S U"
+    .replace(/\s+S( U)?$/, '')
 }
 
 // The bus station in front of a station often has more stops in the feeds

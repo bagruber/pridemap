@@ -24,6 +24,7 @@ describe('cleanName', () => {
     ['Dresden S-Bf. Pieschen', 'Dresden Pieschen'],
     ['Mönchengladb. Lürrip S-Bf.', 'Mönchengladb. Lürrip'],
     ['D-Derendorf S', 'D-Derendorf'],
+    ['D-Oberbilk S U', 'D-Oberbilk'],
     ['Mannheim, Hauptbahnhof', 'Mannheim Hbf'],
     ['Mülheim Hauptbahnhof', 'Mülheim Hbf'],
     ['Duisburg central train station', 'Duisburg Hbf'],
