@@ -23,8 +23,11 @@ export function cleanName(name) {
     .replace(/\s+,/g, ',')
     .replace(/\s{2,}/g, ' ')
     .replace(/^[\s,/]+|[\s,/]+$/g, '')
+    // the feeds around Cologne and Aachen end most names in it: "Köln Süd Bf". Not
+    // "ob Bf" and "unt Bf", upper and lower station of one town, nor "Basel Bad Bf"
+    .replace(/(?<!\b(ob|unt|Bad))\s+Bf\.?$/i, '')
     // only at the end: "Bahnstadt, Hauptbahnhof Süd" is a stop of its own
-    .replace(/,?\s+(Hauptbahnhof|central train station( \(ZOB\))?)$/, ' Hbf')
+    .replace(/,?\s+(Hauptbahnhof|Hbf|central train station( \(ZOB\))?)$/, ' Hbf')
     // the Rhine-Ruhr feed marks its S- and U-Bahn stops: "D-Derendorf S", "D-Oberbilk S U"
     .replace(/\s+S( U)?$/, '')
 }
