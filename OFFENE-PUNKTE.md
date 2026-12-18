@@ -86,7 +86,7 @@ Dieses Repo hat keinen CI-Workflow. Gebaut und veroeffentlicht wird ueber
 (kanonische Seite mit statischen Seiten, Weiterleitungen und Share-Bildern).
 Zuletzt deployt am 18.12.2026 von `c7436a62`, auf beide Branches. Live sind die
 Recherche vom 10./11.12. und die Bahn-Ansicht fuer 34 Staedte: die 13 Schaufenster und
-21 von 38 aus Stufe 1, mit einheitlichen Bahnhofsnamen (auch ohne „Bf“ am Ende) und
+21 von 38 aus Stufe 1, mit einheitlichen Bahnhofsnamen (auch ohne "Bf" am Ende) und
 ohne doppelte gleichnamige Bahnhoefe.
 
 Vor jedem Deploy die gebaute Sitemap mit der live vergleichen. Adressen, die wegfallen
