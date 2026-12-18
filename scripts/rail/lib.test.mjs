@@ -1,9 +1,24 @@
 import { describe, expect, it } from 'vitest'
 import {
-  boardings, cleanName, clusterStations, decodePolyline, dedupeLines, isCurrent, nextToAsk, pickName,
+  boardings, cleanName, clusterStations, decodePolyline, dedupeLines, isCurrent, mergeSameName, nextToAsk, pickName,
   simplify, standInDate, zonedToUtc,
 } from './lib.mjs'
 import { timetableYear } from '../../src/utils/days.js'
+
+describe('mergeSameName', () => {
+  const ulm = { name: 'Ulm Hbf', lat: 48.4, lon: 9.98, min: 50 }
+  it('keeps the faster of two parts of one station', () => {
+    expect(mergeSameName([ulm, { ...ulm, lat: 48.403, min: 61 }])).toEqual([ulm])
+  })
+  it('keeps two stations of the same name further apart', () => {
+    const other = { ...ulm, lat: 48.414, min: 61 }
+    expect(mergeSameName([ulm, other])).toEqual([ulm, other])
+  })
+  it('keeps neighbours with different names', () => {
+    const other = { ...ulm, name: 'Ulm Ost', lat: 48.403 }
+    expect(mergeSameName([ulm, other])).toEqual([ulm, other])
+  })
+})
 
 describe('cleanName', () => {
   it.each([

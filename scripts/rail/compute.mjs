@@ -19,7 +19,7 @@
 // counts a client as heavy load, and their terms ask for a heads-up before that.
 import { existsSync, mkdirSync, readdirSync, readFileSync, unlinkSync, writeFileSync } from 'node:fs'
 import {
-  addDays, boardings, clusterStations, decodePolyline, dedupeLines, isCurrent, metres, nearest,
+  addDays, boardings, clusterStations, decodePolyline, dedupeLines, isCurrent, mergeSameName, metres, nearest,
   nextToAsk, pickName, simplify, standInDate, weekdayOf, zonedToUtc,
 } from './lib.mjs'
 
@@ -152,10 +152,10 @@ async function compute(pride, date, arrival, before = []) {
     if (own && (st.min == null || own.min < st.min)) { st.min = own.min; st.transfers = own.transfers }
   }
 
-  const stations = clusters
+  const stations = mergeSameName(clusters
     .filter(c => c.min != null && c.min <= LIMIT && metres(c, target) >= NEAR_M)
     .sort((a, b) => a.min - b.min)
-    .map(c => ({ name: pickName(c.names), lat: +c.lat.toFixed(5), lon: +c.lon.toFixed(5), min: c.min, transfers: c.transfers }))
+    .map(c => ({ name: pickName(c.names), lat: +c.lat.toFixed(5), lon: +c.lon.toFixed(5), min: c.min, transfers: c.transfers })))
   const untimed = clusters.filter(c => c.min == null).length
   return {
     stations,

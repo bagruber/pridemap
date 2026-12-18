@@ -60,6 +60,18 @@ export function clusterStations(reachable, mergeM = 300) {
   return clusters
 }
 
+// Parts of one station more than 300 m apart are clusters of their own, so the
+// map had "Ulm Hbf" twice, at 50 and 61 minutes. Same name within a kilometre
+// is one station: such pairs lie up to 911 m apart, and the next one, at
+// Graben-Neudorf, 1 471 m. Expects the fastest first and keeps it.
+export function mergeSameName(stations, mergeM = 1000) {
+  const kept = []
+  for (const s of stations) {
+    if (!kept.some(k => k.name === s.name && metres(k, s) <= mergeM)) kept.push(s)
+  }
+  return kept
+}
+
 // The station to ask next, farthest first. One without any time comes before
 // one whose time may be the slow train (see compute.mjs): a missing station is
 // a hole in the map, a slow one some minutes off. Stuttgart used up the route
