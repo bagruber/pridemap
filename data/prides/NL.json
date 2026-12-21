@@ -853,8 +853,8 @@
     "region": "Noord-Brabant",
     "lat": 51.559,
     "lon": 5.091,
-    "website": "https://tilburgpride.nl",
-    "instagram": null,
+    "website": "https://www.rozemaandag.nl/",
+    "instagram": "https://www.instagram.com/rozemaandag/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,
@@ -864,10 +864,21 @@
         "year": 2026,
         "date": "2026-07-20",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-07-19",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://www.rozemaandag.nl/",
+            "checked": "2026-12-20"
+          }
+        ]
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "Website am 2026-12-20 von tilburgpride.nl auf rozemaandag.nl umgezogen: Stichting Tilburg Pride schreibt nichts zu Roze Maandag, ausgerichtet wird er von der Stichting Roze Maandag Tilburg."
   },
   {
     "id": "nl-utrecht",
@@ -883,8 +894,8 @@
     "region": "Utrecht",
     "lat": 52.092,
     "lon": 5.104,
-    "website": "https://www.utrechtcanalpride.nl",
-    "instagram": null,
+    "website": "https://utrechtpride.nl/",
+    "instagram": "https://www.instagram.com/utrechtpride/",
     "firstYear": null,
     "size": "large",
     "sizeEstimated": false,

@@ -176,7 +176,7 @@
       "lat": 46.0055,
       "lon": 8.9468
     },
-    "website": "https://www.pride2018.ch",
+    "website": null,
     "instagram": null,
     "firstYear": null,
     "size": "medium",
@@ -200,7 +200,14 @@
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "",
+    "todo": [
+      {
+        "task": "link",
+        "since": "2026-12-20",
+        "note": "Website https://www.pride2018.ch entfernt: ist die Seite der Ausgabe 2018 (Recherche 2026-12-20). Website oder Instagram des Veranstalters suchen."
+      }
+    ]
   },
   {
     "id": "ch-zurich",

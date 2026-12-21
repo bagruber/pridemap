@@ -127,8 +127,8 @@
       "lat": 47.0719,
       "lon": 15.4169
     },
-    "website": null,
-    "instagram": null,
+    "website": "https://www.csd-graz.at/",
+    "instagram": "https://www.instagram.com/rosalilapantherinnen/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": false,
@@ -152,8 +152,12 @@
       {
         "year": 2027,
         "date": "2027-06-26",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://www.csd-graz.at/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/europa/csd-pride-graz.html",
             "checked": "2026-11-29"
@@ -182,7 +186,7 @@
       "lon": 11.401
     },
     "website": "https://pride.tirol",
-    "instagram": "https://www.instagram.com/pridetirol/",
+    "instagram": "https://www.instagram.com/pride_tirol/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": false,
@@ -206,8 +210,14 @@
       {
         "year": 2027,
         "date": "2027-07-31",
-        "status": "announced",
+        "status": "confirmed",
+        "startTime": "13:00",
+        "meetingPoint": "Bahnhof Messe",
         "sources": [
+          {
+            "url": "https://pride.tirol/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/europa/csd-pride-innsbruck.html",
             "checked": "2026-10-20"
@@ -230,7 +240,7 @@
     "region": "Kärnten",
     "lat": 46.624,
     "lon": 14.308,
-    "website": "https://www.klagenfurt.at",
+    "website": null,
     "instagram": null,
     "firstYear": null,
     "size": "small",
@@ -254,7 +264,14 @@
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "",
+    "todo": [
+      {
+        "task": "link",
+        "since": "2026-12-20",
+        "note": "Website https://www.klagenfurt.at entfernt: ist die Seite der Stadt (Recherche 2026-12-20). Website oder Instagram des Veranstalters suchen."
+      }
+    ]
   },
   {
     "id": "at-kufstein",
@@ -492,7 +509,7 @@
       "lat": 47.8131,
       "lon": 13.0459
     },
-    "website": "https://www.hosi.or.at/pride",
+    "website": "https://www.pridefestival.at/",
     "instagram": "https://www.instagram.com/pridefestivalsalzburg/",
     "firstYear": null,
     "size": "medium",

@@ -237,8 +237,8 @@
     "region": "Pays de la Loire",
     "lat": 47.473,
     "lon": -0.563,
-    "website": "https://quazar.fr",
-    "instagram": null,
+    "website": "https://quazar.fr/pride",
+    "instagram": "https://www.instagram.com/quazarangers/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,
@@ -646,8 +646,8 @@
     "region": "Bourgogne-Franche-Comté",
     "lat": 47.238,
     "lon": 6.024,
-    "website": "https://www.lechni.info/20260414/en-franche-comte-plusieurs-marches-des-fiertes-prevues-pour-2026/",
-    "instagram": null,
+    "website": null,
+    "instagram": "https://www.instagram.com/collectif17maibesancon/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,
@@ -666,7 +666,7 @@
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "Website https://www.lechni.info/20260414/en-franche-comte-plusieurs-marches-des-fiertes-prevues-pour-2026/ entfernt: war ein Presseartikel (lechni.info); Veranstalter ist das Collectif 17 mai (Recherche 2026-12-20). Instagram ist da; Website suchen."
   },
   {
     "id": "fr-beziers",
@@ -786,8 +786,8 @@
     "region": "Nouvelle-Aquitaine",
     "lat": 44.837,
     "lon": -0.579,
-    "website": "https://www.bordeaux-tourisme.com/",
-    "instagram": null,
+    "website": "https://www.le-girofard.org/",
+    "instagram": "https://www.instagram.com/legirofard/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": false,
@@ -1217,7 +1217,7 @@
     "region": "Auvergne-Rhône-Alpes",
     "lat": 45.776,
     "lon": 3.087,
-    "website": "https://pommesdelune.fr/",
+    "website": null,
     "instagram": null,
     "firstYear": null,
     "size": "medium",
@@ -1237,7 +1237,14 @@
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "",
+    "todo": [
+      {
+        "task": "link",
+        "since": "2026-12-20",
+        "note": "Website https://pommesdelune.fr/ entfernt: ist ein allgemeiner Veranstaltungskalender (Recherche 2026-12-20). Website oder Instagram des Veranstalters suchen."
+      }
+    ]
   },
   {
     "id": "fr-clisson",
@@ -2003,7 +2010,7 @@
     "region": "Hauts-de-France",
     "lat": 50.629,
     "lon": 3.057,
-    "website": "https://www.lillepride.fr/",
+    "website": null,
     "instagram": null,
     "firstYear": null,
     "size": "medium",
@@ -2033,7 +2040,14 @@
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "",
+    "todo": [
+      {
+        "task": "link",
+        "since": "2026-12-20",
+        "note": "Website https://www.lillepride.fr/ entfernt: zeigt zuletzt 2020; Veranstalter ist seit Dez. 2024 das Collectif Lille Pride (Recherche 2026-12-20). Website oder Instagram des Veranstalters suchen."
+      }
+    ]
   },
   {
     "id": "fr-limoges",
@@ -2311,7 +2325,7 @@
     "lat": 49.12,
     "lon": 6.177,
     "website": "https://www.couleursgaies.fr/",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/couleursgaies/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": false,
@@ -2762,7 +2776,7 @@
     "region": "Centre-Val de Loire",
     "lat": 47.903,
     "lon": 1.904,
-    "website": "https://www.gaypride.fr",
+    "website": null,
     "instagram": null,
     "firstYear": null,
     "size": "medium",
@@ -2776,7 +2790,14 @@
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "",
+    "todo": [
+      {
+        "task": "link",
+        "since": "2026-12-20",
+        "note": "Website https://www.gaypride.fr entfernt: ist eine landesweite Uebersicht (gaypride.fr), nennt Orleans nicht (Recherche 2026-12-20). Website oder Instagram des Veranstalters suchen."
+      }
+    ]
   },
   {
     "id": "fr-paris",
@@ -3774,7 +3795,7 @@
     "lat": 43.604,
     "lon": 1.444,
     "website": "https://pridetoulouse.com",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/pridetlse/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": false,
@@ -3798,6 +3819,17 @@
           {
             "url": "https://www.pridetoulouse.com/",
             "checked": "2026-05-27"
+          }
+        ]
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-05",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://pridetoulouse.com/",
+            "checked": "2026-12-20"
           }
         ]
       }
@@ -3911,7 +3943,7 @@
     "lat": 44.933,
     "lon": 4.892,
     "website": "https://www.valencediversite.fr/",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/valencediversite/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,

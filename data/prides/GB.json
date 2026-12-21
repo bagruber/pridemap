@@ -137,7 +137,7 @@
     "region": "Lancashire",
     "lat": 53.817,
     "lon": -3.036,
-    "website": "https://www.prideblackpool.co.uk",
+    "website": "https://blackpoolpride.org/",
     "instagram": null,
     "firstYear": null,
     "size": "medium",
@@ -405,8 +405,8 @@
     "region": "Wales",
     "lat": 51.481,
     "lon": -3.18,
-    "website": null,
-    "instagram": null,
+    "website": "https://www.pridecymru.com/",
+    "instagram": "https://www.instagram.com/lgbtpridecymru/",
     "firstYear": null,
     "size": "large",
     "sizeEstimated": false,
@@ -430,8 +430,12 @@
       {
         "year": 2027,
         "date": "2027-06-12",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://www.pridecymru.com/the-festival/join-the-parade",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/europa/csd-pride-cardiff.html",
             "checked": "2026-11-29"
@@ -440,13 +444,6 @@
       }
     ],
     "sources": [],
-    "todo": [
-      {
-        "task": "link",
-        "since": "2026-10-19",
-        "note": "Website https://www.cardiffpride.co.uk entfernt: die Domain existiert nicht (DNS, mit und ohne www, data:links am 2026-10-19). Website oder Instagram suchen oder neu zuordnen."
-      }
-    ],
     "notes": ""
   },
   {
@@ -527,7 +524,7 @@
     "lat": 53.235,
     "lon": -1.421,
     "website": "https://www.chesterfieldpride.co.uk",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/chesterfieldpride/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": false,
@@ -551,8 +548,12 @@
       {
         "year": 2027,
         "date": "2027-06-12",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://www.chesterfieldpride.co.uk/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.chesterfield.co.uk/events/chesterfield-pride",
             "checked": "2026-12-07"
@@ -604,7 +605,7 @@
     "lat": 52.408,
     "lon": -1.508,
     "website": "https://www.coventrypride.org.uk",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/pridecov/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,
@@ -629,8 +630,8 @@
     "region": "West Sussex",
     "lat": 51.11,
     "lon": -0.18,
-    "website": "https://www.crawleylgbt.com/",
-    "instagram": null,
+    "website": "https://www.sussexlgbt.com/crawley-pride",
+    "instagram": "https://www.instagram.com/crawleylgbtqia/",
     "firstYear": null,
     "size": "small",
     "sizeEstimated": true,
@@ -639,8 +640,12 @@
       {
         "year": 2027,
         "date": "2027-08-21",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://www.sussexlgbt.com/crawley-pride",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.ents24.com/festival/crawley-pride-2027/7524277",
             "checked": "2026-12-10"
@@ -702,8 +707,8 @@
     "region": "Derbyshire",
     "lat": 52.921,
     "lon": -1.476,
-    "website": "https://derbypride.org.uk",
-    "instagram": null,
+    "website": "https://www.derbypride.co.uk/",
+    "instagram": "https://www.instagram.com/derbypridelgbt/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,
@@ -830,8 +835,8 @@
     "region": "East Sussex",
     "lat": 50.77,
     "lon": 0.28,
-    "website": "https://www.eastbournepride.com",
-    "instagram": null,
+    "website": "https://eastbourne-pride.com/",
+    "instagram": "https://www.instagram.com/eastbournepride2025/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,
@@ -1237,7 +1242,7 @@
     "lat": 53.745,
     "lon": -0.333,
     "website": "https://prideinhull.co.uk",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/prideinhull/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,
@@ -1791,7 +1796,7 @@
     "lat": 52.628,
     "lon": 1.298,
     "website": "https://norwichpride.org.uk",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/norwichpride/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,
@@ -1818,8 +1823,8 @@
     "region": "Nottinghamshire",
     "lat": 52.954,
     "lon": -1.158,
-    "website": null,
-    "instagram": null,
+    "website": "https://nottspride.co.uk/",
+    "instagram": "https://www.instagram.com/nottspride/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,
@@ -1833,8 +1838,12 @@
       {
         "year": 2027,
         "date": "2027-07-31",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://nottspride.co.uk/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/europa/csd-pride-nottingham.html",
             "checked": "2026-10-20"
@@ -1843,13 +1852,6 @@
       }
     ],
     "sources": [],
-    "todo": [
-      {
-        "task": "link",
-        "since": "2026-10-19",
-        "note": "Website https://nottinghampride.co.uk entfernt: die Domain existiert nicht (DNS, mit und ohne www, data:links am 2026-10-19). Website oder Instagram suchen oder neu zuordnen."
-      }
-    ],
     "notes": ""
   },
   {
@@ -1865,7 +1867,7 @@
     "lat": 51.752,
     "lon": -1.258,
     "website": "https://www.oxfordpride.uk",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/oxfordpride/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,
@@ -1927,7 +1929,7 @@
     "region": "Hampshire",
     "lat": 50.8,
     "lon": -1.091,
-    "website": null,
+    "website": "https://portsmouthpride.org.uk/",
     "instagram": "https://www.instagram.com/portsmouthprideuk/",
     "firstYear": null,
     "size": "medium",
@@ -1942,8 +1944,12 @@
       {
         "year": 2027,
         "date": "2027-06-12",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://portsmouthpride.org.uk/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.visitsoutheastengland.com/events/portsmouth-pride-p2950221",
             "checked": "2026-12-07"
@@ -1952,13 +1958,6 @@
       }
     ],
     "sources": [],
-    "todo": [
-      {
-        "task": "link",
-        "since": "2026-10-19",
-        "note": "Website https://www.portsmouthpride.org.uk/ entfernt: die Domain existiert nicht (DNS, mit und ohne www, data:links am 2026-10-19). Instagram ist da; Website suchen oder neu zuordnen."
-      }
-    ],
     "notes": ""
   },
   {
@@ -2068,8 +2067,8 @@
     "region": "Greater Manchester",
     "lat": 53.484,
     "lon": -2.291,
-    "website": "https://salfordpride.com",
-    "instagram": null,
+    "website": "https://salfordpride.org.uk/",
+    "instagram": "https://www.instagram.com/salfordprideuk/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": false,
@@ -2130,6 +2129,38 @@
       }
     ],
     "notes": ""
+  },
+  {
+    "id": "gb-scunthorpe",
+    "legacyIds": [],
+    "name": "Scunthorpe Pride",
+    "aka": [],
+    "city": "Scunthorpe",
+    "country": "GB",
+    "region": "Lincolnshire",
+    "lat": 53.592,
+    "lon": -0.645,
+    "website": "https://scunthorpepride.co.uk/",
+    "instagram": "https://www.instagram.com/scunnypride/",
+    "firstYear": 2023,
+    "size": "small",
+    "sizeEstimated": true,
+    "attendance": [],
+    "editions": [
+      {
+        "year": 2027,
+        "date": "2027-08-28",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://scunthorpepride.co.uk/",
+            "checked": "2026-12-20"
+          }
+        ]
+      }
+    ],
+    "sources": [],
+    "notes": "Neu am 2026-12-20 aus der Recherche beim Veranstalter. Ort per Nominatim: Scunthorpe, North Lincolnshire. 2027: Fest auf dem Church Square, 12-19 Uhr. 2026 sammelte sich die Parade um 11 Uhr bei der NatWest in der Innenstadt; der Ablauf 2027 steht noch nicht fest, deshalb kein Beginn. Instagram von Hand ergänzt."
   },
   {
     "id": "gb-sheffield",
@@ -2243,7 +2274,7 @@
     "lat": 50.9,
     "lon": -1.404,
     "website": "https://southamptonpride.org",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/southamptonpride/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,
@@ -2271,7 +2302,7 @@
     "lat": 53.406,
     "lon": -2.158,
     "website": "https://stockportpride.co.uk",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/stockportprideofficial/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,
@@ -2336,7 +2367,7 @@
     "lat": 51.624,
     "lon": -3.944,
     "website": "https://www.swanseapride.co.uk",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/swanseapride/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,
@@ -2350,8 +2381,12 @@
       {
         "year": 2027,
         "date": "2027-05-15",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://www.swanseapride.co.uk/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/europa/csd-pride-swansea.html",
             "checked": "2026-10-20"
@@ -2547,7 +2582,7 @@
     "lat": 52.588,
     "lon": -2.13,
     "website": "https://pridewton.co.uk",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/pridewton/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,

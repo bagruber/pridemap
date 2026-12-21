@@ -17,7 +17,7 @@
       "lon": 6.0914
     },
     "website": "https://csd-aachen.de",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/rainbow_aachen/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,
@@ -166,7 +166,7 @@
     "region": "Brandenburg",
     "lat": 53.019,
     "lon": 13.997,
-    "website": "https://aktionsbuendnis-brandenburg.de",
+    "website": null,
     "instagram": "https://www.instagram.com/pride.angermuende.official/",
     "firstYear": null,
     "size": "small",
@@ -201,7 +201,7 @@
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "Website https://aktionsbuendnis-brandenburg.de entfernt: ist das landesweite Aktionsbuendnis Brandenburg, nennt den CSD nicht (Recherche 2026-12-20). Instagram ist da; Website suchen."
   },
   {
     "id": "de-ansbach",
@@ -345,10 +345,21 @@
         "year": 2026,
         "date": "2026-06-13",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-12",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.csd-augsburg.de/",
+            "checked": "2026-12-20"
+          }
+        ]
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "2027: csd-augsburg.de schreibt „Save the Date – CSD am 12. Juni“ ohne Jahreszahl (2026-12-20). Der 12.06.2027 ist ein Samstag. Bleibt announced, bis der Veranstalter das Jahr nennt."
   },
   {
     "id": "de-aurich",
@@ -703,8 +714,12 @@
       {
         "year": 2027,
         "date": "2027-07-24",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://csd-berlin.de/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/deutschland/csd-pride-berlin.html",
             "checked": "2026-10-20"
@@ -859,8 +874,12 @@
       {
         "year": 2027,
         "date": "2027-06-12",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://csd-bielefeld.de/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/deutschland/csd-pride-bielefeld.html",
             "checked": "2026-11-29"
@@ -911,8 +930,8 @@
     "region": "Nordrhein-Westfalen",
     "lat": 51.836,
     "lon": 6.617,
-    "website": null,
-    "instagram": null,
+    "website": "https://bocholt-pride.org/",
+    "instagram": "https://www.instagram.com/bocholt_pride/",
     "firstYear": null,
     "size": "small",
     "sizeEstimated": true,
@@ -926,8 +945,12 @@
       {
         "year": 2027,
         "date": "2027-08-21",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://bocholt-pride.org/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/deutschland/csd-pride-bocholt.html",
             "checked": "2026-11-29"
@@ -988,7 +1011,7 @@
       "lat": 50.732,
       "lon": 7.0968
     },
-    "website": null,
+    "website": "https://www.rheinqueer-bonn.de/",
     "instagram": "https://www.instagram.com/rheinqueer/",
     "firstYear": null,
     "size": "medium",
@@ -1157,8 +1180,17 @@
       {
         "year": 2027,
         "date": "2027-08-28",
-        "status": "announced",
+        "status": "confirmed",
+        "meetingPoint": "Altenwall",
         "sources": [
+          {
+            "url": "https://www.csd-bremen.org/",
+            "checked": "2026-12-20"
+          },
+          {
+            "url": "https://www.csd-bremen.org/events/csd-bremen-2027/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/deutschland/csd-pride-bremen.html",
             "checked": "2026-11-29"
@@ -1192,6 +1224,17 @@
         "year": 2026,
         "date": "2026-07-11",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-07-10",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://queerhaven.de/",
+            "checked": "2026-12-20"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -1264,7 +1307,7 @@
     "lat": 48.693,
     "lon": 8.124,
     "website": null,
-    "instagram": null,
+    "instagram": "https://www.instagram.com/csdbuehl/",
     "firstYear": null,
     "size": "small",
     "sizeEstimated": true,
@@ -1283,14 +1326,7 @@
       }
     ],
     "sources": [],
-    "todo": [
-      {
-        "task": "link",
-        "since": "2026-10-20",
-        "note": "Neu aus dem Abgleich mit csd-termine.de; Website oder Instagram des Veranstalters noch suchen."
-      }
-    ],
-    "notes": "Neu am 2026-10-20 aus dem Abgleich mit csd-termine.de. Ort per Nominatim: Bühl, VVG der Stadt Bühl, Landkreis Rastatt, Baden-Württemberg, 77815, Deutschland."
+    "notes": "Neu am 2026-10-20 aus dem Abgleich mit csd-termine.de. Ort per Nominatim: Bühl, VVG der Stadt Bühl, Landkreis Rastatt, Baden-Württemberg, 77815, Deutschland. Instagram am 2026-12-20 von Hand ergänzt."
   },
   {
     "id": "de-burgdorf",
@@ -1453,7 +1489,7 @@
       "lon": 12.9306
     },
     "website": "https://csd-chemnitz.de",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/chemnitzcsd/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,
@@ -1572,8 +1608,8 @@
     "region": "Niedersachsen",
     "lat": 53.826,
     "lon": 8.694,
-    "website": null,
-    "instagram": null,
+    "website": "https://csd-cuxhaven.de/",
+    "instagram": "https://www.instagram.com/csd_cuxhaven/",
     "firstYear": null,
     "size": "small",
     "sizeEstimated": true,
@@ -1582,8 +1618,12 @@
       {
         "year": 2027,
         "date": "2027-06-05",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://csd-cuxhaven.de/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/deutschland/csd-pride-cuxhaven.html",
             "checked": "2026-10-20"
@@ -1592,13 +1632,6 @@
       }
     ],
     "sources": [],
-    "todo": [
-      {
-        "task": "link",
-        "since": "2026-10-20",
-        "note": "Neu aus dem Abgleich mit csd-termine.de; Website oder Instagram des Veranstalters noch suchen."
-      }
-    ],
     "notes": "Neu am 2026-10-20 aus dem Abgleich mit csd-termine.de. Ort per Nominatim: Cuxhaven, Landkreis Cuxhaven, Niedersachsen, Deutschland."
   },
   {
@@ -1652,7 +1685,7 @@
     "lat": 49.872,
     "lon": 8.651,
     "website": "https://csd-darmstadt.de",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/vielbunt/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,
@@ -1666,8 +1699,14 @@
       {
         "year": 2027,
         "date": "2027-08-21",
-        "status": "announced",
+        "status": "confirmed",
+        "startTime": "12:00",
+        "meetingPoint": "Karolinenplatz",
         "sources": [
+          {
+            "url": "https://csd-darmstadt.de/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/deutschland/csd-pride-darmstadt.html",
             "checked": "2026-11-29"
@@ -1718,7 +1757,7 @@
     "region": "Sachsen-Anhalt",
     "lat": 51.832,
     "lon": 12.243,
-    "website": "https://www.csd-dessau-rosslau.de",
+    "website": "https://csd-sachsenanhalt.de/csd-dessau-rosslau",
     "instagram": "https://www.instagram.com/csddessaurosslau/",
     "firstYear": null,
     "size": "small",
@@ -1819,7 +1858,7 @@
       "lon": 7.4593
     },
     "website": "https://csd-dortmund.de",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/csd_dortmund_queer_im_revier/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": false,
@@ -1977,7 +2016,7 @@
       "lon": 6.7943
     },
     "website": "https://www.csd-d.de",
-    "instagram": "https://www.instagram.com/csdduesseldorf/",
+    "instagram": "https://www.instagram.com/csd.duesseldorf/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": false,
@@ -2001,8 +2040,12 @@
       {
         "year": 2027,
         "date": "2027-05-29",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://www.csd-d.de/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/deutschland/csd-pride-duesseldorf.html",
             "checked": "2026-11-29"
@@ -2276,8 +2319,8 @@
       "lat": 50.9723,
       "lon": 11.0381
     },
-    "website": "https://csd-erfurt.de",
-    "instagram": null,
+    "website": "https://csderfurt.de/",
+    "instagram": "https://www.instagram.com/csderfurt/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,
@@ -2332,8 +2375,8 @@
     "region": "Bayern",
     "lat": 49.598,
     "lon": 11.003,
-    "website": "https://makeyourtownqueer.de",
-    "instagram": null,
+    "website": "https://makeyourtownqueer.de/csd-erlangen",
+    "instagram": "https://www.instagram.com/csderlangen/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,
@@ -2404,8 +2447,8 @@
       "lat": 51.4515,
       "lon": 7.0145
     },
-    "website": null,
-    "instagram": null,
+    "website": "https://www.ruhrpride.de/",
+    "instagram": "https://www.instagram.com/ruhrprideofficial/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": false,
@@ -2429,8 +2472,12 @@
       {
         "year": 2027,
         "date": "2027-08-14",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://www.ruhrpride.de/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/deutschland/csd-pride-essen.html",
             "checked": "2026-11-29"
@@ -2976,7 +3023,7 @@
     "region": "Bayern",
     "lat": 49.478,
     "lon": 10.989,
-    "website": "https://csd-fuerth.de",
+    "website": "https://frankenpride.de/csd-fuerth",
     "instagram": null,
     "firstYear": null,
     "size": "medium",
@@ -3109,8 +3156,8 @@
     "region": "Hessen",
     "lat": 50.584,
     "lon": 8.678,
-    "website": "https://csdmittelhessen.de",
-    "instagram": null,
+    "website": null,
+    "instagram": "https://www.instagram.com/csd.giessen/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": false,
@@ -3144,7 +3191,7 @@
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "Website https://csdmittelhessen.de entfernt: gehört zum CSD Mittelhessen (de-wetzlar), nicht zum CSD Gießen (2026-12-20). Der CSD Gießen hat einen Linktree (linktr.ee/csdgiessen); csdgiessen.de leitet auf csd-deutschland.de um."
   },
   {
     "id": "de-gifhorn",
@@ -3299,7 +3346,7 @@
     "lat": 51.534,
     "lon": 9.933,
     "website": "https://csd-goettingen.de",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/csdgoettingen/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,
@@ -3453,8 +3500,8 @@
       "lat": 51.4775,
       "lon": 11.9873
     },
-    "website": null,
-    "instagram": null,
+    "website": "https://csdhalle.de/",
+    "instagram": "https://www.instagram.com/csdhalle/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,
@@ -3468,8 +3515,12 @@
       {
         "year": 2027,
         "date": "2027-09-11",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://csdhalle.de/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/deutschland/csd-pride-halle-saale.html",
             "checked": "2026-11-29"
@@ -3526,7 +3577,7 @@
       "lon": 10.0067
     },
     "website": "https://www.hamburg-pride.de",
-    "instagram": "https://www.instagram.com/hamburgpride/",
+    "instagram": "https://www.instagram.com/hamburg_pride/",
     "firstYear": null,
     "size": "large",
     "sizeEstimated": false,
@@ -3550,8 +3601,12 @@
       {
         "year": 2027,
         "date": "2027-08-07",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://www.hamburg-pride.de/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/deutschland/csd-pride-hamburg.html",
             "checked": "2026-10-20"
@@ -3612,7 +3667,7 @@
     "region": "Hessen",
     "lat": 50.134,
     "lon": 8.916,
-    "website": "https://csd-hanau.de",
+    "website": null,
     "instagram": null,
     "firstYear": null,
     "size": "medium",
@@ -3626,7 +3681,14 @@
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "",
+    "todo": [
+      {
+        "task": "link",
+        "since": "2026-12-20",
+        "note": "Website https://csd-hanau.de entfernt: leitet auf einen Merch-Shop um, der sagt, er sei nicht vom CSD-Team (Recherche 2026-12-20). Website oder Instagram des Veranstalters suchen."
+      }
+    ]
   },
   {
     "id": "de-hannover",
@@ -3646,7 +3708,7 @@
       "lon": 9.7414
     },
     "website": "https://www.hannovercsd.de",
-    "instagram": "https://www.instagram.com/csd_hannover/",
+    "instagram": "https://www.instagram.com/hannovercsd/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": false,
@@ -3670,8 +3732,12 @@
       {
         "year": 2027,
         "date": "2027-05-15",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://www.hannovercsd.de/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/deutschland/csd-pride-hannover.html",
             "checked": "2026-11-29"
@@ -3837,7 +3903,7 @@
     "lat": 51.538,
     "lon": 7.225,
     "website": "https://csd-herne.de",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/csdherne/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,
@@ -3960,7 +4026,7 @@
     "lat": 52.154,
     "lon": 9.957,
     "website": "https://csd-hildesheim.de",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/csd.hildesheim/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,
@@ -4215,7 +4281,7 @@
     "lat": 50.927,
     "lon": 11.586,
     "website": "https://csd-jena.de",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/queerlioness/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,
@@ -4416,8 +4482,12 @@
       {
         "year": 2027,
         "date": "2027-06-05",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://www.csd-karlsruhe.de/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/deutschland/csd-pride-karlsruhe.html",
             "checked": "2026-10-20"
@@ -4667,6 +4737,17 @@
         "year": 2026,
         "date": "2026-08-15",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-08-21",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://pride-koblenz.de/",
+            "checked": "2026-12-20"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -4692,7 +4773,7 @@
       "lat": 50.9429,
       "lon": 6.9589
     },
-    "website": null,
+    "website": "https://www.colognepride.de/",
     "instagram": "https://www.instagram.com/cologneprideofficial/",
     "firstYear": null,
     "size": "large",
@@ -4717,8 +4798,12 @@
       {
         "year": 2027,
         "date": "2027-07-04",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://www.colognepride.de/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/deutschland/csd-pride-koeln.html",
             "checked": "2026-10-20"
@@ -4769,7 +4854,7 @@
     "region": "Sachsen-Anhalt",
     "lat": 51.751,
     "lon": 11.971,
-    "website": "https://csd-koethen.de",
+    "website": "https://csd-sachsenanhalt.de/csd-koethen",
     "instagram": "https://www.instagram.com/csd_koethen/",
     "firstYear": null,
     "size": "small",
@@ -5010,7 +5095,7 @@
       "lon": 12.3822
     },
     "website": "https://www.csd-leipzig.de",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/csdleipzig/",
     "firstYear": null,
     "size": "large",
     "sizeEstimated": true,
@@ -5024,8 +5109,12 @@
       {
         "year": 2027,
         "date": "2027-07-17",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://www.csd-leipzig.de/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/deutschland/csd-pride-leipzig.html",
             "checked": "2026-11-29"
@@ -5361,8 +5450,8 @@
       "lat": 52.1305,
       "lon": 11.6267
     },
-    "website": "https://csd-magdeburg.de",
-    "instagram": null,
+    "website": "https://csdmagdeburg.de/",
+    "instagram": "https://www.instagram.com/csdmagdeburg/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,
@@ -5376,8 +5465,12 @@
       {
         "year": 2027,
         "date": "2027-08-21",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://csdmagdeburg.de/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/deutschland/csd-pride-magdeburg.html",
             "checked": "2026-11-29"
@@ -5570,7 +5663,7 @@
     "region": "Sachsen-Anhalt",
     "lat": 51.354,
     "lon": 11.993,
-    "website": "https://www.csd-merseburg.de",
+    "website": "https://csd-sachsenanhalt.de/csd-merseburg/",
     "instagram": null,
     "firstYear": null,
     "size": "small",
@@ -5950,7 +6043,7 @@
       "lat": 48.1402,
       "lon": 11.56
     },
-    "website": "https://www.csd-muenchen.de",
+    "website": "https://www.csdmuenchen.de/",
     "instagram": "https://www.instagram.com/csdmuenchen/",
     "firstYear": null,
     "size": "large",
@@ -6005,7 +6098,7 @@
       "lon": 7.6358
     },
     "website": "https://csd-muenster.de",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/csdmuenster/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,
@@ -6144,8 +6237,8 @@
     "region": "Mecklenburg-Vorpommern",
     "lat": 53.558,
     "lon": 13.262,
-    "website": null,
-    "instagram": null,
+    "website": "https://queernb.de/",
+    "instagram": "https://www.instagram.com/queer_nb/",
     "firstYear": null,
     "size": "small",
     "sizeEstimated": true,
@@ -6159,8 +6252,12 @@
       {
         "year": 2027,
         "date": "2027-06-19",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://queernb.de/termin/csd-pride-neubrandenburg-2027/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/deutschland/csd-pride-neubrandenburg.html",
             "checked": "2026-10-20"
@@ -6433,8 +6530,12 @@
       {
         "year": 2027,
         "date": "2027-05-22",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://csd-norderstedt.de/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/deutschland/csd-pride-norderstedt.html",
             "checked": "2026-10-20"
@@ -6906,8 +7007,8 @@
     "region": "Niedersachsen",
     "lat": 52.32,
     "lon": 10.233,
-    "website": null,
-    "instagram": null,
+    "website": "https://www.paritaetischer.de/kreisverbaende/peine/unsere-angebote/beratungsstelle-queerness/csd-peine/",
+    "instagram": "https://www.instagram.com/csd_peine/",
     "firstYear": null,
     "size": "small",
     "sizeEstimated": true,
@@ -6921,8 +7022,12 @@
       {
         "year": 2027,
         "date": "2027-09-04",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://www.paritaetischer.de/kreisverbaende/peine/unsere-angebote/beratungsstelle-queerness/csd-peine/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/deutschland/csd-pride-peine.html",
             "checked": "2026-11-29"
@@ -7013,7 +7118,7 @@
     "lat": 53.655,
     "lon": 9.801,
     "website": "https://csd-pinneberg.de",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/csd_pinneberg/",
     "firstYear": null,
     "size": "small",
     "sizeEstimated": true,
@@ -7027,8 +7132,12 @@
       {
         "year": 2027,
         "date": "2027-06-12",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://csd-pinneberg.de/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/deutschland/csd-pride-pinneberg.html",
             "checked": "2026-10-20"
@@ -7080,7 +7189,7 @@
     "lat": 50.496,
     "lon": 12.135,
     "website": "https://csd-plauen.de",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/csdvogtland/",
     "firstYear": null,
     "size": "small",
     "sizeEstimated": true,
@@ -7094,8 +7203,12 @@
       {
         "year": 2027,
         "date": "2027-07-04",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://demokratie-vogtland.de/projekt-db/csd-vogtland/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/deutschland/csd-pride-plauen.html",
             "checked": "2026-10-20"
@@ -7118,7 +7231,7 @@
     "region": "Brandenburg",
     "lat": 52.397,
     "lon": 13.059,
-    "website": "https://csd-deutschland.de",
+    "website": "https://csd-potsdam.de/",
     "instagram": "https://www.instagram.com/csdpotsdam/",
     "firstYear": null,
     "size": "medium",
@@ -7422,7 +7535,7 @@
     "region": "Bayern",
     "lat": 49.015,
     "lon": 12.1,
-    "website": "https://csd-regensburg.de",
+    "website": "https://www.queeresregensburg.de/csd/",
     "instagram": "https://www.instagram.com/csd_regensburg/",
     "firstYear": null,
     "size": "medium",
@@ -7489,7 +7602,7 @@
     "lat": 54.300292,
     "lon": 9.6650076,
     "website": "https://www.csd-rendsburg.de",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/csd.rendsburg/",
     "firstYear": null,
     "size": "small",
     "sizeEstimated": true,
@@ -7503,8 +7616,12 @@
       {
         "year": 2027,
         "date": "2027-06-19",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://www.csd-rendsburg.de/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/deutschland/csd-pride-rendsburg.html",
             "checked": "2026-10-20"
@@ -7538,6 +7655,17 @@
         "year": 2026,
         "date": "2026-06-13",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-06-19",
+        "status": "confirmed",
+        "sources": [
+          {
+            "url": "https://csd-reutlingen.de/?page_id=1344",
+            "checked": "2026-12-20"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -7720,7 +7848,7 @@
       "lat": 54.0782,
       "lon": 12.1311
     },
-    "website": "https://csd-rostock.de",
+    "website": "https://www.csd-hro.de/",
     "instagram": "https://www.instagram.com/csd_rostock/",
     "firstYear": null,
     "size": "medium",
@@ -7731,6 +7859,17 @@
         "year": 2026,
         "date": "2026-07-18",
         "status": "unverified"
+      },
+      {
+        "year": 2027,
+        "date": "2027-07-17",
+        "status": "announced",
+        "sources": [
+          {
+            "url": "https://www.nordkurier.de/regional/rostock/nach-csd-anschlag-erhoehte-bedrohungslage-ernst-nehmen-4749406",
+            "checked": "2026-12-20"
+          }
+        ]
       }
     ],
     "sources": [],
@@ -7792,7 +7931,7 @@
       "lat": 49.2412,
       "lon": 6.9908
     },
-    "website": null,
+    "website": "https://lsvdsaar.de/projekte/csd/",
     "instagram": "https://www.instagram.com/lsvdsaar/",
     "firstYear": null,
     "size": "medium",
@@ -7816,9 +7955,13 @@
       },
       {
         "year": 2027,
-        "date": "2027-06-06",
-        "status": "announced",
+        "date": "2027-06-05",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://lsvdsaar.de/termine/csd-saarlorlux-2027/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/deutschland/csd-pride-saarbruecken.html",
             "checked": "2026-10-20"
@@ -7839,8 +7982,8 @@
     "region": "Sachsen-Anhalt",
     "lat": 52.853,
     "lon": 11.154,
-    "website": null,
-    "instagram": null,
+    "website": "https://csd-sachsenanhalt.de/csd-salzwedel",
+    "instagram": "https://www.instagram.com/csdsalzwedel/",
     "firstYear": null,
     "size": "small",
     "sizeEstimated": true,
@@ -7849,8 +7992,12 @@
       {
         "year": 2027,
         "date": "2027-09-04",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://csd-sachsenanhalt.de/csd-salzwedel",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/deutschland/csd-pride-salzwedel.html",
             "checked": "2026-11-29"
@@ -7859,13 +8006,6 @@
       }
     ],
     "sources": [],
-    "todo": [
-      {
-        "task": "link",
-        "since": "2026-11-29",
-        "note": "Neu aus dem Abgleich mit csd-termine.de; Website oder Instagram des Veranstalters noch suchen."
-      }
-    ],
     "notes": "Neu am 2026-11-29 aus dem Abgleich mit csd-termine.de. Ort per Nominatim: Salzwedel, Altmarkkreis Salzwedel, Sachsen-Anhalt, 29410, Deutschland."
   },
   {
@@ -7936,7 +8076,7 @@
     "region": "Sachsen-Anhalt",
     "lat": 52.0205998,
     "lon": 11.7383277,
-    "website": "https://www.csd-schoenebeck.de",
+    "website": "https://csd-sachsenanhalt.de/csd-schoenebeck",
     "instagram": "https://www.instagram.com/csdschoenebeck/",
     "firstYear": null,
     "size": "small",
@@ -8297,7 +8437,7 @@
     "lat": 51.166,
     "lon": 7.083,
     "website": "https://csd-solingen.de",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/klingenpride/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,
@@ -8363,8 +8503,8 @@
     "region": "Sachsen-Anhalt",
     "lat": 52.606,
     "lon": 11.858,
-    "website": "https://csd-stendal.de",
-    "instagram": null,
+    "website": "https://csd-sachsenanhalt.de/csd-stendal",
+    "instagram": "https://www.instagram.com/csdstendal/",
     "firstYear": null,
     "size": "small",
     "sizeEstimated": true,
@@ -8473,8 +8613,8 @@
       "lat": 48.7843,
       "lon": 9.1817
     },
-    "website": "https://www.csd-stuttgart.de",
-    "instagram": null,
+    "website": "https://stuttgart-pride.de/",
+    "instagram": "https://www.instagram.com/stuttgartpride/",
     "firstYear": null,
     "size": "large",
     "sizeEstimated": false,
@@ -8498,8 +8638,12 @@
       {
         "year": 2027,
         "date": "2027-07-24",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://stuttgart-pride.de/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/deutschland/csd-pride-stuttgart.html",
             "checked": "2026-10-20"
@@ -8627,7 +8771,7 @@
     "region": "Rheinland-Pfalz",
     "lat": 49.754,
     "lon": 6.638,
-    "website": "https://csd-trier.de",
+    "website": "https://www.schmit-z.de/verein/csd",
     "instagram": "https://www.instagram.com/pride_trier_/",
     "firstYear": null,
     "size": "medium",
@@ -8724,7 +8868,7 @@
     "region": "Baden-Württemberg",
     "lat": 48.401,
     "lon": 9.993,
-    "website": "https://www.csd-ulm.de",
+    "website": null,
     "instagram": "https://www.instagram.com/pride.ulm.nu/",
     "firstYear": null,
     "size": "medium",
@@ -8748,7 +8892,7 @@
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "Website https://www.csd-ulm.de entfernt: zeigt zuletzt 2018, Fusszeile 2023; Veranstalter ist jetzt Pride Ulm.Neu-Ulm e.V. (Recherche 2026-12-20). Instagram ist da; Website suchen."
   },
   {
     "id": "de-vechta",
@@ -8980,7 +9124,7 @@
     "region": "Nordrhein-Westfalen",
     "lat": 51.952,
     "lon": 7.993,
-    "website": "https://www.warendorf.de",
+    "website": null,
     "instagram": "https://www.instagram.com/csd_warendorf/",
     "firstYear": null,
     "size": "small",
@@ -9015,7 +9159,7 @@
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "Website https://www.warendorf.de entfernt: ist die Seite der Stadt (Recherche 2026-12-20). Instagram ist da; Website suchen."
   },
   {
     "id": "de-wasserburg-am-inn",
@@ -9163,8 +9307,8 @@
     "region": "Sachsen-Anhalt",
     "lat": 51.833,
     "lon": 10.784,
-    "website": "https://csd-harz.de",
-    "instagram": null,
+    "website": "https://csd-sachsenanhalt.de/csd-harz",
+    "instagram": "https://www.instagram.com/csd_harz/",
     "firstYear": null,
     "size": "small",
     "sizeEstimated": true,
@@ -9178,8 +9322,12 @@
       {
         "year": 2027,
         "date": "2027-06-05",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://csd-sachsenanhalt.de/csd-harz",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/deutschland/csd-pride-wernigerode.html",
             "checked": "2026-11-29"
@@ -9202,8 +9350,8 @@
     "region": "Nordrhein-Westfalen",
     "lat": 51.659,
     "lon": 6.62,
-    "website": null,
-    "instagram": null,
+    "website": "https://wesel-demokratie-vielfalt.de/",
+    "instagram": "https://www.instagram.com/wdv_ev/",
     "firstYear": null,
     "size": "small",
     "sizeEstimated": true,
@@ -9217,8 +9365,12 @@
       {
         "year": 2027,
         "date": "2027-07-10",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://wesel-demokratie-vielfalt.de/aktionen-and-termine/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/deutschland/csd-pride-wesel.html",
             "checked": "2026-12-07"
@@ -9234,17 +9386,17 @@
     "legacyIds": [
       "csd-wetzlar-csd-mittelhessen-2026-2026-06-20"
     ],
-    "name": "CSD Wetzlar",
+    "name": "CSD Mittelhessen",
     "aka": [
-      "CSD Mittelhessen"
+      "CSD Wetzlar"
     ],
     "city": "Wetzlar",
     "country": "DE",
     "region": "Hessen",
     "lat": 50.570561,
     "lon": 8.531245,
-    "website": "https://csd-lahn.de",
-    "instagram": null,
+    "website": "https://csdmittelhessen.de",
+    "instagram": "https://www.instagram.com/csd_mittelhessen/",
     "firstYear": null,
     "size": "small",
     "sizeEstimated": true,
@@ -9257,7 +9409,7 @@
       }
     ],
     "sources": [],
-    "notes": ""
+    "notes": "Am 2026-12-20 von CSD Wetzlar in CSD Mittelhessen umbenannt, so heißt er beim Veranstalter (CSD Lahn e.V.). Die Seite nennt Wetzlar, Marburg, Gießen und Limburg; 2026 und 2027 in Wetzlar."
   },
   {
     "id": "de-wiesbaden",
@@ -9276,8 +9428,8 @@
       "lat": 50.0698,
       "lon": 8.244
     },
-    "website": "https://www.wiesbaden.de",
-    "instagram": null,
+    "website": "https://warmeswiesbaden.de/pride-csd-wiesbaden/",
+    "instagram": "https://www.instagram.com/csdwiesbaden/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": false,
@@ -9326,7 +9478,7 @@
     "lat": 53.529,
     "lon": 8.104,
     "website": "https://csd-whv.de/",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/csdwhv/",
     "firstYear": null,
     "size": "small",
     "sizeEstimated": true,
@@ -9340,8 +9492,12 @@
       {
         "year": 2027,
         "date": "2027-06-05",
-        "status": "announced",
+        "status": "confirmed",
         "sources": [
+          {
+            "url": "https://csd-whv.de/",
+            "checked": "2026-12-20"
+          },
           {
             "url": "https://www.csd-termine.de/deutschland/csd-pride-wilhelmshaven.html",
             "checked": "2026-11-29"

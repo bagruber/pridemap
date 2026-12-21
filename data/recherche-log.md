@@ -634,3 +634,108 @@ keine Quelle, goudapride.nl existiert nicht. Gouda war 2018 Gastgeberin von Roze
 2026 fand Roze Zaterdag am 27.06. in Noordwijk statt. Eine eigene Pride in Gouda liess
 sich nicht finden: die Regenboog Alliantie Gouda macht im Oktober einen Regenboogmaand, im
 Maerz gab es eine historische Regenboogwandeling fuer hoechstens 20 Personen.
+
+## 2026-12-20 — Vierter Lauf, beim Veranstalter: 40 Termine 2027 bestaetigt
+
+Benedict bat um einen weiteren Lauf nach Bestaetigungen und legte das Vorgehen fest:
+Uebersichtsseiten (csd-termine.de, PinkUk, misterb&b, gayout) sind nur Hinweise, das Ziel sind
+Primaerquellen, also Website, Instagram oder zur Not Facebook des Veranstalters. Zuerst lief
+`data:abgleich` gegen alle Quellen (Berichte in `data/abgleich/2026-12-20-*`, gayprideshop UK
+2027 weiter 404). Danach wurden 172 Prides und 5 neue Hinweise beim Veranstalter gesucht. Jeder
+unten uebernommene Termin wurde am 20.12. auf der Veranstalterseite noch einmal selbst
+nachgelesen; Quelle ist jeweils diese Seite, die alte Quelle steht dahinter.
+
+- **Bestaetigt beim Veranstalter (40).**
+  - **Hochgestuft von `announced` (35):** Berlin, Hamburg („geplant“), Koeln (Sonntag 04.07.),
+    Duesseldorf, Stuttgart, Leipzig, Bremen (Sammelplatz Altenwall), Essen (ruhrPRIDE),
+    Hannover, Karlsruhe, Darmstadt (12:00 Karolinenplatz), Bielefeld („ohne Gewähr“),
+    Magdeburg, Halle (Form haengt an Spenden), Bocholt, Cuxhaven (erster CSD), Neubrandenburg,
+    Norderstedt, Pinneberg, Peine, Rendsburg, Salzwedel, Wesel, Wernigerode (CSD Harz),
+    Wilhelmshaven (Datum nur im Ankuendigungsbild), Plauen (CSD Vogtland, Sonntag 04.07.,
+    2026 noch ein Samstag); Graz, Innsbruck (Parade 13:00, Sammeln ab 12:00 am Bahnhof Messe);
+    Hasselt (Sonntag 04.07.); Cardiff, Chesterfield, Crawley, Nottingham (Instagram-Feed auf
+    der eigenen Seite), Portsmouth, Swansea.
+  - **Neu fuer 2027 (5):** Bremerhaven 10.07. (Queerhaven e.V.), Koblenz 21.08. (Festival
+    20.-22.08.), Reutlingen 19.06., Toulouse 05.06. (Village und Marche, Place du Capitole),
+    Tilburg Montag 19.07. (Roze Maandag, rozemaandag.nl).
+- **Angekuendigt (1):** Rostock 17.07. (Nordkurier, 28.07.2026: „25 Jahre CSD Rostock“);
+  csd-hro.de nennt noch 2026.
+- **Websites:** 17 neu, 35 auf die aktuelle Adresse des Veranstalters umgestellt (umgezogene
+  Domains wie csderfurt.de, csdmagdeburg.de, csd-hro.de, stuttgart-pride.de, csdmuenchen.de;
+  die CSDs in Sachsen-Anhalt auf csd-sachsenanhalt.de; Potsdam auf csd-potsdam.de statt des
+  Bundesverbands; Wiesbaden auf Warmes Wiesbaden statt der Stadt; Bordeaux auf Le Girofard
+  statt des Tourismusbueros; Norrkoeping auf East Pride statt des Magazins QX; Cork auf Cork
+  Community Pride, der alte Veranstalter ist in Liquidation).
+- **Websites entfernt (11)**, Grund jeweils am Pride: Hanau (leitet auf einen Merch-Shop um),
+  Angermuende (landesweites Aktionsbuendnis), Warendorf, Klagenfurt und Las Palmas (Seiten
+  der Stadt), Clermont-Ferrand (Veranstaltungskalender), Orléans (landesweite Uebersicht),
+  Besançon (Presseartikel), Lugano (Seite von 2018), Lille (zuletzt 2020, neuer Veranstalter),
+  Ulm (zuletzt 2018, Veranstalter jetzt Pride Ulm.Neu-Ulm e.V.). Wo kein Instagram da ist,
+  steht ein `todo: link`.
+- **Instagram:** 69 neu, 4 ersetzt, weil die Veranstalterseite ein anderes Profil verlinkt
+  (Hannover hannovercsd, Duesseldorf csd.duesseldorf, Hamburg hamburg_pride, Innsbruck
+  pride_tirol). Profile, die nur csd-termine.de nennt, sind nicht uebernommen (Braunschweig,
+  Eschwege, Witzenhausen; Freiberg buntesfreiberg statt junges_netzwerk_fg).
+- **Facebook:** Die Agenten haben viele Seiten gefunden, das Datenmodell hat kein Feld dafuer.
+- **Stand danach:** 722 Prides, 138 mit Termin 2027, 86 davon bestaetigt.
+
+**Geprueft, Termin bleibt `announced`:**
+- Der Veranstalter nennt nur einen Zeitraum, unser Samstag liegt darin: Frankfurt 15.-18.07.,
+  Muenchen PrideWeeks 10.-27.06., Luebeck 20.-21.08. (Countdown auf Samstag 13 Uhr),
+  Braunschweig 13.-14.08., Wiesbaden 21.-23.05., Dresden Aktionstage 27.-29.05.
+- Muenster 28.08.: „voraussichtlich“, und das Menue der Seite nennt den 29.08.
+- Beim Veranstalter noch nichts: Kiel (Kalender 2027 „im Aufbau“, Mottowahl bis 23.12.),
+  Salzburg 04.09. (pridefestival.at nur 2026), Riga 17.06. (Donnerstag), Utrecht 05.06.,
+  Herne, Schoenebeck, Stendal. Budapest 22.05. (HVG mit Verweis auf die Mitteilung der
+  Veranstalter, budapestpride.com antwortet mit 403), Madrid, Wroclaw und Geldrop wie gehabt.
+
+**Von einem Menschen zu entscheiden:**
+- **Saarbruecken:** bei uns Sonntag 06.06. (csd-termine.de). LSVD⁺ Saar nennt „5. und 6. Juni
+  2027“, sein Termineintrag steht auf Samstag, 05.06.; 2026 war die Parade am Samstag.
+- **Augsburg:** „Save the Date – CSD am 12. Juni“ ohne Jahr. Der 12.06.2027 ist ein Samstag,
+  die Termine der Seite nennen ein „Planungstreffen Staffel 2027“. Nicht uebernommen.
+- **Giessen:** csdmittelhessen.de gehoert zum CSD Mittelhessen, der zwischen Giessen, Wetzlar
+  und Marburg wechselt (2026 Wetzlar). Daneben gibt es csd.giessen mit eigenem Linktree
+  („Infos zum CSD 2027 folgen“). Welcher ist unser Eintrag?
+- **Buehl:** keine Spur eines CSD in Buehl (Baden); die Suche liefert nur CSD Bruehl (NRW,
+  pride-bruehl.de). Verwechselt csd-termine.de die Orte?
+- **Tilburg:** tilburgpride.nl (Stichting Tilburg Pride) zeigt nichts zu Roze Maandag. Website
+  und Instagram bleiben, bis klar ist, wer den Pride Walk ausrichtet.
+- **Neue Hinweise, nicht angelegt:** Scunthorpe Pride (Samstag 28.08.2027, Fest auf dem Church
+  Square 12-19 Uhr, kein Umzug erwaehnt), Nerike Pride in Oerebro (Festwoche 16.-22.08., keine
+  Parade erkennbar), Teignmouth und Great Yarmouth & Waveney (kein Termin 2027), Salfords Pink
+  Picnic am 19.06.2027 (nur Ticketseite). Coast is Queer ist ein Literaturfestival in Brighton.
+
+**Am selben Abend entschieden:**
+- Saarbruecken: Samstag 05.06.2027, confirmed (lsvdsaar.de/termine/csd-saarlorlux-2027/).
+- Augsburg: 12.06.2027 eingetragen, aber announced, bis der Veranstalter das Jahr nennt.
+- Giessen und CSD Mittelhessen sind zwei Prides. csdmittelhessen.de und csd_mittelhessen gehen an
+  de-wetzlar (bisher csd-lahn.de, die Vereinsseite), de-giessen bekommt csd.giessen und keine
+  Website mehr (csdgiessen.de leitet auf csd-deutschland.de um).
+- Buehl: Instagram csdbuehl von Hand ergaenzt; den CSD gibt es also.
+- Scunthorpe Pride neu (gb-scunthorpe), 28.08.2027 confirmed, Instagram scunnypride von Hand.
+  Die Seite „On the day“ (Stand 2026) zeigt doch eine Parade: Sammeln 11 Uhr bei der NatWest,
+  dann zum Church Square. Beginn 2027 deshalb offen gelassen.
+- Facebook nur, wenn weder Website noch Instagram zu finden sind. Unter den 260 Prides ohne
+  beides hat der Lauf nur fuer Eschwege eine Facebook-Seite gefunden.
+- de-wetzlar heisst jetzt CSD Mittelhessen, wie beim Veranstalter; „CSD Wetzlar“ steht in aka.
+  Neue URL /csd-mittelhessen/, die alte gehoert beim naechsten Deploy in legacy-urls.txt.
+- Tilburg: Website rozemaandag.nl, Instagram rozemaandag (Stichting Roze Maandag Tilburg);
+  tilburgpride.nl ist raus.
+- Teignmouth, Great Yarmouth & Waveney, Salfords Pink Picnic und Nerike vorerst nicht angelegt.
+  Sie zaehlen wie Black Prides und Trans Prides zu den anderen Events (E9), die vielleicht
+  spaeter eine eigene Ebene bekommen.
+
+Stand danach: 723 Prides, 140 mit Termin 2027, 88 davon bestaetigt.
+
+**Hinweise, nicht einzeln nachgelesen:**
+- Nur Festwoche oder -wochenende 2027: Genf 05.-11.07. (Pride Romande; lausannepride.ch
+  verweist nur darauf, eine Absage fuer Lausanne steht nirgends), Kopenhagen 14.-22.08.
+  (VisitCopenhagen), Limerick 05.-10.07. (Stadt), Malta 03.-12.09., Luxembourg 02.-11.07. (die
+  Seite widerspricht sich), Bergen 28.05.-05.06. (Parade am letzten Tag), Worthing 16.-17.07.
+  (Fest ohne Umzug), Southampton als UK Pride 28.-29.08. (Attitude).
+- Antwerpen 2027 in der zweiten Augustwoche, 02.-08. oder 09.-15.08. (tripbytrip).
+- Daten 2026 wohl falsch: Bonn (bonn.de: 01.08. statt 18.07.), Blackpool (Parade Samstag
+  06.06., bei uns 07.06.), Lahti (18.05. ist der Wochenbeginn), Norrkoeping (24.05. ist der
+  Festivalbeginn), Eastbourne (Quellen nennen 13.06. oder 18.07.).
+- Instagram-Profile stehen hinter einer Anmeldung; die Agenten konnten sie nicht lesen.

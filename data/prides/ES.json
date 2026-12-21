@@ -153,7 +153,7 @@
     "lat": 37.604,
     "lon": -0.986,
     "website": "https://www.enorgullect.es/",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/colectivogalactyco/",
     "firstYear": null,
     "size": "medium",
     "sizeEstimated": true,
@@ -285,7 +285,7 @@
     "region": "Canarias",
     "lat": 28.124,
     "lon": -15.432,
-    "website": "https://www.laspalmasgc.es",
+    "website": null,
     "instagram": null,
     "firstYear": null,
     "size": "medium",
@@ -305,7 +305,14 @@
       }
     ],
     "sources": [],
-    "notes": "Vorher stand hier der 09.05.2026, das Datum des Pride in Maspalomas (San Bartolome de Tirajana)."
+    "notes": "Vorher stand hier der 09.05.2026, das Datum des Pride in Maspalomas (San Bartolome de Tirajana).",
+    "todo": [
+      {
+        "task": "link",
+        "since": "2026-12-20",
+        "note": "Website https://www.laspalmasgc.es entfernt: ist die Seite der Stadt (Recherche 2026-12-20). Website oder Instagram des Veranstalters suchen."
+      }
+    ]
   },
   {
     "id": "es-madrid",
@@ -320,7 +327,7 @@
     "lat": 40.416,
     "lon": -3.703,
     "website": "https://www.madridorgullo.com",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/madorgullo/",
     "firstYear": null,
     "size": "large",
     "sizeEstimated": false,
