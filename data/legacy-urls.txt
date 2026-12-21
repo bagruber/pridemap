@@ -1396,3 +1396,8 @@
 /en/esch-sur-alzette-pride/
 /en/gouda-pride/
 /en/luxemburg-pride/
+
+# Live bis zum Deploy am 21.12.2026, danach umbenannt (Sitemap 8130ea99 gegen
+# c7436a62): CSD Wetzlar heisst jetzt CSD Mittelhessen.
+/de/csd-wetzlar/
+/en/csd-wetzlar/
