@@ -84,10 +84,11 @@ ab dem 25.11.2026 jedes neue Bild still, bis es am 29.11.2026 auffiel.
 Dieses Repo hat keinen CI-Workflow. Gebaut und veroeffentlicht wird ueber
 `pnpm run deploy` (GitHub-Pages-Spiegel, nur SPA) und `pnpm run deploy:hostinger`
 (kanonische Seite mit statischen Seiten, Weiterleitungen und Share-Bildern).
-Zuletzt deployt am 18.12.2026 von `c7436a62`, auf beide Branches. Live sind die
-Recherche vom 10./11.12. und die Bahn-Ansicht fuer 34 Staedte: die 13 Schaufenster und
-21 von 38 aus Stufe 1, mit einheitlichen Bahnhofsnamen (auch ohne "Bf" am Ende) und
-ohne doppelte gleichnamige Bahnhoefe.
+Zuletzt deployt am 21.12.2026 von `de481d83`, auf beide Branches. Live sind die
+Recherche vom 20.12. (Termine 2027 beim Veranstalter, Scunthorpe neu, CSD Mittelhessen
+statt CSD Wetzlar) und die Bahn-Ansicht fuer alle 51 Staedte: die 13 Schaufenster und
+die 38 aus Stufe 1, mit den Namensregeln vom 20.12. Genf ist gerechnet, aber erst
+sichtbar, wenn der Eintrag einen Termin hat.
 
 Vor jedem Deploy die gebaute Sitemap mit der live vergleichen. Adressen, die wegfallen
 (umbenannt, zusammengefuehrt, geloescht), gehoeren ans Ende von `data/legacy-urls.txt`,
@@ -99,6 +100,11 @@ Dann aus einem sauberen Worktree deployen: `git worktree add <ordner> <commit>`,
 dort `pnpm install --frozen-lockfile`, `.env` und `og-cache/` hineinkopieren, bauen
 und `node scripts/deploy.mjs <branch>`. Unter Git Bash schreibt MSYS `--base=/`
 in einen Windows-Pfad um; fuer `vite preview --base=/` deshalb PowerShell nehmen.
+Fuer `vite build` gilt dasselbe: Am 21.12.2026 ging so ein Build mit Skripten unter
+`/Program Files/Git/assets/` live, und die Karte startete 16 Minuten lang nicht.
+Hostinger immer ueber `pnpm run build:hostinger` bauen, nie Teilschritte von Hand.
+`prerender.mjs` laeuft nur einmal je `vite build`, denn es fuellt `dist/index.html`;
+ein zweiter Lauf bricht ab und laesst `dist` halb erneuert zurueck.
 
 ## Bahnzeiten einmal im Monat
 
@@ -114,7 +120,8 @@ ins Fenster rueckt (`isCurrent` in `scripts/rail/lib.mjs`). Ausserhalb der Saiso
 kostet der Monatslauf deshalb fast nichts. Im November, wenn der Ersatztag ins neue
 Fahrplanjahr faellt, rechnet er alle Schaufenster einmal neu.
 
-Stufe 1 laeuft in Schueben, je Tag mit dem Rest des Budgets:
+Stufe 1 ist seit dem 21.12.2026 komplett. Stufe 2 liefe genauso in Schueben, je Tag
+mit dem Rest des Budgets:
 `node scripts/rail/compute.mjs --date 2026-12-05 --budget <rest>`. `--date` haelt den
 Ersatztag aller Staedte auf dem 16.01.2027; das geht nur, solange der noch im Fahrplan
 liegt, also bis Mitte Januar. Fertige Dateien gehen erst mit ihrem Schub live.
