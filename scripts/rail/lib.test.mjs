@@ -18,6 +18,22 @@ describe('mergeSameName', () => {
     const other = { ...ulm, name: 'Ulm Ost', lat: 48.403 }
     expect(mergeSameName([ulm, other])).toEqual([ulm, other])
   })
+  it('takes spellings that differ in punctuation and case for one name', () => {
+    const a = { name: 'Mainz, Gonsenheim', lat: 50.0, lon: 8.2, min: 20 }
+    expect(mergeSameName([a, { ...a, name: 'Mainz-Gonsenheim', lat: 50.003 }])).toEqual([{ ...a, name: 'Mainz-Gonsenheim' }])
+    const b = { name: 'ARTH-GOLDAU', lat: 47.05, lon: 8.55, min: 60 }
+    expect(mergeSameName([b, { ...b, name: 'Arth-Goldau', lat: 47.053 }])).toEqual([{ ...b, name: 'Arth-Goldau' }])
+  })
+  it('counts the stops of a main station as the station', () => {
+    const sud = { name: 'Hauptbahnhof Süd', lat: 53.55197, lon: 10.01218, min: 46 }
+    const hbf = { name: 'Hamburg Hbf', lat: 53.55238, lon: 10.00749, min: 46 }
+    expect(mergeSameName([sud, hbf])).toEqual([{ ...sud, name: 'Hamburg Hbf' }])
+  })
+  it('keeps two main stations 2.5 km apart', () => {
+    const ma = { name: 'Mannheim Hbf', lat: 49.4794, lon: 8.4697, min: 66 }
+    const lu = { name: 'Ludwigshafen Hbf', lat: 49.4777, lon: 8.4335, min: 77 }
+    expect(mergeSameName([ma, lu])).toEqual([ma, lu])
+  })
 })
 
 describe('cleanName', () => {
@@ -42,14 +58,22 @@ describe('cleanName', () => {
     ['Stolberg, Altstadt Bf', 'Stolberg, Altstadt'],
     ['Purbach am Neusiedler See Bf.', 'Purbach am Neusiedler See'],
     ['Hannover Bf Anderten-Misburg', 'Hannover Bf Anderten-Misburg'],
+    ['Griebnitzsee Bhf', 'Griebnitzsee'],
+    ['Zoologischer Garten Bhf (Berlin)', 'Zoologischer Garten (Berlin)'],
+    ['Laxenburg-Biedermannsdorf Bhf.', 'Laxenburg-Biedermannsdorf'],
+    ['Bf. Bergedorf', 'Bergedorf'],
+    ['Braunschweig, Bhf. Gliesmarode', 'Braunschweig, Gliesmarode'],
+    ['Köln Ehrenfeld Bf Ehrenfeld', 'Köln Ehrenfeld'],
     ['Dresden S-Bahnhof Reick', 'Dresden Reick'],
     ['Dresden S-Bf. Pieschen', 'Dresden Pieschen'],
     ['Mönchengladb. Lürrip S-Bf.', 'Mönchengladb. Lürrip'],
     ['D-Derendorf S', 'D-Derendorf'],
     ['D-Oberbilk S U', 'D-Oberbilk'],
+    ['Köln Nippes S-Bahn', 'Köln Nippes'],
     ['Mannheim, Hauptbahnhof', 'Mannheim Hbf'],
     ['Mülheim Hauptbahnhof', 'Mülheim Hbf'],
     ['Aachen, Hbf', 'Aachen Hbf'],
+    ['Gevelsberg Hbf.', 'Gevelsberg Hbf'],
     ['Duisburg central train station', 'Duisburg Hbf'],
     ['Erfurt central train station (ZOB)', 'Erfurt Hbf'],
     ['Hauptbahnhof', 'Hauptbahnhof'],

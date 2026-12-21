@@ -23,13 +23,19 @@ export function cleanName(name) {
     .replace(/\s+,/g, ',')
     .replace(/\s{2,}/g, ' ')
     .replace(/^[\s,/]+|[\s,/]+$/g, '')
-    // the feeds around Cologne and Aachen end most names in it: "Köln Süd Bf". Not
-    // "ob Bf" and "unt Bf", upper and lower station of one town, nor "Basel Bad Bf"
-    .replace(/(?<!\b(ob|unt|Bad))\s+Bf\.?$/i, '')
+    // the Cologne feed repeats the district: "Köln Porz Bf Porz"
+    .replace(/^(.*\s(\S+)) Bf \2$/, '$1')
+    // Hamburg's puts it first: "Bf. Bergedorf"
+    .replace(/(^|,\s*)Bh?f\.\s+/, '$1')
+    // the feeds around Cologne and Aachen end most names in it, Berlin's and
+    // Vienna's in "Bhf": "Köln Süd Bf", "Wannsee Bhf (Berlin)". Not "ob Bf" and
+    // "unt Bf", upper and lower station of one town, nor "Basel Bad Bf"
+    .replace(/(?<!\b(ob|unt|Bad))\s+Bh?f\.?(?=( \([^)]*\))?$)/i, '')
     // only at the end: "Bahnstadt, Hauptbahnhof Süd" is a stop of its own
-    .replace(/,?\s+(Hauptbahnhof|Hbf|central train station( \(ZOB\))?)$/, ' Hbf')
-    // the Rhine-Ruhr feed marks its S- and U-Bahn stops: "D-Derendorf S", "D-Oberbilk S U"
-    .replace(/\s+S( U)?$/, '')
+    .replace(/,?\s+(Hauptbahnhof|Hbf\.?|central train station( \(ZOB\))?)$/, ' Hbf')
+    // the Rhine-Ruhr feed marks its S- and U-Bahn stops: "D-Derendorf S", "D-Oberbilk S U",
+    // the Cologne one "Köln Nippes S-Bahn"
+    .replace(/\s+(S( U)?|S-Bahn)$/, '')
 }
 
 // The bus station in front of a station often has more stops in the feeds
@@ -67,12 +73,26 @@ export function clusterStations(reachable, mergeM = 300) {
 // map had "Ulm Hbf" twice, at 50 and 61 minutes. Same name within a kilometre
 // is one station: such pairs lie up to 911 m apart, and the next one, at
 // Graben-Neudorf, 1 471 m. Expects the fastest first and keeps it.
+// Same name means up to case, accents and punctuation ("Mainz, Gonsenheim",
+// "Mainz-Gonsenheim"), and every stop of a main station is the station, so
+// Hamburg's "Hauptbahnhof Süd" goes into "Hamburg Hbf". Pairs found only this
+// way lie up to 719 m apart; the next, Mannheim and Ludwigshafen Hbf, 2 521 m.
+const stationKey = name => (/Hauptbahnhof|\bHbf\b/i.test(name)
+  ? 'Hbf'
+  : name.normalize('NFD').replace(/[^\p{L}\p{N}]/gu, '').toLowerCase())
+
 export function mergeSameName(stations, mergeM = 1000) {
-  const kept = []
+  const groups = []
   for (const s of stations) {
-    if (!kept.some(k => k.name === s.name && metres(k, s) <= mergeM)) kept.push(s)
+    const g = groups.find(([k]) => stationKey(k.name) === stationKey(s.name) && metres(k, s) <= mergeM)
+    if (g) g.push(s)
+    else groups.push([s])
   }
-  return kept
+  return groups.map(g => {
+    if (g.length === 1) return g[0]
+    const names = g.map(s => s.name)
+    return { ...g[0], name: names.find(n => / Hbf$/.test(n)) ?? pickName(names) }
+  })
 }
 
 // The station to ask next, farthest first. One without any time comes before
