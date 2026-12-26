@@ -84,10 +84,10 @@ ab dem 25.11.2026 jedes neue Bild still, bis es am 29.11.2026 auffiel.
 Dieses Repo hat keinen CI-Workflow. Gebaut und veroeffentlicht wird ueber
 `pnpm run deploy` (GitHub-Pages-Spiegel, nur SPA) und `pnpm run deploy:hostinger`
 (kanonische Seite mit statischen Seiten, Weiterleitungen und Share-Bildern).
-Zuletzt deployt am 21.12.2026 von `de481d83`, auf beide Branches. Live sind die
+Zuletzt deployt am 26.12.2026 von `bf56b577`, auf beide Branches. Live sind die
 Recherche vom 20.12. (Termine 2027 beim Veranstalter, Scunthorpe neu, CSD Mittelhessen
-statt CSD Wetzlar) und die Bahn-Ansicht fuer alle 51 Staedte: die 13 Schaufenster und
-die 38 aus Stufe 1, mit den Namensregeln vom 20.12. Genf ist gerechnet, aber erst
+statt CSD Wetzlar) und die Bahn-Ansicht fuer 58 Staedte: die 13 Schaufenster, die 38
+aus Stufe 1 und die ersten 7 von 35 aus Stufe 2. Genf ist gerechnet, aber erst
 sichtbar, wenn der Eintrag einen Termin hat.
 
 Vor jedem Deploy die gebaute Sitemap mit der live vergleichen. Adressen, die wegfallen
