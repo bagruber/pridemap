@@ -1213,6 +1213,11 @@
     "region": "Bremen",
     "lat": 53.55,
     "lon": 8.577,
+    "station": {
+      "name": "Bremerhaven Hbf",
+      "lat": 53.535,
+      "lon": 8.5994
+    },
     "website": "https://queerhaven.de/",
     "instagram": "https://www.instagram.com/csdbremerhaven/",
     "firstYear": null,
@@ -1582,6 +1587,11 @@
     "region": "Brandenburg",
     "lat": 51.757,
     "lon": 14.333,
+    "station": {
+      "name": "Cottbus Hbf",
+      "lat": 51.7513,
+      "lon": 14.3223
+    },
     "website": null,
     "instagram": null,
     "firstYear": null,
@@ -1684,6 +1694,11 @@
     "region": "Hessen",
     "lat": 49.872,
     "lon": 8.651,
+    "station": {
+      "name": "Darmstadt Hbf",
+      "lat": 49.8729,
+      "lon": 8.6294
+    },
     "website": "https://csd-darmstadt.de",
     "instagram": "https://www.instagram.com/vielbunt/",
     "firstYear": null,
@@ -2375,6 +2390,11 @@
     "region": "Bayern",
     "lat": 49.598,
     "lon": 11.003,
+    "station": {
+      "name": "Erlangen",
+      "lat": 49.5961,
+      "lon": 11.0016
+    },
     "website": "https://makeyourtownqueer.de/csd-erlangen",
     "instagram": "https://www.instagram.com/csderlangen/",
     "firstYear": null,
@@ -3023,6 +3043,11 @@
     "region": "Bayern",
     "lat": 49.478,
     "lon": 10.989,
+    "station": {
+      "name": "Fürth Hbf",
+      "lat": 49.4698,
+      "lon": 10.9899
+    },
     "website": "https://frankenpride.de/csd-fuerth",
     "instagram": null,
     "firstYear": null,
@@ -3118,6 +3143,11 @@
     "region": "Nordrhein-Westfalen",
     "lat": 51.508,
     "lon": 7.1,
+    "station": {
+      "name": "Gelsenkirchen Hbf",
+      "lat": 51.5048,
+      "lon": 7.1023
+    },
     "website": null,
     "instagram": null,
     "firstYear": null,
@@ -3345,6 +3375,11 @@
     "region": "Niedersachsen",
     "lat": 51.534,
     "lon": 9.933,
+    "station": {
+      "name": "Göttingen",
+      "lat": 51.5368,
+      "lon": 9.9259
+    },
     "website": "https://csd-goettingen.de",
     "instagram": "https://www.instagram.com/csdgoettingen/",
     "firstYear": null,
@@ -3457,6 +3492,11 @@
     "region": "Nordrhein-Westfalen",
     "lat": 51.906,
     "lon": 8.384,
+    "station": {
+      "name": "Gütersloh Hbf",
+      "lat": 51.9069,
+      "lon": 8.3849
+    },
     "website": "https://www.guetersloh.de",
     "instagram": null,
     "firstYear": null,
@@ -3667,6 +3707,11 @@
     "region": "Hessen",
     "lat": 50.134,
     "lon": 8.916,
+    "station": {
+      "name": "Hanau Hbf",
+      "lat": 50.1211,
+      "lon": 8.9292
+    },
     "website": null,
     "instagram": null,
     "firstYear": null,
@@ -3818,6 +3863,11 @@
     "region": "Baden-Württemberg",
     "lat": 49.399,
     "lon": 8.675,
+    "station": {
+      "name": "Heidelberg Hbf",
+      "lat": 49.4035,
+      "lon": 8.6754
+    },
     "website": null,
     "instagram": null,
     "firstYear": null,
@@ -3846,6 +3896,11 @@
     "region": "Baden-Württemberg",
     "lat": 49.14,
     "lon": 9.22,
+    "station": {
+      "name": "Heilbronn Hbf",
+      "lat": 49.1431,
+      "lon": 9.2077
+    },
     "website": null,
     "instagram": "https://www.instagram.com/csd_heilbronn/",
     "firstYear": null,
@@ -3902,6 +3957,11 @@
     "region": "Nordrhein-Westfalen",
     "lat": 51.538,
     "lon": 7.225,
+    "station": {
+      "name": "Herne",
+      "lat": 51.5436,
+      "lon": 7.2176
+    },
     "website": "https://csd-herne.de",
     "instagram": "https://www.instagram.com/csdherne/",
     "firstYear": null,
@@ -4025,6 +4085,11 @@
     "region": "Niedersachsen",
     "lat": 52.154,
     "lon": 9.957,
+    "station": {
+      "name": "Hildesheim Hbf",
+      "lat": 52.1607,
+      "lon": 9.9542
+    },
     "website": "https://csd-hildesheim.de",
     "instagram": "https://www.instagram.com/csd.hildesheim/",
     "firstYear": null,
@@ -4203,6 +4268,11 @@
     "region": "Bayern",
     "lat": 48.764,
     "lon": 11.424,
+    "station": {
+      "name": "Ingolstadt Hbf",
+      "lat": 48.7444,
+      "lon": 11.4374
+    },
     "website": null,
     "instagram": "https://www.instagram.com/csdingolstadt/",
     "firstYear": null,
@@ -4280,6 +4350,11 @@
     "region": "Thüringen",
     "lat": 50.927,
     "lon": 11.586,
+    "station": {
+      "name": "Jena Paradies",
+      "lat": 50.9249,
+      "lon": 11.5877
+    },
     "website": "https://csd-jena.de",
     "instagram": "https://www.instagram.com/queerlioness/",
     "firstYear": null,
@@ -4386,6 +4461,11 @@
     "region": "Rheinland-Pfalz",
     "lat": 49.444,
     "lon": 7.769,
+    "station": {
+      "name": "Kaiserslautern Hbf",
+      "lat": 49.436,
+      "lon": 7.7689
+    },
     "website": "https://csd-lautre.de/",
     "instagram": "https://www.instagram.com/csd_lautre/",
     "firstYear": null,
@@ -4726,6 +4806,11 @@
     "region": "Rheinland-Pfalz",
     "lat": 50.357,
     "lon": 7.588,
+    "station": {
+      "name": "Koblenz Hbf",
+      "lat": 50.3508,
+      "lon": 7.5893
+    },
     "website": "https://pride-koblenz.de/",
     "instagram": "https://www.instagram.com/csdkoblenz/",
     "firstYear": null,
@@ -5137,6 +5222,11 @@
     "region": "Nordrhein-Westfalen",
     "lat": 51.045,
     "lon": 6.984,
+    "station": {
+      "name": "Leverkusen Mitte",
+      "lat": 51.0318,
+      "lon": 6.9917
+    },
     "website": null,
     "instagram": null,
     "firstYear": null,
@@ -5796,6 +5886,11 @@
     "region": "Nordrhein-Westfalen",
     "lat": 51.453,
     "lon": 6.626,
+    "station": {
+      "name": "Moers",
+      "lat": 51.4511,
+      "lon": 6.6415
+    },
     "website": null,
     "instagram": null,
     "firstYear": null,
@@ -5979,6 +6074,11 @@
     "region": "Nordrhein-Westfalen",
     "lat": 51.427,
     "lon": 6.885,
+    "station": {
+      "name": "Mülheim (Ruhr) Hbf",
+      "lat": 51.4313,
+      "lon": 6.8865
+    },
     "website": null,
     "instagram": null,
     "firstYear": null,
@@ -6779,6 +6879,11 @@
     "region": "Niedersachsen",
     "lat": 53.143,
     "lon": 8.214,
+    "station": {
+      "name": "Oldenburg Hbf",
+      "lat": 53.1442,
+      "lon": 8.2231
+    },
     "website": null,
     "instagram": "https://www.instagram.com/csdnordwest/",
     "firstYear": null,
@@ -6863,6 +6968,11 @@
     "region": "Niedersachsen",
     "lat": 52.279,
     "lon": 8.047,
+    "station": {
+      "name": "Osnabrück Hbf",
+      "lat": 52.2729,
+      "lon": 8.0616
+    },
     "website": "https://csd-osnabrueck.de",
     "instagram": "https://www.instagram.com/csd_osnabrueck/",
     "firstYear": null,
@@ -6901,6 +7011,11 @@
     "region": "Nordrhein-Westfalen",
     "lat": 51.719,
     "lon": 8.754,
+    "station": {
+      "name": "Paderborn Hbf",
+      "lat": 51.7129,
+      "lon": 8.7404
+    },
     "website": "https://paderborn.aidshilfe.de/paderpride",
     "instagram": "https://www.instagram.com/paderpride/",
     "firstYear": null,
@@ -7078,6 +7193,11 @@
     "region": "Baden-Württemberg",
     "lat": 48.893,
     "lon": 8.7,
+    "station": {
+      "name": "Pforzheim Hbf",
+      "lat": 48.894,
+      "lon": 8.7033
+    },
     "website": null,
     "instagram": "https://www.instagram.com/queer.space.pf/",
     "firstYear": null,
@@ -7231,6 +7351,11 @@
     "region": "Brandenburg",
     "lat": 52.397,
     "lon": 13.059,
+    "station": {
+      "name": "Potsdam Hbf",
+      "lat": 52.3915,
+      "lon": 13.0672
+    },
     "website": "https://csd-potsdam.de/",
     "instagram": "https://www.instagram.com/csdpotsdam/",
     "firstYear": null,
@@ -7459,6 +7584,11 @@
     "region": "Nordrhein-Westfalen",
     "lat": 51.614,
     "lon": 7.197,
+    "station": {
+      "name": "Recklinghausen Hbf",
+      "lat": 51.6161,
+      "lon": 7.2033
+    },
     "website": null,
     "instagram": null,
     "firstYear": null,
@@ -7535,6 +7665,11 @@
     "region": "Bayern",
     "lat": 49.015,
     "lon": 12.1,
+    "station": {
+      "name": "Regensburg Hbf",
+      "lat": 49.0122,
+      "lon": 12.0997
+    },
     "website": "https://www.queeresregensburg.de/csd/",
     "instagram": "https://www.instagram.com/csd_regensburg/",
     "firstYear": null,
@@ -7573,6 +7708,11 @@
     "region": "Nordrhein-Westfalen",
     "lat": 51.179,
     "lon": 7.193,
+    "station": {
+      "name": "Remscheid Hbf",
+      "lat": 51.1772,
+      "lon": 7.2
+    },
     "website": null,
     "instagram": null,
     "firstYear": null,
@@ -7644,6 +7784,11 @@
     "region": "Baden-Württemberg",
     "lat": 48.492,
     "lon": 9.21,
+    "station": {
+      "name": "Reutlingen Hbf",
+      "lat": 48.4965,
+      "lon": 9.2096
+    },
     "website": "https://www.csd-reutlingen.de",
     "instagram": null,
     "firstYear": null,
@@ -8380,6 +8525,11 @@
     "region": "Nordrhein-Westfalen",
     "lat": 50.875,
     "lon": 8.024,
+    "station": {
+      "name": "Siegen Hbf",
+      "lat": 50.876,
+      "lon": 8.0165
+    },
     "website": "https://csd-siegen.de",
     "instagram": null,
     "firstYear": null,
@@ -8436,6 +8586,11 @@
     "region": "Nordrhein-Westfalen",
     "lat": 51.166,
     "lon": 7.083,
+    "station": {
+      "name": "Solingen Mitte",
+      "lat": 51.1657,
+      "lon": 7.0886
+    },
     "website": "https://csd-solingen.de",
     "instagram": "https://www.instagram.com/klingenpride/",
     "firstYear": null,
@@ -8771,6 +8926,11 @@
     "region": "Rheinland-Pfalz",
     "lat": 49.754,
     "lon": 6.638,
+    "station": {
+      "name": "Trier Hbf",
+      "lat": 49.757,
+      "lon": 6.652
+    },
     "website": "https://www.schmit-z.de/verein/csd",
     "instagram": "https://www.instagram.com/pride_trier_/",
     "firstYear": null,
@@ -8868,6 +9028,11 @@
     "region": "Baden-Württemberg",
     "lat": 48.401,
     "lon": 9.993,
+    "station": {
+      "name": "Ulm Hbf",
+      "lat": 48.3994,
+      "lon": 9.9826
+    },
     "website": null,
     "instagram": "https://www.instagram.com/pride.ulm.nu/",
     "firstYear": null,
@@ -9648,6 +9813,11 @@
     "region": "Bayern",
     "lat": 49.793,
     "lon": 9.93,
+    "station": {
+      "name": "Würzburg Hbf",
+      "lat": 49.8022,
+      "lon": 9.9359
+    },
     "website": "https://www.queerpridewue.de",
     "instagram": "https://www.instagram.com/queerpridewue/",
     "firstYear": null,

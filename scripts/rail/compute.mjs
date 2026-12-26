@@ -49,6 +49,14 @@ const SHOWCASE = [
   'de-erfurt', 'de-oberhausen', 'de-rostock',
   'at-linz', 'at-salzburg', 'at-innsbruck',
   'ch-basel', 'ch-bern', 'ch-lausanne', 'ch-geneve', 'ch-lugano',
+  // Stage 2 (26.12.2026): cities of 100,000 to 200,000 people, the largest
+  // Prides first, then alphabetical.
+  'de-ulm', 'de-regensburg', 'de-osnabruck', 'de-wurzburg', 'at-klagenfurt', 'de-gelsenkirchen',
+  'de-gutersloh', 'de-ingolstadt', 'de-recklinghausen', 'de-paderborn', 'de-bremerhaven', 'de-cottbus',
+  'de-darmstadt', 'de-erlangen', 'de-furth', 'de-gottingen', 'de-hanau', 'de-heidelberg', 'de-heilbronn',
+  'de-herne', 'de-hildesheim', 'de-jena', 'de-kaiserslautern', 'de-koblenz', 'de-leverkusen', 'de-moers',
+  'de-mulheim-an-der-ruhr', 'de-oldenburg', 'de-pforzheim', 'de-potsdam', 'de-remscheid', 'de-reutlingen',
+  'de-siegen', 'de-solingen', 'de-trier',
 ]
 const OUT = 'data/rail'
 

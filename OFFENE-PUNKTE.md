@@ -110,8 +110,9 @@ ein zweiter Lauf bricht ab und laesst `dist` halb erneuert zurueck.
 
 `pnpm run data:bahn` rechnet die Bahn-Ansicht neu (Phase J im Plan) und schreibt
 `data/rail/`. Danach committen und deployen, sonst bleibt die alte Rechnung live.
-Rechnet nur Prides mit Zielbahnhof (`station` in `data/prides/`); seit dem 11.12.2026
-haben den die 13 Schaufenster-Staedte und die 38 Staedte von Stufe 1. Jeder weitere
+Rechnet nur Prides mit Zielbahnhof (`station` in `data/prides/`); seit dem 26.12.2026
+haben den die 13 Schaufenster-Staedte, die 38 Staedte von Stufe 1 und die 35 von Stufe 2.
+Jeder weitere
 DACH-Pride braucht einen, bevor er im 90-Tage-Fenster auftaucht.
 
 Eine Datei auf einem Ersatztag rechnet das Skript seit dem 11.12.2026 nur neu, wenn
@@ -120,8 +121,8 @@ ins Fenster rueckt (`isCurrent` in `scripts/rail/lib.mjs`). Ausserhalb der Saiso
 kostet der Monatslauf deshalb fast nichts. Im November, wenn der Ersatztag ins neue
 Fahrplanjahr faellt, rechnet er alle Schaufenster einmal neu.
 
-Stufe 1 ist seit dem 21.12.2026 komplett. Stufe 2 liefe genauso in Schueben, je Tag
-mit dem Rest des Budgets:
+Stufe 1 ist seit dem 21.12.2026 komplett. Stufe 2 laeuft seit dem 26.12. in Schueben, je
+Tag mit dem Rest des Budgets (Stand im Plan, Abschnitt J):
 `node scripts/rail/compute.mjs --date 2026-12-05 --budget <rest>`. `--date` haelt den
 Ersatztag aller Staedte auf dem 16.01.2027; das geht nur, solange der noch im Fahrplan
 liegt, also bis Mitte Januar. Fertige Dateien gehen erst mit ihrem Schub live.
